@@ -1,0 +1,14 @@
+.homeLink {
+  margin-top: var(--space-md);
+  padding: var(--space-sm) var(--space-md);
+  border: 1px solid var(--color-semantic-line-solid-normal);
+  border-radius: var(--radius-8);
+  color: var(--color-semantic-label-normal);
+  background: var(--color-semantic-background-elevated-normal);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.homeLink:hover {
+  background: var(--color-semantic-background-normal-alternative);
+}

@@ -1,0 +1,185 @@
+<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0" name="viewport"><meta content="web_standard" name="shell-type"><title>Montage Platform - 퀴즈</title><link href="https://fonts.googleapis.com" rel="preconnect"><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script><script id="tailwind-config">tailwind.config={darkMode: "class", theme: {extend: {colors: {"brand-primary": "#FEECFB", "brand-on-primary": "#171719", error: "#ba1a1a", "secondary-fixed": "#e0e5ce", "inverse-background": "#1B1C1E", outline: "#7c757a", "background-normal-alternative": "#F7F7F8", "background-status-cautionary": "#FF920014", "label-alternative": "#37383C9C", "inverse-surface": "#323031", surface: "#fef8f9", "status-positive": "#00BF40", "on-error": "#ffffff", "background-elevated-alternative": "#F7F7F8", "line-normal-neutral": "#70737C29", "surface-container-highest": "#e6e1e2", "background-normal-normal": "#ffffff", "label-normal": "#171719", "line-solid-normal": "#E1E2E4", "surface-container": "#f2eced", "surface-bright": "#fef8f9", "on-surface-variant": "#4b454a", "line-solid-neutral": "#EAEBEC", "background-status-negative": "#FF424214", "surface-dim": "#ded9d9", "label-strong": "#000000", "surface-container-high": "#ece7e8", "label-assistive": "#37383C47", "surface-variant": "#e6e1e2", primary: "#675a67", "on-primary": "#ffffff", "on-background": "#1d1b1c", "surface-container-lowest": "#ffffff", "label-disable": "#37383C29", "label-neutral": "#2E2F33E0", secondary: "#5b614f", "line-normal-normal": "#70737C38", "background-elevated-normal": "#ffffff", "surface-container-low": "#f8f2f3", background: "#fef8f9", "on-surface": "#1d1b1c", "background-status-positive": "#00BF4014", "status-negative": "#FF4242", "status-cautionary": "#FF9200", "inverse-on-surface": "#f5eff0", "on-secondary": "#ffffff", "on-primary-container": "#776976", "primary-fixed-dim": "#d2c2d0", "secondary-fixed-dim": "#c4c9b3", "inverse-primary": "#d2c2d0", "primary-fixed": "#efddec", "tertiary-fixed-dim": "#eab2ff", "on-error-container": "#93000a", "on-tertiary-container": "#a72edd", "tertiary-container": "#feecff", "on-primary-fixed-variant": "#4f434f", "on-tertiary-fixed-variant": "#7400a0", "on-tertiary": "#ffffff", "on-tertiary-fixed": "#320047", "on-secondary-fixed": "#181d0f", "on-primary-fixed": "#221823", "primary-container": "#feecfb", "on-secondary-fixed-variant": "#444938", "error-container": "#ffdad6", "secondary-container": "#e0e5ce", "surface-tint": "#675a67", "on-secondary-container": "#616755", "tertiary-fixed": "#f7d8ff", "outline-variant": "#cdc4ca", tertiary: "#9612cc"}, borderRadius: {DEFAULT: "0.25rem", lg: "0.5rem", xl: "0.75rem", full: "9999px"}, spacing: {"space-md": "16px", margin: "24px", "space-sm": "8px", "space-xs": "4px", gutter: "16px", "margin-mobile": "16px", "space-xl": "32px", "space-lg": "24px", "gutter-mobile": "12px"}, fontFamily: {"body-1": ["Inter"], "headline-1": ["Inter"], "headline-2": ["Inter"], "title-2": ["Inter"], "title-3": ["Inter"], "label-1": ["Inter"], "label-2": ["Inter"], "caption-1": ["Inter"], "caption-2": ["Inter"], headline: ["Inter"], display: ["Inter"], body: ["Inter"], label: ["Inter"]}, fontSize: {}}}}</script></head><body class="bg-background-normal-alternative text-on-surface font-body-1 antialiased flex flex-col min-h-screen"><header class="fixed top-0 left-0 right-0 z-50 bg-background-elevated-normal/95 backdrop-blur-md shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-16 max-w-7xl mx-auto px-margin flex items-center justify-between gap-gutter"><div class="flex items-center gap-space-xl"><a class="flex items-center gap-space-sm" data-path="posts" href="#"><div class="w-8 h-8 rounded-xl bg-primary flex items-center justify-center text-on-primary font-bold shadow-sm">M</div><span class="font-bold text-xl text-label-strong tracking-tight">Montage</span></a><nav class="hidden lg:flex items-center gap-space-xs"><a class="px-space-md py-space-sm rounded-xl text-on-surface-variant text-sm font-medium hover:bg-surface-container hover:text-on-surface transition-colors" data-path="posts" href="#">게시글 목록</a><a class="px-space-md py-space-sm rounded-xl text-on-surface-variant text-sm font-medium hover:bg-surface-container hover:text-on-surface transition-colors" data-path="post-editor" href="#">글작성</a><a class="px-space-md py-space-sm rounded-xl text-on-surface-variant text-sm font-medium hover:bg-surface-container hover:text-on-surface transition-colors" data-path="categories" href="#">카테고리</a><a class="px-space-md py-space-sm rounded-xl bg-[#59565d] text-white text-sm font-medium transition-colors" data-path="quizzes" href="#">퀴즈 모음</a></nav></div><div class="flex items-center gap-space-md"><div class="hidden sm:flex items-center gap-space-sm"><a class="px-space-md py-space-sm rounded-xl text-sm font-medium text-label-normal hover:bg-surface-container hover:text-on-surface transition-colors" data-path="login" href="#">로그인</a><a class="px-space-md py-space-sm rounded-xl bg-[#59565d] text-white font-semibold text-sm hover:opacity-90 transition-all shadow-sm" data-path="register" href="#">회원가입</a></div><a class="flex items-center gap-space-sm" data-path="user-profile" href="#" title="내 프로필"><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center text-on-primary"><span class="material-symbols-outlined text-[18px]">person</span></div></a></div></div></header><main class="w-full pt-16 bg-background-normal-alternative min-h-screen flex-1"><div class="flex flex-col w-full">
+<div class="w-full max-w-[1200px] mx-auto px-margin-lg py-space-xl flex flex-col gap-space-xl">
+<!-- Top Navigation & Article Connection Header -->
+<div class="flex flex-col gap-space-md">
+<!-- Breadcrumb & Back Link -->
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-xs text-caption1 font-caption1 text-label-alternative">
+<a class="hover:text-label-normal transition-colors" data-path="posts" href="#">게시글 목록</a>
+<span class="material-symbols-outlined text-caption1">chevron_right</span>
+<a class="hover:text-label-normal transition-colors" data-path="post-detail" href="#">아티클 #1042</a>
+<span class="material-symbols-outlined text-caption1">chevron_right</span>
+<span class="text-label-normal font-medium">연계 퀴즈 풀이</span>
+</div>
+<a class="inline-flex items-center gap-space-xs px-space-md py-space-xs rounded-lg bg-background-elevated-normal text-label-normal text-label2 font-label2 shadow-sm hover:bg-fill-alternative transition-colors" data-path="post-detail" href="#">
+<span class="material-symbols-outlined text-[16px]">menu_book</span>
+<span>원문 게시글 보기</span>
+</a>
+</div>
+<!-- Article Info Card with Generation CTA -->
+<div class="bg-background-elevated-normal p-space-xl rounded-xl shadow-sm flex flex-col md:flex-row md:items-center justify-between gap-space-lg">
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center gap-space-sm">
+<span class="px-space-sm py-1 rounded-full bg-primary-fixed text-on-primary-fixed font-caption1 text-caption1 font-semibold tracking-wide">postId: 1042</span>
+<span class="text-caption1 font-caption1 text-label-alternative">생성일: 2025. 03. 24 14:32 (UTC+9)</span>
+</div>
+<h1 class="text-heading1 font-heading1 text-label-strong tracking-tight">
+            프론트엔드 상태 격리 기법에 연결된 퀴즈 목록
+          </h1>
+<p class="text-body2 font-body2 text-label-alternative">
+            엔지니어링 아티클에서 추출된 핵심 주관식 문항입니다. 서술형 답변을 입력하면 AI Auto-Grader가 실시간 채점과 해설 피드백을 반환합니다.
+          </p>
+</div>
+<!-- Quiz Generation Form Container -->
+<div class="flex items-center gap-space-sm shrink-0"><div class="flex items-center bg-background-normal-alternative px-space-md py-space-xs rounded-lg gap-space-xs shadow-inner"><label class="text-label2 font-label2 text-label-alternative whitespace-nowrap" for="generate-count">생성 문항 수</label><input class="w-12 bg-transparent text-label-strong font-label1 text-label1 text-center outline-none border-0 p-0 focus:ring-0" id="generate-count" max="10" min="1" step="1" type="number" value="3"><span class="text-caption1 font-caption1 text-label-alternative">개</span></div><button class="inline-flex items-center gap-space-xs px-space-lg py-space-sm bg-[#59565d] text-white font-label1 text-label1 font-semibold rounded-lg shadow-sm hover:opacity-90 active:scale-[0.99] transition-all" id="btn-create-quiz" type="button"><span class="material-symbols-outlined text-[18px]">add_task</span><span>퀴즈 생성</span></button></div>
+</div>
+</div>
+<!-- Quiz Overview Metrics -->
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-space-md">
+<div class="bg-background-elevated-normal p-space-md rounded-xl shadow-sm flex items-center justify-between">
+<div class="flex flex-col">
+<span class="text-caption1 font-caption1 text-label-alternative uppercase font-medium">전체 문항</span>
+<span class="text-title3 font-title3 text-label-strong">3 문항</span>
+</div>
+<div class="w-10 h-10 rounded-lg bg-surface-container-highest flex items-center justify-center border border-line-solid-normal"><span class="material-symbols-outlined text-label-strong text-[20px]">quiz</span></div>
+</div>
+<div class="bg-background-elevated-normal p-space-md rounded-xl shadow-sm flex items-center justify-between">
+<div class="flex flex-col">
+<span class="text-caption1 font-caption1 text-label-alternative uppercase font-medium">채점 완료</span>
+<span class="text-title3 font-title3 text-status-positive">1 문항</span>
+</div>
+<div class="w-10 h-10 rounded-lg bg-background-status-positive flex items-center justify-center">
+<span class="material-symbols-outlined text-status-positive text-[20px]">check_circle</span>
+</div>
+</div>
+<div class="bg-background-elevated-normal p-space-md rounded-xl shadow-sm flex items-center justify-between">
+<div class="flex flex-col">
+<span class="text-caption1 font-caption1 text-label-alternative uppercase font-medium">채점 대기 / 미제출</span>
+<span class="text-title3 font-title3 text-status-cautionary">2 문항</span>
+</div>
+<div class="w-10 h-10 rounded-lg bg-background-status-cautionary flex items-center justify-center">
+<span class="material-symbols-outlined text-status-cautionary text-[20px]">pending</span>
+</div>
+</div>
+</div>
+<!-- Quiz Question List -->
+<div class="flex flex-col gap-space-xl">
+<!-- ITEM 1: Graded Question -->
+<article class="bg-background-elevated-normal rounded-xl p-space-xl shadow-sm flex flex-col gap-space-lg"><div class="flex items-start justify-between gap-space-md"><div class="flex items-center gap-space-sm flex-wrap"><span class="px-space-sm py-space-2xs rounded-lg bg-background-normal-alternative text-label-neutral font-caption1 text-caption1 font-semibold">문항 id: 1</span><span class="text-caption1 font-caption1 text-label-alternative">postId: 1042</span><span class="text-caption2 font-caption2 text-label-assistive">•</span><span class="text-caption1 font-caption1 text-label-alternative">createdAt: 2025. 03. 24 14:32</span></div><div class="inline-flex items-center gap-space-xs px-space-md py-space-2xs rounded-full bg-background-status-positive text-status-positive text-label2 font-label2 font-semibold"><span class="material-symbols-outlined text-[16px]">verified</span><span>correct: true (정답)</span></div></div><div class="flex flex-col gap-space-xs"><h2 class="text-heading2 font-heading2 text-label-strong">question: 비동기 상태 격리 기법에서 렌더링 병목을 방지하기 위해 권장되는 버퍼 큐 구조의 역할은 무엇인가요?</h2></div><div class="flex flex-col gap-space-xs"><span class="text-label2 font-label2 text-label-neutral font-medium">제출 답안 (User Input)</span><div class="bg-background-normal-alternative p-space-md rounded-lg text-body2 font-body2 text-label-normal leading-relaxed">UI 렌더 엔진과의 인터벌 배치를 통한 쓰로틀링 및 버퍼링을 수행하여 과도한 상태 업데이트 요청을 흡수하고 단일 프레임 내 중복 페인팅을 억제합니다.</div></div><div class="bg-background-status-positive rounded-xl p-space-lg flex flex-col gap-space-md"><div class="flex items-center justify-between"><div class="flex items-center gap-space-xs text-status-positive font-label1 text-label1 font-semibold"><span class="material-symbols-outlined text-[20px]">task_alt</span><span>채점 결과 (correct: true)</span></div><span class="text-caption1 font-caption1 text-label-neutral bg-background-elevated-normal px-space-sm py-space-2xs rounded-md shadow-xs">gradeBy: AI Auto-Grader</span></div><div class="flex flex-col gap-space-2xs"><span class="text-caption1 font-caption1 text-label-neutral font-semibold">feedback</span><p class="text-body2 font-body2 text-label-normal">정확한 설명입니다. 메인 스레드 블로킹을 방지하는 쓰로틀링과 버퍼 역할을 명확하게 서술하였습니다.</p></div><div class="flex flex-col gap-space-2xs pt-space-xs bg-background-elevated-normal/60 p-space-md rounded-lg"><span class="text-caption1 font-caption1 text-label-alternative font-semibold">answer (기준 모범 답안)</span><p class="text-body2 font-body2 text-label-strong font-medium">UI 렌더 엔진과의 인터벌 배치를 통한 쓰로틀링 및 버퍼링</p></div></div></article>
+<!-- ITEM 2: Pending / In Progress Question -->
+<article class="bg-background-elevated-normal rounded-xl p-space-xl shadow-sm flex flex-col gap-space-lg"><div class="flex items-start justify-between gap-space-md"><div class="flex items-center gap-space-sm flex-wrap"><span class="px-space-sm py-space-2xs rounded-lg bg-background-normal-alternative text-label-neutral font-caption1 text-caption1 font-semibold">문항 id: 2</span><span class="text-caption1 font-caption1 text-label-alternative">postId: 1042</span><span class="text-caption2 font-caption2 text-label-assistive">•</span><span class="text-caption1 font-caption1 text-label-alternative">createdAt: 2025. 03. 24 14:32</span></div><div class="inline-flex items-center gap-space-xs px-space-md py-space-2xs rounded-full bg-background-status-cautionary text-status-cautionary text-label2 font-label2 font-semibold"><span class="material-symbols-outlined text-[16px]">edit_note</span><span>답안 작성 대기</span></div></div><div class="flex flex-col gap-space-xs"><h2 class="text-heading2 font-heading2 text-label-strong">question: 마이크로 태스크 큐와 16ms 프레임 버퍼 간의 우선순위 스케줄링 방식에 대해 서술하세요.</h2><p class="text-caption1 font-caption1 text-label-alternative">이벤트 루프의 틱(Tick) 진행 단계와 브라우저 렌더 트리 갱신 우선순위를 중심으로 답변을 기술하세요.</p></div><div class="flex flex-col gap-space-xs"><div class="flex items-center justify-between"><label class="text-label2 font-label2 text-label-neutral font-medium" for="answer-2">주관식 답안 입력 (User Input)</label><span class="text-caption1 font-caption1 text-label-alternative" id="char-count-02">0 / 1000자</span></div><div class="relative w-full"><textarea class="w-full bg-background-normal-alternative rounded-lg p-space-md text-body2 font-body2 text-label-normal placeholder:text-label-assistive outline-none focus:bg-background-elevated-normal shadow-inner resize-y transition-all" id="answer-2" placeholder="마이크로 태스크와 프레임 렌더링 스케줄링 흐름에 대한 본인의 서술을 작성해 주세요..." rows="4"></textarea></div></div><div class="hidden rounded-xl p-space-lg flex-col gap-space-md transition-all" id="grade-result-02"></div><div class="flex items-center justify-between pt-space-xs"><button class="px-space-md py-space-xs rounded-lg text-label-alternative hover:text-label-strong text-label2 font-label2 transition-colors" onclick="resetAnswer('answer-2', 'char-count-02')" type="button">초기화</button><div class="flex items-center gap-space-sm"><button class="inline-flex items-center gap-space-xs px-space-lg py-space-sm bg-[#59565d] text-white font-label1 text-label1 font-semibold rounded-lg shadow-sm hover:opacity-90 active:scale-[0.99] transition-all" id="btn-grade-02" onclick="submitGrade('2')" type="button"><span class="material-symbols-outlined text-[18px]">spellcheck</span><span>답안 제출 및 채점</span></button></div></div></article>
+<!-- ITEM 3: Unsubmitted Question -->
+<article class="bg-background-elevated-normal rounded-xl p-space-xl shadow-sm flex flex-col gap-space-lg"><div class="flex items-start justify-between gap-space-md"><div class="flex items-center gap-space-sm flex-wrap"><span class="px-space-sm py-space-2xs rounded-lg bg-background-normal-alternative text-label-neutral font-caption1 text-caption1 font-semibold">문항 id: 3</span><span class="text-caption1 font-caption1 text-label-alternative">postId: 1042</span><span class="text-caption2 font-caption2 text-label-assistive">•</span><span class="text-caption1 font-caption1 text-label-alternative">createdAt: 2025. 03. 24 14:32</span></div><div class="inline-flex items-center gap-space-xs px-space-md py-space-2xs rounded-full bg-background-normal-alternative text-label-neutral text-label2 font-label2 font-semibold"><span class="material-symbols-outlined text-[16px]">hourglass_empty</span><span>미제출</span></div></div><div class="flex flex-col gap-space-xs"><h2 class="text-heading2 font-heading2 text-label-strong">question: React의 useTransition과 동시성 렌더링에서 상태 불일치를 해결하는 트랜잭션 단위 롤백 전략을 설명하시오.</h2><p class="text-caption1 font-caption1 text-label-alternative">긴급 업데이트(Urgent)와 전환 업데이트(Transition)가 경합할 때의 커밋 단계 처리를 구체적으로 언급하세요.</p></div><div class="flex flex-col gap-space-xs"><div class="flex items-center justify-between"><label class="text-label2 font-label2 text-label-neutral font-medium" for="answer-3">주관식 답안 입력 (User Input)</label><span class="text-caption1 font-caption1 text-label-alternative" id="char-count-03">0 / 1000자</span></div><div class="relative w-full"><textarea class="w-full bg-background-normal-alternative rounded-lg p-space-md text-body2 font-body2 text-label-normal placeholder:text-label-assistive outline-none focus:bg-background-elevated-normal shadow-inner resize-y transition-all" id="answer-3" placeholder="트랜잭션 롤백 및 동시성 상태 격리 메커니즘을 상세히 기술하세요..." rows="4"></textarea></div></div><div class="hidden rounded-xl p-space-lg flex-col gap-space-md transition-all" id="grade-result-03"></div><div class="flex items-center justify-between pt-space-xs"><button class="px-space-md py-space-xs rounded-lg text-label-alternative hover:text-label-strong text-label2 font-label2 transition-colors" onclick="resetAnswer('answer-3', 'char-count-03')" type="button">초기화</button><div class="flex items-center gap-space-sm"><button class="inline-flex items-center gap-space-xs px-space-lg py-space-sm bg-[#59565d] text-white font-label1 text-label1 font-semibold rounded-lg shadow-sm hover:opacity-90 active:scale-[0.99] transition-all" id="btn-grade-03" onclick="submitGrade('3')" type="button"><span class="material-symbols-outlined text-[18px]">spellcheck</span><span>답안 제출 및 채점</span></button></div></div></article>
+</div>
+<!-- Bottom Action Section: Return or Article Exploration -->
+<div class="flex items-center justify-between pt-space-lg pb-space-2xl">
+<a class="inline-flex items-center gap-space-xs px-space-lg py-space-sm rounded-lg bg-background-elevated-normal text-label-normal font-label1 text-label1 shadow-sm hover:bg-fill-alternative transition-colors" data-path="posts" href="#">
+<span class="material-symbols-outlined text-[18px]">arrow_back</span>
+<span>목록으로 돌아가기</span>
+</a>
+<div class="flex items-center gap-space-sm">
+<a class="inline-flex items-center gap-space-xs px-space-lg py-space-sm rounded-lg bg-[#59565d] text-white font-label1 text-label1 font-semibold shadow-sm hover:opacity-90 transition-all" data-path="post-detail" href="#"><span>원문 게시글 재확인</span><span class="material-symbols-outlined text-[18px]">arrow_forward</span></a>
+</div>
+</div>
+</div>
+</div>
+<script>
+  // Dynamic character counting
+  ['answer-104-02', 'answer-104-03'].forEach(function(id) {
+    var area = document.getElementById(id);
+    if (!area) return;
+    var countId = id === 'answer-104-02' ? 'char-count-02' : 'char-count-03';
+    var counter = document.getElementById(countId);
+    
+    area.addEventListener('input', function() {
+      if (counter) {
+        counter.textContent = area.value.length + ' / 1000자';
+      }
+    });
+  });
+
+  function resetAnswer(areaId, counterId) {
+    var area = document.getElementById(areaId);
+    var counter = document.getElementById(counterId);
+    if (area) area.value = '';
+    if (counter) counter.textContent = '0 / 1000자';
+  }
+
+  // Interactive Grade Simulation based on API spec
+  function submitGrade(quizId) {
+    var areaId = 'answer-' + quizId;
+    var area = document.getElementById(areaId);
+    var resultSlotId = quizId === '104-02' ? 'grade-result-02' : 'grade-result-03';
+    var resultSlot = document.getElementById(resultSlotId);
+    var btn = quizId === '104-02' ? document.getElementById('btn-grade-02') : document.getElementById('btn-grade-03');
+
+    if (!area || !area.value.trim()) {
+      alert('답안을 입력한 후 제출해 주세요.');
+      area.focus();
+      return;
+    }
+
+    if (btn) {
+      btn.disabled = true;
+      btn.innerHTML = '<span class="material-symbols-outlined animate-spin text-[18px]">progress_activity</span><span>채점 중...</span>';
+    }
+
+    setTimeout(function() {
+      if (btn) {
+        btn.disabled = false;
+        btn.innerHTML = '<span class="material-symbols-outlined text-[18px]">check</span><span>채점 완료</span>';
+      }
+
+      if (resultSlot) {
+        resultSlot.classList.remove('hidden');
+        resultSlot.classList.add('flex');
+        
+        var isCorrect = area.value.trim().length > 15;
+        
+        if (isCorrect) {
+          resultSlot.className = 'flex rounded-xl p-space-lg flex-col gap-space-md bg-background-status-positive';
+          resultSlot.innerHTML = ''
+            + '<div class="flex items-center justify-between">'
+            + '  <div class="flex items-center gap-space-xs text-status-positive font-label1 text-label1 font-semibold">'
+            + '    <span class="material-symbols-outlined text-[20px]">check_circle</span>'
+            + '    <span>채점 결과: 정답 (Correct)</span>'
+            + '  </div>'
+            + '  <span class="text-caption1 font-caption1 text-label-neutral bg-background-elevated-normal px-space-sm py-space-2xs rounded-md shadow-xs">채점자: AI Auto-Grader</span>'
+            + '</div>'
+            + '<div class="flex flex-col gap-space-2xs">'
+            + '  <span class="text-caption1 font-caption1 text-label-neutral font-semibold">피드백</span>'
+            + '  <p class="text-body2 font-body2 text-label-normal">동시성 렌더링 파이프라인과 트랜잭션 큐의 우선순위 경합을 정확히 서술하였습니다.</p>'
+            + '</div>';
+        } else {
+          resultSlot.className = 'flex rounded-xl p-space-lg flex-col gap-space-md bg-background-status-negative';
+          resultSlot.innerHTML = ''
+            + '<div class="flex items-center justify-between">'
+            + '  <div class="flex items-center gap-space-xs text-status-negative font-label1 text-label1 font-semibold">'
+            + '    <span class="material-symbols-outlined text-[20px]">cancel</span>'
+            + '    <span>채점 결과: 보완 필요 (Incorrect)</span>'
+            + '  </div>'
+            + '  <span class="text-caption1 font-caption1 text-label-neutral bg-background-elevated-normal px-space-sm py-space-2xs rounded-md shadow-xs">채점자: AI Auto-Grader</span>'
+            + '</div>'
+            + '<div class="flex flex-col gap-space-2xs">'
+            + '  <span class="text-caption1 font-caption1 text-label-neutral font-semibold">피드백</span>'
+            + '  <p class="text-body2 font-body2 text-label-normal">답변의 핵심 개념 설명이 다소 부족합니다. 프레임 버퍼 스케줄링 흐름을 추가로 보완해 보세요.</p>'
+            + '</div>';
+        }
+      }
+    }, 600);
+  }
+
+  // Quiz creation button feedback
+  var createBtn = document.getElementById('btn-create-quiz');
+  if (createBtn) {
+    createBtn.addEventListener('click', function() {
+      var countInput = document.getElementById('generate-count');
+      var count = countInput ? countInput.value : 1;
+      alert('게시글 #104에 기반하여 신규 주관식 퀴즈 ' + count + '문항 생성을 요청했습니다.');
+    });
+  }
+</script></main><footer class="w-full bg-background-elevated-normal shadow-[0_-1px_8px_rgba(0,0,0,0.03)] border-t border-line-solid-normal shrink-0"><div class="max-w-7xl mx-auto px-margin py-space-md"><div class="flex flex-col sm:flex-row items-center justify-between gap-space-md"><div class="flex items-center gap-space-sm"><div class="w-6 h-6 rounded-lg bg-primary border border-line-solid-normal flex items-center justify-center text-on-primary font-bold text-xs">M</div><span class="text-sm text-label-strong font-bold">Montage Inc.</span><span class="text-xs text-on-surface-variant ml-space-xs">© 2025 Montage Inc. All rights reserved.</span></div><div class="flex items-center gap-space-md text-xs text-on-surface-variant"><a class="hover:text-on-surface transition-colors" data-path="terms" href="#">이용약관</a><a class="hover:text-on-surface transition-colors" data-path="privacy" href="#">개인정보처리방침</a><a class="hover:text-on-surface transition-colors" data-path="api-docs" href="#">API Docs</a></div></div></div></footer>
+
+
+</body></html>

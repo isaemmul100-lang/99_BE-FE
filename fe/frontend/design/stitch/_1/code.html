@@ -1,0 +1,270 @@
+<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0" name="viewport"><meta content="web_standard" name="shell-type"><title>Montage Platform</title><link href="https://fonts.googleapis.com" rel="preconnect"><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode: "class", theme: {extend: {colors: {error: "#ba1a1a", "secondary-fixed": "#e0e5ce", "inverse-background": "#1B1C1E", "primary-fixed-dim": "#d2c2d0", outline: "#7c757a", "background-normal-alternative": "#F7F7F8", "background-status-cautionary": "#FF920014", "label-alternative": "#37383C9C", "inverse-surface": "#323031", "primary-heavy": "#0054D1", surface: "#fef8f9", "status-positive": "#00BF40", "on-error": "#ffffff", "tertiary-fixed": "#f7d8ff", "background-elevated-alternative": "#F7F7F8", "line-normal-neutral": "#70737C29", "primary-strong": "#F7D8F2", "surface-container-highest": "#e6e1e2", "primary-fixed": "#efddec", "on-primary-fixed": "#221823", "secondary-container": "#e0e5ce", "inverse-primary": "#d2c2d0", "background-normal-normal": "#ffffff", "secondary-fixed-dim": "#c4c9b3", "label-normal": "#171719", "error-container": "#ffdad6", "line-solid-normal": "#E1E2E4", "surface-container": "#f2eced", "surface-bright": "#fef8f9", "on-surface-variant": "#4b454a", "tertiary-container": "#feecff", "line-solid-neutral": "#EAEBEC", "background-status-negative": "#FF424214", "surface-dim": "#ded9d9", "label-strong": "#000000", "on-primary-fixed-variant": "#4f434f", "surface-container-high": "#ece7e8", "label-assistive": "#37383C47", "surface-variant": "#e6e1e2", "line-primary-normal": "#0066FF47", primary: "#675a67", "on-primary": "#ffffff", "primary-brand": "#FEECFB", "surface-container-lowest": "#ffffff", "on-secondary-container": "#616755", "label-disable": "#37383C29", "label-neutral": "#2E2F33E0", secondary: "#5b614f", "line-normal-normal": "#70737C38", "background-elevated-normal": "#ffffff", "surface-container-low": "#f8f2f3", "on-error-container": "#93000a", background: "#fef8f9", "on-surface": "#1d1b1c", "on-secondary-fixed-variant": "#444938", "background-status-positive": "#00BF4014", "tertiary-fixed-dim": "#eab2ff", "interaction-disable": "#F4F4F5", "inverse-label": "#F7F7F8", "on-tertiary-fixed-variant": "#7400a0", "on-primary-container": "#776976", "on-tertiary-fixed": "#320047", "status-negative": "#FF4242", "on-secondary-fixed": "#181d0f", "primary-container": "#feecfb", "interaction-inactive": "#989BA2", "outline-variant": "#cdc4ca", "on-tertiary-container": "#a72edd", "status-cautionary": "#FF9200", "inverse-on-surface": "#f5eff0", "on-secondary": "#ffffff", tertiary: "#9612cc", "on-tertiary": "#ffffff", "surface-tint": "#675a67", "on-background": "#1d1b1c"}, borderRadius: {DEFAULT: "0.25rem", lg: "0.5rem", xl: "0.75rem", full: "9999px"}, spacing: {"space-md": "16px", margin: "24px", "space-sm": "8px", "space-xs": "4px", gutter: "16px", "margin-mobile": "16px", "space-xl": "32px", "space-lg": "24px", "gutter-mobile": "12px"}, fontFamily: {"headline-1": ["Inter"], "body-1-reading": ["Inter"], "headline-2": ["Inter"], "title-2": ["Inter"], "label-2": ["Inter"], "title-3": ["Inter"], "title-1-mobile": ["Inter"], "display-1": ["Inter"], "caption-2": ["Inter"], "body-2": ["Inter"], "display-2": ["Inter"], "body-1": ["Inter"], "heading-1": ["Inter"], "heading-2": ["Inter"], "title-1": ["Inter"], "label-1": ["Inter"], "caption-1": ["Inter"], headline: ["Inter"], display: ["Inter"], body: ["Inter"], label: ["Inter"]}, fontSize: {"headline-1": ["1.125rem", {lineHeight: "1.625rem", letterSpacing: "-0.002em", fontWeight: "600"}], "body-1-reading": ["1rem", {lineHeight: "1.625rem", letterSpacing: "0.0057em", fontWeight: "400"}], "headline-2": ["1.0625rem", {lineHeight: "1.5rem", letterSpacing: "0em", fontWeight: "500"}], "title-2": ["1.75rem", {lineHeight: "2.375rem", letterSpacing: "-0.0236em", fontWeight: "600"}], "label-2": ["0.8125rem", {lineHeight: "1.125rem", letterSpacing: "0.0194em", fontWeight: "500"}], "title-3": ["1.5rem", {lineHeight: "2rem", letterSpacing: "-0.023em", fontWeight: "600"}], "title-1-mobile": ["1.75rem", {lineHeight: "2.375rem", letterSpacing: "-0.0236em", fontWeight: "600"}], "display-1": ["3.5rem", {lineHeight: "4.5rem", letterSpacing: "-0.0319em", fontWeight: "700"}], "caption-2": ["0.6875rem", {lineHeight: "0.875rem", letterSpacing: "0.0311em", fontWeight: "400"}], "body-2": ["0.9375rem", {lineHeight: "1.375rem", letterSpacing: "0.0096em", fontWeight: "400"}], "display-2": ["2.5rem", {lineHeight: "3.25rem", letterSpacing: "-0.0282em", fontWeight: "700"}], "body-1": ["1rem", {lineHeight: "1.5rem", letterSpacing: "0.0057em", fontWeight: "400"}], "heading-1": ["1.375rem", {lineHeight: "1.875rem", letterSpacing: "-0.0194em", fontWeight: "600"}], "heading-2": ["1.25rem", {lineHeight: "1.75rem", letterSpacing: "-0.012em", fontWeight: "600"}], "title-1": ["2rem", {lineHeight: "2.75rem", letterSpacing: "-0.0253em", fontWeight: "600"}], "label-1": ["0.875rem", {lineHeight: "1.25rem", letterSpacing: "0.0145em", fontWeight: "500"}], "caption-1": ["0.75rem", {lineHeight: "1rem", letterSpacing: "0.0252em", fontWeight: "400"}]}}}}</script></head><body class="bg-background-normal-alternative text-on-surface font-body-1 antialiased flex flex-col min-h-screen"><header class="fixed top-0 left-0 right-0 z-50 bg-background-elevated-normal/95 backdrop-blur-md shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-16 max-w-7xl mx-auto px-margin flex items-center justify-between gap-gutter"><div class="flex items-center gap-space-xl"><a class="flex items-center gap-space-sm" data-path="posts" href="#"><div class="w-8 h-8 rounded-xl bg-primary flex items-center justify-center text-on-primary font-heading-2 font-bold shadow-sm">M</div><span class="font-heading-1 text-heading-1 text-label-strong tracking-tight font-bold">Montage</span></a><nav class="hidden lg:flex items-center gap-space-xs" data-active-classes="bg-primary text-on-primary font-headline-2 rounded-xl"><a aria-current="page" class="px-space-md py-space-sm transition-colors bg-primary text-on-primary font-headline-2 rounded-xl" data-path="posts" href="#">게시글 목록</a><a class="px-space-md py-space-sm rounded-xl text-on-surface-variant font-headline-2 text-headline-2 hover:bg-surface-container hover:text-on-surface transition-colors" data-path="post-editor" href="#">글작성</a><a class="px-space-md py-space-sm rounded-xl text-on-surface-variant font-headline-2 text-headline-2 hover:bg-surface-container hover:text-on-surface transition-colors" data-path="categories" href="#">카테고리</a><a class="px-space-md py-space-sm rounded-xl text-on-surface-variant font-headline-2 text-headline-2 hover:bg-surface-container hover:text-on-surface transition-colors" data-path="quizzes" href="#">퀴즈 모음</a></nav></div><div class="flex items-center gap-space-md"><div class="hidden sm:flex items-center gap-space-sm"><a class="px-space-md py-space-sm rounded-xl font-label-1 text-label-1 text-label-normal hover:bg-surface-container hover:text-on-surface transition-colors" data-path="login" href="#">로그인</a><a class="px-space-md py-space-sm rounded-xl bg-primary text-on-primary font-label-1 text-label-1 hover:bg-primary-strong transition-colors" data-path="register" href="#">회원가입</a></div><a class="flex items-center gap-space-sm" data-path="user-profile" href="#" title="내 프로필"><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center text-on-primary"><span class="material-symbols-outlined text-[18px]">person</span></div></a></div></div></header><main class="w-full pt-16 bg-background-normal-alternative min-h-screen flex-1 pb-16"><div class="flex flex-col w-full">
+<div class="w-full max-w-7xl mx-auto px-margin py-space-xl flex flex-col gap-space-xl">
+<!-- Top Action Breadcrumb & Manage Bar -->
+<div class="flex flex-wrap items-center justify-between gap-space-md">
+<div class="flex items-center gap-space-xs text-on-surface-variant font-label-1 text-label-1">
+<a class="hover:text-label-strong transition-colors flex items-center gap-space-xs" data-path="posts" href="#">
+<span class="material-symbols-outlined text-[18px]">arrow_back</span>
+<span>게시글 목록</span>
+</a>
+<span>/</span>
+<span class="text-label-normal font-semibold">Post #1042</span>
+</div>
+<!-- Management Actions (PATCH / DELETE APIs) -->
+<div class="flex items-center gap-space-sm"><a href="#" data-path="quizzes" class="px-space-md py-space-sm rounded-lg bg-primary-fixed text-on-primary-fixed hover:bg-surface-container font-label-1 text-label-1 flex items-center gap-space-xs transition-colors shadow-sm"><span class="material-symbols-outlined text-[16px]">quiz</span><span>연계 퀴즈 풀기 / 생성</span></a>
+<button class="px-space-md py-space-sm rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface font-label-1 text-label-1 flex items-center gap-space-xs transition-colors shadow-sm" id="editPostBtn">
+<span class="material-symbols-outlined text-[16px]">edit_note</span>
+<span>수정</span>
+</button>
+<button class="px-space-md py-space-sm rounded-lg bg-error-container/20 hover:bg-error-container text-error font-label-1 text-label-1 flex items-center gap-space-xs transition-colors" id="deletePostBtn">
+<span class="material-symbols-outlined text-[16px]">delete_outline</span>
+<span>삭제</span>
+</button>
+</div>
+</div>
+<!-- Main Content Mosaic Layout -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-xl items-start">
+<!-- Left Column: Article Core & Comments (8 cols) -->
+<div class="lg:col-span-8 flex flex-col gap-space-xl">
+<!-- Post Card Container (1-3. GET /api/posts/{postId}) -->
+<article class="bg-background-elevated-normal rounded-xl p-space-xl shadow-sm flex flex-col gap-space-lg">
+<!-- Category & Metadata Header -->
+<div class="flex flex-col gap-space-sm">
+<div class="flex flex-wrap items-center justify-between gap-space-sm"><div class="flex items-center gap-space-xs"><span class="px-space-sm py-1 rounded-full bg-primary-fixed text-on-primary-fixed font-label-2 text-label-2 uppercase tracking-wider font-semibold">프론트엔드 엔지니어링</span><span class="px-1.5 py-0.5 rounded bg-surface-container font-caption-2 text-caption-2 text-on-surface-variant">category: cat_fe (id: 10)</span></div><div class="flex items-center gap-space-md text-on-surface-variant font-caption-1 text-caption-1"><div class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-[14px]">schedule</span><span>작성일(createdAt): 2025-02-27 10:15</span></div><div class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-[14px]">history</span><span>최종 수정(updatedAt): 2025-02-28 14:32</span></div></div></div>
+<h1 class="font-title-1 text-title-1 text-label-strong font-bold tracking-tight">
+              현대 웹 아키텍처의 리액티브 렌더링 파이프라인과 비동기 상태 격리 기법
+            </h1>
+<!-- Author & Date Details (API 1-3 Schema: author.nickname, author.id, createdAt) -->
+<div class="flex items-center justify-between pt-space-xs"><div class="flex items-center gap-space-sm"><div class="w-10 h-10 rounded-full bg-primary text-on-primary flex items-center justify-center font-heading-2 font-bold shadow-sm">D</div><div class="flex flex-col"><div class="flex items-center gap-space-xs"><span class="font-headline-1 text-headline-1 text-label-strong font-semibold">데브마에스트로</span><span class="text-caption-2 font-caption-2 text-label-assistive">(author.nickname)</span><span class="px-1.5 py-0.5 rounded bg-surface-container font-caption-2 text-caption-2 text-on-surface-variant">author.id: usr_9942</span></div><span class="font-caption-2 text-caption-2 text-on-surface-variant">게시글 고유 ID: post_1042</span></div></div></div>
+</div>
+<!-- Article Rich Media Banner -->
+<!-- Body Content Area (content) -->
+<div class="flex flex-col gap-space-md text-label-normal font-body-1-reading text-body-1-reading leading-relaxed">
+<p>
+              단일 페이지 애플리케이션(SPA) 및 대규모 대시보드 환경에서 빈번하게 발생하는 상태 불일치 문제는 렌더링 주기와 비동기 데이터 수화(Hydration) 타이밍의 불일치에서 기인합니다. 
+              상태 트리를 선언적으로 분리하고 마이크로 태스크 큐의 처리 주기를 고려한 비동기 상태 격리(Asynchronous State Isolation)를 적용하면 불필요한 재렌더링 비용을 획기적으로 낮출 수 있습니다.
+            </p>
+<div class="p-space-lg rounded-xl bg-surface-container-low flex flex-col gap-space-xs my-space-xs">
+<span class="font-headline-2 text-headline-2 text-label-strong font-bold">핵심 아키텍처 원칙 세 가지</span>
+<ul class="list-disc pl-5 flex flex-col gap-1 text-on-surface font-body-2 text-body-2">
+<li><strong>원자적 파이프라인 분리:</strong> 데이터 변이 지점과 프리젠테이션 뷰 컴포넌트의 라이프사이클을 디커플링.</li>
+<li><strong>비동기 락과 스냅샷 복원:</strong> 트랜잭션 단위 동시성 충돌 방지 및 안전한 롤백 보장.</li>
+<li><strong>결정론적 캐싱 버퍼링:</strong> 네트워크 왕복 오버헤드를 줄이기 위한 서브초 단위 메모리얼 캐시.</li>
+</ul>
+</div>
+<p>
+              특히 WebSocket이나 SSE(Server-Sent Events)와 같은 실시간 스트림 파이프라인과 결합될 때, DOM 쓰기 병목 현상은 더욱 극대화됩니다.
+              따라서 다음 계층 구조 다이어그램처럼 메시지 버퍼와 메인 스레드 렌더러 사이에 인터벌 배치를 두는 방식이 권장됩니다.
+            </p>
+<!-- Inline SVG Technical Diagram -->
+<p>
+              이러한 최적화를 통해 복잡한 시각화 대시보드 환경에서도 60fps를 안정적으로 유지하며, 불필요한 GC(가비지 컬렉션) 스파이크를 사전에 방지할 수 있습니다.
+            </p>
+</div>
+<!-- Reference URL Card (referenceUrl) -->
+<div class="mt-space-md p-space-md rounded-xl bg-surface-container-low flex items-center justify-between gap-space-md shadow-sm">
+<div class="flex items-center gap-space-md min-w-0">
+<div class="w-10 h-10 rounded-lg bg-surface flex items-center justify-center text-label-strong shrink-0 shadow-sm border border-line-solid-neutral">
+<span class="material-symbols-outlined text-[22px]">link</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-caption-1 text-caption-1 uppercase tracking-wider text-on-surface-variant font-semibold">참고 공식 문서 &amp; 자료 (referenceUrl)</span>
+<a class="font-headline-2 text-headline-2 text-label-strong hover:underline truncate" href="https://react.dev/reference/react/useTransition" rel="noopener noreferrer" target="_blank">
+                  https://react.dev/reference/react/useTransition
+                </a>
+</div>
+</div>
+<a class="p-space-sm rounded-lg hover:bg-surface-container text-on-surface-variant hover:text-on-surface shrink-0 transition-colors" href="https://react.dev/reference/react/useTransition" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[20px]">open_in_new</span>
+</a>
+</div>
+</article>
+<!-- Comments Section (3-1~3-4. GET, POST, PATCH, DELETE) -->
+<section class="bg-background-elevated-normal rounded-xl p-space-xl shadow-sm flex flex-col gap-space-lg">
+<div class="flex items-center justify-between pb-space-xs">
+<div class="flex items-center gap-space-sm">
+<h2 class="font-heading-1 text-heading-1 text-label-strong font-bold">댓글 목록</h2>
+<span class="px-2.5 py-0.5 rounded-full bg-primary font-label-2 text-label-2 font-bold text-on-primary">3</span>
+</div>
+<span class="font-caption-1 text-caption-1 text-on-surface-variant">정렬: 최신순</span>
+</div>
+<!-- 3-2. New Comment Input Form (POST /api/posts/{postId}/comments) -->
+<div class="p-space-md rounded-xl bg-surface-container-lowest flex flex-col gap-space-sm shadow-inner border border-line-solid-neutral">
+<div class="flex items-center gap-space-sm">
+<span class="font-label-2 text-label-2 text-on-surface-variant font-medium">작성자 식별자 (authorId):</span>
+<input class="px-space-sm py-1 rounded bg-background-elevated-normal text-on-surface font-label-2 text-label-2 outline-none focus:ring-1 focus:ring-label-strong w-36 shadow-sm border border-line-solid-normal" id="commentAuthorId" placeholder="authorId 입력" type="text" value="usr_current">
+</div>
+<textarea class="w-full p-space-md rounded-lg bg-background-elevated-normal text-on-surface placeholder:text-label-assistive font-body-2 text-body-2 outline-none focus:ring-1 focus:ring-label-strong transition-all resize-none shadow-sm border border-line-solid-normal" id="commentBodyInput" placeholder="게시글에 대한 댓글 내용을 입력하세요 (body)..." rows="3"></textarea>
+<div class="flex justify-end">
+<button class="px-space-lg py-space-sm rounded-lg bg-primary hover:bg-primary-strong text-on-primary font-label-1 text-label-1 font-semibold flex items-center gap-space-xs shadow transition-all active:scale-95" id="submitCommentBtn">
+<span class="material-symbols-outlined text-[18px]">send</span>
+<span>댓글 등록</span>
+</button>
+</div>
+</div>
+<!-- 3-1. Comments List Container -->
+<div class="flex flex-col gap-space-md" id="commentsList"><div class="p-space-md rounded-xl bg-surface-container-lowest flex flex-col gap-space-xs transition-colors hover:bg-surface-container-low border border-line-solid-neutral" data-comment-id="cmt_101"><div class="flex items-center justify-between"><div class="flex items-center gap-space-sm"><div class="w-8 h-8 rounded-full bg-secondary-container text-on-secondary-container flex items-center justify-center font-bold text-xs">K</div><div class="flex flex-col"><div class="flex items-center gap-space-xs"><span class="font-headline-2 text-headline-2 text-label-strong font-semibold">코드탐구자</span><span class="text-caption-2 font-caption-2 text-label-assistive">(author.nickname)</span><span class="px-1.5 py-0.5 rounded bg-surface-container font-caption-2 text-caption-2 text-on-surface-variant">author.id: usr_1001</span><span class="px-1.5 py-0.5 rounded bg-surface-container font-caption-2 text-caption-2 text-on-surface-variant">id: cmt_101</span><span class="px-1.5 py-0.5 rounded bg-surface-container font-caption-2 text-caption-2 text-on-surface-variant">postId: 1042</span></div><div class="flex items-center gap-space-sm text-caption-2 font-caption-2 text-on-surface-variant"><span>createdAt: 2025-02-27 15:40</span><span>updatedAt: 2025-02-27 15:40</span></div></div></div><div class="flex items-center gap-space-xs"><button class="edit-cmt-btn p-1 rounded hover:bg-surface-container text-on-surface-variant hover:text-label-strong transition-colors" title="수정 (PATCH /api/comments/cmt_101)"><span class="material-symbols-outlined text-[16px]">edit</span></button><button class="delete-cmt-btn p-1 rounded hover:bg-error-container/30 text-error transition-colors" title="삭제 (DELETE /api/comments/cmt_101)"><span class="material-symbols-outlined text-[16px]">delete</span></button></div></div><p class="font-body-2 text-body-2 text-label-normal pl-10">마이크로 태스크 큐의 스케줄링 시점에 따른 렌더 병목 제어 방법이 매우 인상적이네요. useTransition 내부 스케줄러와 어떻게 결합하는지 구체적인 코드 예시가 추가되면 더 좋을 것 같습니다!</p></div><div class="p-space-md rounded-xl bg-surface-container-lowest flex flex-col gap-space-xs transition-colors hover:bg-surface-container-low border border-line-solid-neutral" data-comment-id="cmt_102"><div class="flex items-center justify-between"><div class="flex items-center gap-space-sm"><div class="w-8 h-8 rounded-full bg-secondary-fixed text-on-secondary-fixed flex items-center justify-center font-bold text-xs">S</div><div class="flex flex-col"><div class="flex items-center gap-space-xs"><span class="font-headline-2 text-headline-2 text-label-strong font-semibold">시니어개발자L</span><span class="text-caption-2 font-caption-2 text-label-assistive">(author.nickname)</span><span class="px-1.5 py-0.5 rounded bg-surface-container font-caption-2 text-caption-2 text-on-surface-variant">author.id: usr_1002</span><span class="px-1.5 py-0.5 rounded bg-surface-container font-caption-2 text-caption-2 text-on-surface-variant">id: cmt_102</span><span class="px-1.5 py-0.5 rounded bg-surface-container font-caption-2 text-caption-2 text-on-surface-variant">postId: 1042</span></div><div class="flex items-center gap-space-sm text-caption-2 font-caption-2 text-on-surface-variant"><span>createdAt: 2025-02-27 17:10</span><span>updatedAt: 2025-02-27 18:22 (수정됨)</span></div></div></div><div class="flex items-center gap-space-xs"><button class="edit-cmt-btn p-1 rounded hover:bg-surface-container text-on-surface-variant hover:text-label-strong transition-colors" title="수정 (PATCH /api/comments/cmt_102)"><span class="material-symbols-outlined text-[16px]">edit</span></button><button class="delete-cmt-btn p-1 rounded hover:bg-error-container/30 text-error transition-colors" title="삭제 (DELETE /api/comments/cmt_102)"><span class="material-symbols-outlined text-[16px]">delete</span></button></div></div><p class="font-body-2 text-body-2 text-label-normal pl-10">프로덕션 환경에서 실시간 차트 업데이트 시 프레임 드랍이 심했는데 버퍼 큐 16ms 쓰로틀링 패턴을 적용해보니 렌더링 비용이 약 40% 절감되었습니다. 감사한 인사이트입니다.</p></div><div class="p-space-md rounded-xl bg-surface-container-lowest flex flex-col gap-space-xs transition-colors hover:bg-surface-container-low border border-line-solid-neutral" data-comment-id="cmt_103"><div class="flex items-center justify-between"><div class="flex items-center gap-space-sm"><div class="w-8 h-8 rounded-full bg-surface-container-highest text-on-surface-variant flex items-center justify-center font-bold text-xs">J</div><div class="flex flex-col"><div class="flex items-center gap-space-xs"><span class="font-headline-2 text-headline-2 text-label-strong font-semibold">정원사J</span><span class="text-caption-2 font-caption-2 text-label-assistive">(author.nickname)</span><span class="px-1.5 py-0.5 rounded bg-surface-container font-caption-2 text-caption-2 text-on-surface-variant">author.id: usr_1003</span><span class="px-1.5 py-0.5 rounded bg-surface-container font-caption-2 text-caption-2 text-on-surface-variant">id: cmt_103</span><span class="px-1.5 py-0.5 rounded bg-surface-container font-caption-2 text-caption-2 text-on-surface-variant">postId: 1042</span></div><div class="flex items-center gap-space-sm text-caption-2 font-caption-2 text-on-surface-variant"><span>createdAt: 2025-02-28 09:12</span><span>updatedAt: 2025-02-28 09:12</span></div></div></div><div class="flex items-center gap-space-xs"><button class="edit-cmt-btn p-1 rounded hover:bg-surface-container text-on-surface-variant hover:text-label-strong transition-colors" title="수정 (PATCH /api/comments/cmt_103)"><span class="material-symbols-outlined text-[16px]">edit</span></button><button class="delete-cmt-btn p-1 rounded hover:bg-error-container/30 text-error transition-colors" title="삭제 (DELETE /api/comments/cmt_103)"><span class="material-symbols-outlined text-[16px]">delete</span></button></div></div><p class="font-body-2 text-body-2 text-label-normal pl-10">복습 및 아키텍처 토론에 매우 유용하네요! 추가적인 사례 분석도 기대합니다.</p></div></div>
+<!-- Comments Pagination (page, size, totalElements) -->
+<div class="flex items-center justify-between pt-space-sm text-on-surface-variant font-label-2 text-label-2">
+<div>
+<span>총 <strong class="text-label-strong">3</strong>개 댓글 (page: 1, size: 10, totalElements: 3)</span>
+</div>
+<div class="flex items-center gap-space-xs">
+<button class="px-space-sm py-1 rounded bg-surface-container-low text-label-disable cursor-not-allowed flex items-center" disabled="">
+<span class="material-symbols-outlined text-[18px]">chevron_left</span>
+</button>
+<button class="w-7 h-7 rounded bg-primary text-on-primary font-bold flex items-center justify-center">1</button>
+<button class="px-space-sm py-1 rounded bg-surface-container hover:bg-surface-container-high text-on-surface flex items-center transition-colors">
+<span class="material-symbols-outlined text-[18px]">chevron_right</span>
+</button>
+</div>
+</div>
+</section>
+</div>
+<!-- Right Column: AI Summary (2-1. POST /api/posts/{postId}/summary) (4 cols) -->
+<div class="lg:col-span-4 flex flex-col gap-space-xl sticky top-20">
+<!-- 2-1. AI Post Summary Card -->
+<section class="bg-background-elevated-normal rounded-xl p-space-lg shadow-sm flex flex-col gap-space-md border border-line-solid-neutral">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-label-strong text-[22px]">auto_awesome</span>
+<h3 class="font-heading-2 text-heading-2 text-label-strong font-bold">AI 핵심 요약</h3>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-status-positive/10 text-status-positive font-caption-2 text-caption-2 font-bold flex items-center gap-1" id="summaryBadge">
+<span class="w-1.5 h-1.5 rounded-full bg-status-positive"></span>
+<span>생성 완료</span>
+</span>
+</div>
+<p class="font-caption-1 text-caption-1 text-on-surface-variant">
+            POST /api/posts/1042/summary 엔드포인트를 통해 LLM 엔진이 본문 지식을 추출하여 3줄 요약을 반환합니다.
+          </p>
+<!-- Action Button: Generate AI Summary (#FEECFB primary styled) -->
+<button class="w-full py-space-sm px-space-md rounded-lg bg-primary hover:bg-primary-strong text-on-primary font-label-1 text-label-1 font-semibold flex items-center justify-center gap-space-xs shadow transition-all active:scale-[0.98]" id="generateSummaryBtn">
+<span class="material-symbols-outlined text-[18px]">psychology</span>
+<span>AI 요약 다시 생성하기</span>
+</button>
+<!-- Summary Result Box (title, summary, postId mapping) -->
+<div class="p-space-md rounded-xl bg-secondary-fixed text-on-secondary-container flex flex-col gap-space-xs shadow-inner transition-all border border-secondary-fixed-dim" id="summaryResultContainer">
+<div class="flex items-center justify-between text-on-secondary-container/80 font-caption-2 text-caption-2 pb-1 border-b border-secondary-fixed-dim/50">
+<span class="font-semibold uppercase tracking-wider">AI Digest (API 2-1 응답)</span>
+<span>postId: 1042</span>
+</div>
+<h4 class="font-headline-2 text-headline-2 text-label-strong font-bold pt-1">
+              현대 웹 아키텍처의 리액티브 렌더링 파이프라인과 비동기 상태 격리 기법
+            </h4>
+<p class="font-body-2 text-body-2 text-on-secondary-container leading-relaxed" id="summaryText">
+              1. 렌더링 주기와 비동기 데이터 도달 시점 불일치로 발생하는 병목 현상을 진단.<br>
+              2. 마이크로 태스크 큐 및 16ms 버퍼 큐를 활용하여 UI 스레드 렌더링 부하 최소화.<br>
+              3. 원자적 분리와 결정론적 캐시 설계를 통해 고밀도 실시간 웹에서도 60fps 유지 가능.
+            </p>
+</div>
+</section>
+</div>
+</div>
+</div>
+</div>
+<script>
+  // Edit & Delete Post Mock Actions (1-4. PATCH /api/posts/{postId}, 1-5. DELETE /api/posts/{postId})
+  document.getElementById('editPostBtn')?.addEventListener('click', () => {
+    alert('PATCH /api/posts/1042 호출: 게시글 편집 모드로 전환합니다.');
+  });
+  
+  document.getElementById('deletePostBtn')?.addEventListener('click', () => {
+    if(confirm('게시글을 정말 삭제하시겠습니까? (DELETE /api/posts/1042)')) {
+      alert('게시글이 성공적으로 삭제되었습니다.');
+      window.location.hash = '#posts';
+    }
+  });
+
+  // AI Summary Generation Action (POST /api/posts/{postId}/summary)
+  const summaryBtn = document.getElementById('generateSummaryBtn');
+  const summaryText = document.getElementById('summaryText');
+  const summaryBadge = document.getElementById('summaryBadge');
+  
+  summaryBtn?.addEventListener('click', () => {
+    summaryBtn.disabled = true;
+    summaryBtn.classList.add('opacity-50');
+    summaryBadge.innerHTML = '<span class="w-1.5 h-1.5 rounded-full bg-status-cautionary animate-pulse"></span><span>생성 중...</span>';
+    summaryBadge.className = 'px-2 py-0.5 rounded-full bg-status-cautionary/10 text-status-cautionary font-caption-2 text-caption-2 font-bold flex items-center gap-1';
+    
+    setTimeout(() => {
+      summaryText.innerHTML = `
+        1. [동기화 최적화] 웹소켓 실시간 이벤트 인입 시 발생하는 메인 스레드 락 최소화 기법 입증.<br>
+        2. [지연 제어] 16ms 프레임 단위 분할 버퍼링을 통하여 렌더 파이프라인 과부하 방지.<br>
+        3. [상태 복구] 동시성 이슈 발생 시 원자적 스냅샷으로 안정적 롤백 메커니즘 제시.
+      `;
+      summaryBadge.innerHTML = '<span class="w-1.5 h-1.5 rounded-full bg-status-positive"></span><span>갱신 완료 (200)</span>';
+      summaryBadge.className = 'px-2 py-0.5 rounded-full bg-status-positive/10 text-status-positive font-caption-2 text-caption-2 font-bold flex items-center gap-1';
+      summaryBtn.disabled = false;
+      summaryBtn.classList.remove('opacity-50');
+    }, 800);
+  });
+
+  // Comments Submission & Mock Manage (3-2. POST, 3-3. PATCH, 3-4. DELETE)
+  document.getElementById('submitCommentBtn')?.addEventListener('click', () => {
+    const authorId = document.getElementById('commentAuthorId').value.trim();
+    const body = document.getElementById('commentBodyInput').value.trim();
+    if (!body) {
+      alert('댓글 내용을 입력해주세요.');
+      return;
+    }
+
+    const list = document.getElementById('commentsList');
+    const newComment = document.createElement('div');
+    newComment.className = 'p-space-md rounded-xl bg-surface-container-lowest flex flex-col gap-space-xs transition-colors hover:bg-surface-container-low border border-line-solid-neutral';
+    newComment.innerHTML = `
+      <div class="flex items-center justify-between">
+        <div class="flex items-center gap-space-sm">
+          <div class="w-8 h-8 rounded-full bg-primary text-on-primary flex items-center justify-center font-bold text-xs">
+            ${authorId.charAt(0).toUpperCase()}
+          </div>
+          <div class="flex items-center gap-space-xs">
+            <span class="font-headline-2 text-headline-2 text-label-strong font-semibold">${authorId}</span>
+            <span class="text-caption-2 font-caption-2 text-label-assistive">(${authorId})</span>
+          </div>
+          <span class="font-caption-2 text-caption-2 text-on-surface-variant">createdAt: 방금 전</span>
+        </div>
+        <div class="flex items-center gap-space-xs">
+          <button class="edit-cmt-btn p-1 rounded hover:bg-surface-container text-on-surface-variant hover:text-label-strong transition-colors" title="수정 (PATCH)">
+            <span class="material-symbols-outlined text-[16px]">edit</span>
+          </button>
+          <button class="delete-cmt-btn p-1 rounded hover:bg-error-container/30 text-error transition-colors" title="삭제 (DELETE)">
+            <span class="material-symbols-outlined text-[16px]">delete</span>
+          </button>
+        </div>
+      </div>
+      <p class="font-body-2 text-body-2 text-label-normal pl-10">${body}</p>
+    `;
+
+    list.prepend(newComment);
+    document.getElementById('commentBodyInput').value = '';
+    alert('POST /api/posts/1042/comments: 댓글이 성공적으로 등록되었습니다.');
+    attachCommentManageEvents();
+  });
+
+  function attachCommentManageEvents() {
+    document.querySelectorAll('.delete-cmt-btn').forEach(btn => {
+      btn.onclick = () => {
+        if(confirm('이 댓글을 삭제하시겠습니까? (DELETE /api/posts/1042/comments/{commentId})')) {
+          btn.closest('[data-comment-id], div.p-space-md').remove();
+        }
+      };
+    });
+
+    document.querySelectorAll('.edit-cmt-btn').forEach(btn => {
+      btn.onclick = () => {
+        const item = btn.closest('[data-comment-id], div.p-space-md');
+        const p = item.querySelector('p.font-body-2');
+        const prevText = p.textContent.trim();
+        const updated = prompt('댓글 내용 수정 (PATCH /api/posts/1042/comments/{commentId}):', prevText);
+        if (updated !== null && updated.trim() !== '') {
+          p.textContent = updated;
+        }
+      };
+    });
+  }
+  attachCommentManageEvents();
+</script></main><footer class="w-full bg-background-elevated-normal shadow-[0_-1px_8px_rgba(0,0,0,0.03)] border-t border-line-solid-normal shrink-0"><div class="max-w-7xl mx-auto px-margin py-space-md"><div class="flex flex-col sm:flex-row items-center justify-between gap-space-md"><div class="flex items-center gap-space-sm"><div class="w-6 h-6 rounded-lg bg-primary border border-line-solid-normal flex items-center justify-center text-on-primary font-bold text-xs">M</div><span class="text-sm text-label-strong font-bold">Montage Inc.</span><span class="text-xs text-on-surface-variant ml-space-xs">© 2025 Montage Inc. All rights reserved.</span></div><div class="flex items-center gap-space-md text-xs text-on-surface-variant"><a class="hover:text-on-surface transition-colors" data-path="terms" href="#">이용약관</a><a class="hover:text-on-surface transition-colors" data-path="privacy" href="#">개인정보처리방침</a><a class="hover:text-on-surface transition-colors" data-path="api-docs" href="#">API Docs</a></div></div></div></footer>
+
+
+</body></html>

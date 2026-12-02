@@ -1,0 +1,23 @@
+.page {
+  max-width: 720px;
+  padding: var(--space-xl);
+  border: 1px solid var(--color-semantic-line-solid-normal);
+  border-radius: var(--radius-12);
+  background: var(--color-semantic-background-elevated-normal);
+}
+
+.page h1,
+.page p {
+  margin: 0;
+}
+
+.eyebrow {
+  margin-bottom: var(--space-sm) !important;
+  color: var(--color-semantic-primary-normal);
+  font-weight: 600;
+}
+
+.description {
+  margin-top: var(--space-md) !important;
+  color: var(--color-semantic-label-alternative);
+}

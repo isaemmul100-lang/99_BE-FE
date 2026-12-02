@@ -1,0 +1,2393 @@
+{
+  "$description": "Montage 소스 코드에서 추출한 색상, 타이포그래피, 모서리 토큰.",
+  "meta": {
+    "sources": {
+      "color": [
+        "montage-web-main/packages/theme/src/theme/atomic/*.ts",
+        "montage-web-main/packages/theme/src/theme/semantic/index.ts",
+        "montage-web-main/packages/codemod/src/transforms/v4/semantic-token-map.ts"
+      ],
+      "typography": [
+        "montage-web-main/packages/core/src/components/typography/style.ts",
+        "montage-web-main/packages/theme/src/theme/typography/index.ts"
+      ],
+      "radius": "montage-web-main/packages/core/src/components/**/style.ts"
+    },
+    "alphaCalculation": "hex.substring(0, 7) + Math.round(opacity * 255).toString(16).padStart(2, \"0\").toUpperCase()",
+    "counts": {
+      "color": {
+        "atomic": 166,
+        "semantic": 62,
+        "total": 228
+      },
+      "typography": 19,
+      "spacing": 8,
+      "radius": 18
+    },
+    "duplicateNames": []
+  },
+  "color": {
+    "atomic": {
+      "blue.10": {
+        "$type": "color",
+        "$value": {
+          "light": "#001536",
+          "dark": "#001536"
+        },
+        "usage": "시맨틱 색상을 구성하는 blue 원시 팔레트의 10 단계에 사용."
+      },
+      "blue.20": {
+        "$type": "color",
+        "$value": {
+          "light": "#002966",
+          "dark": "#002966"
+        },
+        "usage": "시맨틱 색상을 구성하는 blue 원시 팔레트의 20 단계에 사용."
+      },
+      "blue.30": {
+        "$type": "color",
+        "$value": {
+          "light": "#003E9C",
+          "dark": "#003E9C"
+        },
+        "usage": "시맨틱 색상을 구성하는 blue 원시 팔레트의 30 단계에 사용."
+      },
+      "blue.40": {
+        "$type": "color",
+        "$value": {
+          "light": "#0054D1",
+          "dark": "#0054D1"
+        },
+        "usage": "시맨틱 색상을 구성하는 blue 원시 팔레트의 40 단계에 사용."
+      },
+      "blue.45": {
+        "$type": "color",
+        "$value": {
+          "light": "#005EEB",
+          "dark": "#005EEB"
+        },
+        "usage": "시맨틱 색상을 구성하는 blue 원시 팔레트의 45 단계에 사용."
+      },
+      "blue.50": {
+        "$type": "color",
+        "$value": {
+          "light": "#0066FF",
+          "dark": "#0066FF"
+        },
+        "usage": "시맨틱 색상을 구성하는 blue 원시 팔레트의 50 단계에 사용."
+      },
+      "blue.55": {
+        "$type": "color",
+        "$value": {
+          "light": "#1A75FF",
+          "dark": "#1A75FF"
+        },
+        "usage": "시맨틱 색상을 구성하는 blue 원시 팔레트의 55 단계에 사용."
+      },
+      "blue.60": {
+        "$type": "color",
+        "$value": {
+          "light": "#3385FF",
+          "dark": "#3385FF"
+        },
+        "usage": "시맨틱 색상을 구성하는 blue 원시 팔레트의 60 단계에 사용."
+      },
+      "blue.65": {
+        "$type": "color",
+        "$value": {
+          "light": "#4F95FF",
+          "dark": "#4F95FF"
+        },
+        "usage": "시맨틱 색상을 구성하는 blue 원시 팔레트의 65 단계에 사용."
+      },
+      "blue.70": {
+        "$type": "color",
+        "$value": {
+          "light": "#69A5FF",
+          "dark": "#69A5FF"
+        },
+        "usage": "시맨틱 색상을 구성하는 blue 원시 팔레트의 70 단계에 사용."
+      },
+      "blue.80": {
+        "$type": "color",
+        "$value": {
+          "light": "#9EC5FF",
+          "dark": "#9EC5FF"
+        },
+        "usage": "시맨틱 색상을 구성하는 blue 원시 팔레트의 80 단계에 사용."
+      },
+      "blue.90": {
+        "$type": "color",
+        "$value": {
+          "light": "#C9DEFE",
+          "dark": "#C9DEFE"
+        },
+        "usage": "시맨틱 색상을 구성하는 blue 원시 팔레트의 90 단계에 사용."
+      },
+      "blue.95": {
+        "$type": "color",
+        "$value": {
+          "light": "#EAF2FE",
+          "dark": "#EAF2FE"
+        },
+        "usage": "시맨틱 색상을 구성하는 blue 원시 팔레트의 95 단계에 사용."
+      },
+      "blue.99": {
+        "$type": "color",
+        "$value": {
+          "light": "#F7FBFF",
+          "dark": "#F7FBFF"
+        },
+        "usage": "시맨틱 색상을 구성하는 blue 원시 팔레트의 99 단계에 사용."
+      },
+      "common.0": {
+        "$type": "color",
+        "$value": {
+          "light": "#000000",
+          "dark": "#000000"
+        },
+        "usage": "테마와 무관한 고정 검은색 원시 색상으로 사용."
+      },
+      "common.100": {
+        "$type": "color",
+        "$value": {
+          "light": "#ffffff",
+          "dark": "#ffffff"
+        },
+        "usage": "테마와 무관한 고정 흰색 원시 색상으로 사용."
+      },
+      "coolNeutral.5": {
+        "$type": "color",
+        "$value": {
+          "light": "#0F0F10",
+          "dark": "#0F0F10"
+        },
+        "usage": "시맨틱 색상을 구성하는 coolNeutral 원시 팔레트의 5 단계에 사용."
+      },
+      "coolNeutral.7": {
+        "$type": "color",
+        "$value": {
+          "light": "#141415",
+          "dark": "#141415"
+        },
+        "usage": "시맨틱 색상을 구성하는 coolNeutral 원시 팔레트의 7 단계에 사용."
+      },
+      "coolNeutral.10": {
+        "$type": "color",
+        "$value": {
+          "light": "#171719",
+          "dark": "#171719"
+        },
+        "usage": "시맨틱 색상을 구성하는 coolNeutral 원시 팔레트의 10 단계에 사용."
+      },
+      "coolNeutral.15": {
+        "$type": "color",
+        "$value": {
+          "light": "#1B1C1E",
+          "dark": "#1B1C1E"
+        },
+        "usage": "시맨틱 색상을 구성하는 coolNeutral 원시 팔레트의 15 단계에 사용."
+      },
+      "coolNeutral.17": {
+        "$type": "color",
+        "$value": {
+          "light": "#212225",
+          "dark": "#212225"
+        },
+        "usage": "시맨틱 색상을 구성하는 coolNeutral 원시 팔레트의 17 단계에 사용."
+      },
+      "coolNeutral.20": {
+        "$type": "color",
+        "$value": {
+          "light": "#292A2D",
+          "dark": "#292A2D"
+        },
+        "usage": "시맨틱 색상을 구성하는 coolNeutral 원시 팔레트의 20 단계에 사용."
+      },
+      "coolNeutral.22": {
+        "$type": "color",
+        "$value": {
+          "light": "#2E2F33",
+          "dark": "#2E2F33"
+        },
+        "usage": "시맨틱 색상을 구성하는 coolNeutral 원시 팔레트의 22 단계에 사용."
+      },
+      "coolNeutral.23": {
+        "$type": "color",
+        "$value": {
+          "light": "#333438",
+          "dark": "#333438"
+        },
+        "usage": "시맨틱 색상을 구성하는 coolNeutral 원시 팔레트의 23 단계에 사용."
+      },
+      "coolNeutral.25": {
+        "$type": "color",
+        "$value": {
+          "light": "#37383C",
+          "dark": "#37383C"
+        },
+        "usage": "시맨틱 색상을 구성하는 coolNeutral 원시 팔레트의 25 단계에 사용."
+      },
+      "coolNeutral.30": {
+        "$type": "color",
+        "$value": {
+          "light": "#46474C",
+          "dark": "#46474C"
+        },
+        "usage": "시맨틱 색상을 구성하는 coolNeutral 원시 팔레트의 30 단계에 사용."
+      },
+      "coolNeutral.40": {
+        "$type": "color",
+        "$value": {
+          "light": "#5A5C63",
+          "dark": "#5A5C63"
+        },
+        "usage": "시맨틱 색상을 구성하는 coolNeutral 원시 팔레트의 40 단계에 사용."
+      },
+      "coolNeutral.50": {
+        "$type": "color",
+        "$value": {
+          "light": "#70737C",
+          "dark": "#70737C"
+        },
+        "usage": "시맨틱 색상을 구성하는 coolNeutral 원시 팔레트의 50 단계에 사용."
+      },
+      "coolNeutral.60": {
+        "$type": "color",
+        "$value": {
+          "light": "#878A93",
+          "dark": "#878A93"
+        },
+        "usage": "시맨틱 색상을 구성하는 coolNeutral 원시 팔레트의 60 단계에 사용."
+      },
+      "coolNeutral.70": {
+        "$type": "color",
+        "$value": {
+          "light": "#989BA2",
+          "dark": "#989BA2"
+        },
+        "usage": "시맨틱 색상을 구성하는 coolNeutral 원시 팔레트의 70 단계에 사용."
+      },
+      "coolNeutral.80": {
+        "$type": "color",
+        "$value": {
+          "light": "#AEB0B6",
+          "dark": "#AEB0B6"
+        },
+        "usage": "시맨틱 색상을 구성하는 coolNeutral 원시 팔레트의 80 단계에 사용."
+      },
+      "coolNeutral.90": {
+        "$type": "color",
+        "$value": {
+          "light": "#C2C4C8",
+          "dark": "#C2C4C8"
+        },
+        "usage": "시맨틱 색상을 구성하는 coolNeutral 원시 팔레트의 90 단계에 사용."
+      },
+      "coolNeutral.95": {
+        "$type": "color",
+        "$value": {
+          "light": "#DBDCDF",
+          "dark": "#DBDCDF"
+        },
+        "usage": "시맨틱 색상을 구성하는 coolNeutral 원시 팔레트의 95 단계에 사용."
+      },
+      "coolNeutral.96": {
+        "$type": "color",
+        "$value": {
+          "light": "#E1E2E4",
+          "dark": "#E1E2E4"
+        },
+        "usage": "시맨틱 색상을 구성하는 coolNeutral 원시 팔레트의 96 단계에 사용."
+      },
+      "coolNeutral.97": {
+        "$type": "color",
+        "$value": {
+          "light": "#EAEBEC",
+          "dark": "#EAEBEC"
+        },
+        "usage": "시맨틱 색상을 구성하는 coolNeutral 원시 팔레트의 97 단계에 사용."
+      },
+      "coolNeutral.98": {
+        "$type": "color",
+        "$value": {
+          "light": "#F4F4F5",
+          "dark": "#F4F4F5"
+        },
+        "usage": "시맨틱 색상을 구성하는 coolNeutral 원시 팔레트의 98 단계에 사용."
+      },
+      "coolNeutral.99": {
+        "$type": "color",
+        "$value": {
+          "light": "#F7F7F8",
+          "dark": "#F7F7F8"
+        },
+        "usage": "시맨틱 색상을 구성하는 coolNeutral 원시 팔레트의 99 단계에 사용."
+      },
+      "cyan.10": {
+        "$type": "color",
+        "$value": {
+          "light": "#00252B",
+          "dark": "#00252B"
+        },
+        "usage": "시맨틱 색상을 구성하는 cyan 원시 팔레트의 10 단계에 사용."
+      },
+      "cyan.20": {
+        "$type": "color",
+        "$value": {
+          "light": "#004854",
+          "dark": "#004854"
+        },
+        "usage": "시맨틱 색상을 구성하는 cyan 원시 팔레트의 20 단계에 사용."
+      },
+      "cyan.30": {
+        "$type": "color",
+        "$value": {
+          "light": "#006F82",
+          "dark": "#006F82"
+        },
+        "usage": "시맨틱 색상을 구성하는 cyan 원시 팔레트의 30 단계에 사용."
+      },
+      "cyan.40": {
+        "$type": "color",
+        "$value": {
+          "light": "#0098B2",
+          "dark": "#0098B2"
+        },
+        "usage": "시맨틱 색상을 구성하는 cyan 원시 팔레트의 40 단계에 사용."
+      },
+      "cyan.50": {
+        "$type": "color",
+        "$value": {
+          "light": "#00BDDE",
+          "dark": "#00BDDE"
+        },
+        "usage": "시맨틱 색상을 구성하는 cyan 원시 팔레트의 50 단계에 사용."
+      },
+      "cyan.60": {
+        "$type": "color",
+        "$value": {
+          "light": "#28D0ED",
+          "dark": "#28D0ED"
+        },
+        "usage": "시맨틱 색상을 구성하는 cyan 원시 팔레트의 60 단계에 사용."
+      },
+      "cyan.70": {
+        "$type": "color",
+        "$value": {
+          "light": "#57DFF7",
+          "dark": "#57DFF7"
+        },
+        "usage": "시맨틱 색상을 구성하는 cyan 원시 팔레트의 70 단계에 사용."
+      },
+      "cyan.80": {
+        "$type": "color",
+        "$value": {
+          "light": "#8AEDFF",
+          "dark": "#8AEDFF"
+        },
+        "usage": "시맨틱 색상을 구성하는 cyan 원시 팔레트의 80 단계에 사용."
+      },
+      "cyan.90": {
+        "$type": "color",
+        "$value": {
+          "light": "#B5F4FF",
+          "dark": "#B5F4FF"
+        },
+        "usage": "시맨틱 색상을 구성하는 cyan 원시 팔레트의 90 단계에 사용."
+      },
+      "cyan.95": {
+        "$type": "color",
+        "$value": {
+          "light": "#DEFAFF",
+          "dark": "#DEFAFF"
+        },
+        "usage": "시맨틱 색상을 구성하는 cyan 원시 팔레트의 95 단계에 사용."
+      },
+      "cyan.99": {
+        "$type": "color",
+        "$value": {
+          "light": "#F7FEFF",
+          "dark": "#F7FEFF"
+        },
+        "usage": "시맨틱 색상을 구성하는 cyan 원시 팔레트의 99 단계에 사용."
+      },
+      "green.10": {
+        "$type": "color",
+        "$value": {
+          "light": "#00240C",
+          "dark": "#00240C"
+        },
+        "usage": "시맨틱 색상을 구성하는 green 원시 팔레트의 10 단계에 사용."
+      },
+      "green.20": {
+        "$type": "color",
+        "$value": {
+          "light": "#004517",
+          "dark": "#004517"
+        },
+        "usage": "시맨틱 색상을 구성하는 green 원시 팔레트의 20 단계에 사용."
+      },
+      "green.30": {
+        "$type": "color",
+        "$value": {
+          "light": "#006E25",
+          "dark": "#006E25"
+        },
+        "usage": "시맨틱 색상을 구성하는 green 원시 팔레트의 30 단계에 사용."
+      },
+      "green.40": {
+        "$type": "color",
+        "$value": {
+          "light": "#009632",
+          "dark": "#009632"
+        },
+        "usage": "시맨틱 색상을 구성하는 green 원시 팔레트의 40 단계에 사용."
+      },
+      "green.50": {
+        "$type": "color",
+        "$value": {
+          "light": "#00BF40",
+          "dark": "#00BF40"
+        },
+        "usage": "시맨틱 색상을 구성하는 green 원시 팔레트의 50 단계에 사용."
+      },
+      "green.60": {
+        "$type": "color",
+        "$value": {
+          "light": "#1ED45A",
+          "dark": "#1ED45A"
+        },
+        "usage": "시맨틱 색상을 구성하는 green 원시 팔레트의 60 단계에 사용."
+      },
+      "green.70": {
+        "$type": "color",
+        "$value": {
+          "light": "#49E57D",
+          "dark": "#49E57D"
+        },
+        "usage": "시맨틱 색상을 구성하는 green 원시 팔레트의 70 단계에 사용."
+      },
+      "green.80": {
+        "$type": "color",
+        "$value": {
+          "light": "#7DF5A5",
+          "dark": "#7DF5A5"
+        },
+        "usage": "시맨틱 색상을 구성하는 green 원시 팔레트의 80 단계에 사용."
+      },
+      "green.90": {
+        "$type": "color",
+        "$value": {
+          "light": "#ACFCC7",
+          "dark": "#ACFCC7"
+        },
+        "usage": "시맨틱 색상을 구성하는 green 원시 팔레트의 90 단계에 사용."
+      },
+      "green.95": {
+        "$type": "color",
+        "$value": {
+          "light": "#D9FFE6",
+          "dark": "#D9FFE6"
+        },
+        "usage": "시맨틱 색상을 구성하는 green 원시 팔레트의 95 단계에 사용."
+      },
+      "green.99": {
+        "$type": "color",
+        "$value": {
+          "light": "#F2FFF6",
+          "dark": "#F2FFF6"
+        },
+        "usage": "시맨틱 색상을 구성하는 green 원시 팔레트의 99 단계에 사용."
+      },
+      "lightBlue.10": {
+        "$type": "color",
+        "$value": {
+          "light": "#002130",
+          "dark": "#002130"
+        },
+        "usage": "시맨틱 색상을 구성하는 lightBlue 원시 팔레트의 10 단계에 사용."
+      },
+      "lightBlue.20": {
+        "$type": "color",
+        "$value": {
+          "light": "#004261",
+          "dark": "#004261"
+        },
+        "usage": "시맨틱 색상을 구성하는 lightBlue 원시 팔레트의 20 단계에 사용."
+      },
+      "lightBlue.30": {
+        "$type": "color",
+        "$value": {
+          "light": "#006796",
+          "dark": "#006796"
+        },
+        "usage": "시맨틱 색상을 구성하는 lightBlue 원시 팔레트의 30 단계에 사용."
+      },
+      "lightBlue.40": {
+        "$type": "color",
+        "$value": {
+          "light": "#008DCF",
+          "dark": "#008DCF"
+        },
+        "usage": "시맨틱 색상을 구성하는 lightBlue 원시 팔레트의 40 단계에 사용."
+      },
+      "lightBlue.50": {
+        "$type": "color",
+        "$value": {
+          "light": "#00AEFF",
+          "dark": "#00AEFF"
+        },
+        "usage": "시맨틱 색상을 구성하는 lightBlue 원시 팔레트의 50 단계에 사용."
+      },
+      "lightBlue.60": {
+        "$type": "color",
+        "$value": {
+          "light": "#3DC2FF",
+          "dark": "#3DC2FF"
+        },
+        "usage": "시맨틱 색상을 구성하는 lightBlue 원시 팔레트의 60 단계에 사용."
+      },
+      "lightBlue.70": {
+        "$type": "color",
+        "$value": {
+          "light": "#70D2FF",
+          "dark": "#70D2FF"
+        },
+        "usage": "시맨틱 색상을 구성하는 lightBlue 원시 팔레트의 70 단계에 사용."
+      },
+      "lightBlue.80": {
+        "$type": "color",
+        "$value": {
+          "light": "#A1E1FF",
+          "dark": "#A1E1FF"
+        },
+        "usage": "시맨틱 색상을 구성하는 lightBlue 원시 팔레트의 80 단계에 사용."
+      },
+      "lightBlue.90": {
+        "$type": "color",
+        "$value": {
+          "light": "#C4ECFE",
+          "dark": "#C4ECFE"
+        },
+        "usage": "시맨틱 색상을 구성하는 lightBlue 원시 팔레트의 90 단계에 사용."
+      },
+      "lightBlue.95": {
+        "$type": "color",
+        "$value": {
+          "light": "#E5F6FE",
+          "dark": "#E5F6FE"
+        },
+        "usage": "시맨틱 색상을 구성하는 lightBlue 원시 팔레트의 95 단계에 사용."
+      },
+      "lightBlue.99": {
+        "$type": "color",
+        "$value": {
+          "light": "#F7FDFF",
+          "dark": "#F7FDFF"
+        },
+        "usage": "시맨틱 색상을 구성하는 lightBlue 원시 팔레트의 99 단계에 사용."
+      },
+      "lime.10": {
+        "$type": "color",
+        "$value": {
+          "light": "#112900",
+          "dark": "#112900"
+        },
+        "usage": "시맨틱 색상을 구성하는 lime 원시 팔레트의 10 단계에 사용."
+      },
+      "lime.20": {
+        "$type": "color",
+        "$value": {
+          "light": "#225200",
+          "dark": "#225200"
+        },
+        "usage": "시맨틱 색상을 구성하는 lime 원시 팔레트의 20 단계에 사용."
+      },
+      "lime.30": {
+        "$type": "color",
+        "$value": {
+          "light": "#347D00",
+          "dark": "#347D00"
+        },
+        "usage": "시맨틱 색상을 구성하는 lime 원시 팔레트의 30 단계에 사용."
+      },
+      "lime.37": {
+        "$type": "color",
+        "$value": {
+          "light": "#429E00",
+          "dark": "#429E00"
+        },
+        "usage": "시맨틱 색상을 구성하는 lime 원시 팔레트의 37 단계에 사용."
+      },
+      "lime.40": {
+        "$type": "color",
+        "$value": {
+          "light": "#48AD00",
+          "dark": "#48AD00"
+        },
+        "usage": "시맨틱 색상을 구성하는 lime 원시 팔레트의 40 단계에 사용."
+      },
+      "lime.50": {
+        "$type": "color",
+        "$value": {
+          "light": "#58CF04",
+          "dark": "#58CF04"
+        },
+        "usage": "시맨틱 색상을 구성하는 lime 원시 팔레트의 50 단계에 사용."
+      },
+      "lime.60": {
+        "$type": "color",
+        "$value": {
+          "light": "#6BE016",
+          "dark": "#6BE016"
+        },
+        "usage": "시맨틱 색상을 구성하는 lime 원시 팔레트의 60 단계에 사용."
+      },
+      "lime.70": {
+        "$type": "color",
+        "$value": {
+          "light": "#88F03E",
+          "dark": "#88F03E"
+        },
+        "usage": "시맨틱 색상을 구성하는 lime 원시 팔레트의 70 단계에 사용."
+      },
+      "lime.80": {
+        "$type": "color",
+        "$value": {
+          "light": "#AEF779",
+          "dark": "#AEF779"
+        },
+        "usage": "시맨틱 색상을 구성하는 lime 원시 팔레트의 80 단계에 사용."
+      },
+      "lime.90": {
+        "$type": "color",
+        "$value": {
+          "light": "#CCFCA9",
+          "dark": "#CCFCA9"
+        },
+        "usage": "시맨틱 색상을 구성하는 lime 원시 팔레트의 90 단계에 사용."
+      },
+      "lime.95": {
+        "$type": "color",
+        "$value": {
+          "light": "#E6FFD4",
+          "dark": "#E6FFD4"
+        },
+        "usage": "시맨틱 색상을 구성하는 lime 원시 팔레트의 95 단계에 사용."
+      },
+      "lime.99": {
+        "$type": "color",
+        "$value": {
+          "light": "#F8FFF2",
+          "dark": "#F8FFF2"
+        },
+        "usage": "시맨틱 색상을 구성하는 lime 원시 팔레트의 99 단계에 사용."
+      },
+      "neutral.5": {
+        "$type": "color",
+        "$value": {
+          "light": "#0F0F0F",
+          "dark": "#0F0F0F"
+        },
+        "usage": "시맨틱 색상을 구성하는 neutral 원시 팔레트의 5 단계에 사용."
+      },
+      "neutral.10": {
+        "$type": "color",
+        "$value": {
+          "light": "#171717",
+          "dark": "#171717"
+        },
+        "usage": "시맨틱 색상을 구성하는 neutral 원시 팔레트의 10 단계에 사용."
+      },
+      "neutral.15": {
+        "$type": "color",
+        "$value": {
+          "light": "#1C1C1C",
+          "dark": "#1C1C1C"
+        },
+        "usage": "시맨틱 색상을 구성하는 neutral 원시 팔레트의 15 단계에 사용."
+      },
+      "neutral.20": {
+        "$type": "color",
+        "$value": {
+          "light": "#2A2A2A",
+          "dark": "#2A2A2A"
+        },
+        "usage": "시맨틱 색상을 구성하는 neutral 원시 팔레트의 20 단계에 사용."
+      },
+      "neutral.22": {
+        "$type": "color",
+        "$value": {
+          "light": "#303030",
+          "dark": "#303030"
+        },
+        "usage": "시맨틱 색상을 구성하는 neutral 원시 팔레트의 22 단계에 사용."
+      },
+      "neutral.30": {
+        "$type": "color",
+        "$value": {
+          "light": "#474747",
+          "dark": "#474747"
+        },
+        "usage": "시맨틱 색상을 구성하는 neutral 원시 팔레트의 30 단계에 사용."
+      },
+      "neutral.40": {
+        "$type": "color",
+        "$value": {
+          "light": "#5C5C5C",
+          "dark": "#5C5C5C"
+        },
+        "usage": "시맨틱 색상을 구성하는 neutral 원시 팔레트의 40 단계에 사용."
+      },
+      "neutral.50": {
+        "$type": "color",
+        "$value": {
+          "light": "#737373",
+          "dark": "#737373"
+        },
+        "usage": "시맨틱 색상을 구성하는 neutral 원시 팔레트의 50 단계에 사용."
+      },
+      "neutral.60": {
+        "$type": "color",
+        "$value": {
+          "light": "#8A8A8A",
+          "dark": "#8A8A8A"
+        },
+        "usage": "시맨틱 색상을 구성하는 neutral 원시 팔레트의 60 단계에 사용."
+      },
+      "neutral.70": {
+        "$type": "color",
+        "$value": {
+          "light": "#9B9B9B",
+          "dark": "#9B9B9B"
+        },
+        "usage": "시맨틱 색상을 구성하는 neutral 원시 팔레트의 70 단계에 사용."
+      },
+      "neutral.80": {
+        "$type": "color",
+        "$value": {
+          "light": "#B0B0B0",
+          "dark": "#B0B0B0"
+        },
+        "usage": "시맨틱 색상을 구성하는 neutral 원시 팔레트의 80 단계에 사용."
+      },
+      "neutral.90": {
+        "$type": "color",
+        "$value": {
+          "light": "#C4C4C4",
+          "dark": "#C4C4C4"
+        },
+        "usage": "시맨틱 색상을 구성하는 neutral 원시 팔레트의 90 단계에 사용."
+      },
+      "neutral.95": {
+        "$type": "color",
+        "$value": {
+          "light": "#DCDCDC",
+          "dark": "#DCDCDC"
+        },
+        "usage": "시맨틱 색상을 구성하는 neutral 원시 팔레트의 95 단계에 사용."
+      },
+      "neutral.99": {
+        "$type": "color",
+        "$value": {
+          "light": "#F7F7F7",
+          "dark": "#F7F7F7"
+        },
+        "usage": "시맨틱 색상을 구성하는 neutral 원시 팔레트의 99 단계에 사용."
+      },
+      "orange.10": {
+        "$type": "color",
+        "$value": {
+          "light": "#361E00",
+          "dark": "#361E00"
+        },
+        "usage": "시맨틱 색상을 구성하는 orange 원시 팔레트의 10 단계에 사용."
+      },
+      "orange.20": {
+        "$type": "color",
+        "$value": {
+          "light": "#663A00",
+          "dark": "#663A00"
+        },
+        "usage": "시맨틱 색상을 구성하는 orange 원시 팔레트의 20 단계에 사용."
+      },
+      "orange.30": {
+        "$type": "color",
+        "$value": {
+          "light": "#9C5800",
+          "dark": "#9C5800"
+        },
+        "usage": "시맨틱 색상을 구성하는 orange 원시 팔레트의 30 단계에 사용."
+      },
+      "orange.39": {
+        "$type": "color",
+        "$value": {
+          "light": "#D17600",
+          "dark": "#D17600"
+        },
+        "usage": "시맨틱 색상을 구성하는 orange 원시 팔레트의 39 단계에 사용."
+      },
+      "orange.40": {
+        "$type": "color",
+        "$value": {
+          "light": "#D47800",
+          "dark": "#D47800"
+        },
+        "usage": "시맨틱 색상을 구성하는 orange 원시 팔레트의 40 단계에 사용."
+      },
+      "orange.50": {
+        "$type": "color",
+        "$value": {
+          "light": "#FF9200",
+          "dark": "#FF9200"
+        },
+        "usage": "시맨틱 색상을 구성하는 orange 원시 팔레트의 50 단계에 사용."
+      },
+      "orange.60": {
+        "$type": "color",
+        "$value": {
+          "light": "#FFA938",
+          "dark": "#FFA938"
+        },
+        "usage": "시맨틱 색상을 구성하는 orange 원시 팔레트의 60 단계에 사용."
+      },
+      "orange.70": {
+        "$type": "color",
+        "$value": {
+          "light": "#FFC06E",
+          "dark": "#FFC06E"
+        },
+        "usage": "시맨틱 색상을 구성하는 orange 원시 팔레트의 70 단계에 사용."
+      },
+      "orange.80": {
+        "$type": "color",
+        "$value": {
+          "light": "#FFD49C",
+          "dark": "#FFD49C"
+        },
+        "usage": "시맨틱 색상을 구성하는 orange 원시 팔레트의 80 단계에 사용."
+      },
+      "orange.90": {
+        "$type": "color",
+        "$value": {
+          "light": "#FEE6C6",
+          "dark": "#FEE6C6"
+        },
+        "usage": "시맨틱 색상을 구성하는 orange 원시 팔레트의 90 단계에 사용."
+      },
+      "orange.95": {
+        "$type": "color",
+        "$value": {
+          "light": "#FEF4E6",
+          "dark": "#FEF4E6"
+        },
+        "usage": "시맨틱 색상을 구성하는 orange 원시 팔레트의 95 단계에 사용."
+      },
+      "orange.99": {
+        "$type": "color",
+        "$value": {
+          "light": "#FFFCF7",
+          "dark": "#FFFCF7"
+        },
+        "usage": "시맨틱 색상을 구성하는 orange 원시 팔레트의 99 단계에 사용."
+      },
+      "pink.10": {
+        "$type": "color",
+        "$value": {
+          "light": "#3D0133",
+          "dark": "#3D0133"
+        },
+        "usage": "시맨틱 색상을 구성하는 pink 원시 팔레트의 10 단계에 사용."
+      },
+      "pink.20": {
+        "$type": "color",
+        "$value": {
+          "light": "#730560",
+          "dark": "#730560"
+        },
+        "usage": "시맨틱 색상을 구성하는 pink 원시 팔레트의 20 단계에 사용."
+      },
+      "pink.30": {
+        "$type": "color",
+        "$value": {
+          "light": "#A81690",
+          "dark": "#A81690"
+        },
+        "usage": "시맨틱 색상을 구성하는 pink 원시 팔레트의 30 단계에 사용."
+      },
+      "pink.40": {
+        "$type": "color",
+        "$value": {
+          "light": "#D331B8",
+          "dark": "#D331B8"
+        },
+        "usage": "시맨틱 색상을 구성하는 pink 원시 팔레트의 40 단계에 사용."
+      },
+      "pink.46": {
+        "$type": "color",
+        "$value": {
+          "light": "#E846CD",
+          "dark": "#E846CD"
+        },
+        "usage": "시맨틱 색상을 구성하는 pink 원시 팔레트의 46 단계에 사용."
+      },
+      "pink.50": {
+        "$type": "color",
+        "$value": {
+          "light": "#F553DA",
+          "dark": "#F553DA"
+        },
+        "usage": "시맨틱 색상을 구성하는 pink 원시 팔레트의 50 단계에 사용."
+      },
+      "pink.60": {
+        "$type": "color",
+        "$value": {
+          "light": "#FA73E3",
+          "dark": "#FA73E3"
+        },
+        "usage": "시맨틱 색상을 구성하는 pink 원시 팔레트의 60 단계에 사용."
+      },
+      "pink.70": {
+        "$type": "color",
+        "$value": {
+          "light": "#FF94ED",
+          "dark": "#FF94ED"
+        },
+        "usage": "시맨틱 색상을 구성하는 pink 원시 팔레트의 70 단계에 사용."
+      },
+      "pink.80": {
+        "$type": "color",
+        "$value": {
+          "light": "#FFB8F3",
+          "dark": "#FFB8F3"
+        },
+        "usage": "시맨틱 색상을 구성하는 pink 원시 팔레트의 80 단계에 사용."
+      },
+      "pink.90": {
+        "$type": "color",
+        "$value": {
+          "light": "#FED3F7",
+          "dark": "#FED3F7"
+        },
+        "usage": "시맨틱 색상을 구성하는 pink 원시 팔레트의 90 단계에 사용."
+      },
+      "pink.95": {
+        "$type": "color",
+        "$value": {
+          "light": "#FEECFB",
+          "dark": "#FEECFB"
+        },
+        "usage": "시맨틱 색상을 구성하는 pink 원시 팔레트의 95 단계에 사용."
+      },
+      "pink.99": {
+        "$type": "color",
+        "$value": {
+          "light": "#FFFAFE",
+          "dark": "#FFFAFE"
+        },
+        "usage": "시맨틱 색상을 구성하는 pink 원시 팔레트의 99 단계에 사용."
+      },
+      "purple.10": {
+        "$type": "color",
+        "$value": {
+          "light": "#290247",
+          "dark": "#290247"
+        },
+        "usage": "시맨틱 색상을 구성하는 purple 원시 팔레트의 10 단계에 사용."
+      },
+      "purple.20": {
+        "$type": "color",
+        "$value": {
+          "light": "#580A7D",
+          "dark": "#580A7D"
+        },
+        "usage": "시맨틱 색상을 구성하는 purple 원시 팔레트의 20 단계에 사용."
+      },
+      "purple.30": {
+        "$type": "color",
+        "$value": {
+          "light": "#861CB8",
+          "dark": "#861CB8"
+        },
+        "usage": "시맨틱 색상을 구성하는 purple 원시 팔레트의 30 단계에 사용."
+      },
+      "purple.40": {
+        "$type": "color",
+        "$value": {
+          "light": "#AD36E3",
+          "dark": "#AD36E3"
+        },
+        "usage": "시맨틱 색상을 구성하는 purple 원시 팔레트의 40 단계에 사용."
+      },
+      "purple.50": {
+        "$type": "color",
+        "$value": {
+          "light": "#CB59FF",
+          "dark": "#CB59FF"
+        },
+        "usage": "시맨틱 색상을 구성하는 purple 원시 팔레트의 50 단계에 사용."
+      },
+      "purple.60": {
+        "$type": "color",
+        "$value": {
+          "light": "#D478FF",
+          "dark": "#D478FF"
+        },
+        "usage": "시맨틱 색상을 구성하는 purple 원시 팔레트의 60 단계에 사용."
+      },
+      "purple.70": {
+        "$type": "color",
+        "$value": {
+          "light": "#DE96FF",
+          "dark": "#DE96FF"
+        },
+        "usage": "시맨틱 색상을 구성하는 purple 원시 팔레트의 70 단계에 사용."
+      },
+      "purple.80": {
+        "$type": "color",
+        "$value": {
+          "light": "#E9BAFF",
+          "dark": "#E9BAFF"
+        },
+        "usage": "시맨틱 색상을 구성하는 purple 원시 팔레트의 80 단계에 사용."
+      },
+      "purple.90": {
+        "$type": "color",
+        "$value": {
+          "light": "#F2D6FF",
+          "dark": "#F2D6FF"
+        },
+        "usage": "시맨틱 색상을 구성하는 purple 원시 팔레트의 90 단계에 사용."
+      },
+      "purple.95": {
+        "$type": "color",
+        "$value": {
+          "light": "#F9EDFF",
+          "dark": "#F9EDFF"
+        },
+        "usage": "시맨틱 색상을 구성하는 purple 원시 팔레트의 95 단계에 사용."
+      },
+      "purple.99": {
+        "$type": "color",
+        "$value": {
+          "light": "#FEFBFF",
+          "dark": "#FEFBFF"
+        },
+        "usage": "시맨틱 색상을 구성하는 purple 원시 팔레트의 99 단계에 사용."
+      },
+      "red.10": {
+        "$type": "color",
+        "$value": {
+          "light": "#3B0101",
+          "dark": "#3B0101"
+        },
+        "usage": "시맨틱 색상을 구성하는 red 원시 팔레트의 10 단계에 사용."
+      },
+      "red.20": {
+        "$type": "color",
+        "$value": {
+          "light": "#730303",
+          "dark": "#730303"
+        },
+        "usage": "시맨틱 색상을 구성하는 red 원시 팔레트의 20 단계에 사용."
+      },
+      "red.30": {
+        "$type": "color",
+        "$value": {
+          "light": "#B00C0C",
+          "dark": "#B00C0C"
+        },
+        "usage": "시맨틱 색상을 구성하는 red 원시 팔레트의 30 단계에 사용."
+      },
+      "red.40": {
+        "$type": "color",
+        "$value": {
+          "light": "#E52222",
+          "dark": "#E52222"
+        },
+        "usage": "시맨틱 색상을 구성하는 red 원시 팔레트의 40 단계에 사용."
+      },
+      "red.50": {
+        "$type": "color",
+        "$value": {
+          "light": "#FF4242",
+          "dark": "#FF4242"
+        },
+        "usage": "시맨틱 색상을 구성하는 red 원시 팔레트의 50 단계에 사용."
+      },
+      "red.60": {
+        "$type": "color",
+        "$value": {
+          "light": "#FF6363",
+          "dark": "#FF6363"
+        },
+        "usage": "시맨틱 색상을 구성하는 red 원시 팔레트의 60 단계에 사용."
+      },
+      "red.70": {
+        "$type": "color",
+        "$value": {
+          "light": "#FF8C8C",
+          "dark": "#FF8C8C"
+        },
+        "usage": "시맨틱 색상을 구성하는 red 원시 팔레트의 70 단계에 사용."
+      },
+      "red.80": {
+        "$type": "color",
+        "$value": {
+          "light": "#FFB5B5",
+          "dark": "#FFB5B5"
+        },
+        "usage": "시맨틱 색상을 구성하는 red 원시 팔레트의 80 단계에 사용."
+      },
+      "red.90": {
+        "$type": "color",
+        "$value": {
+          "light": "#FED5D5",
+          "dark": "#FED5D5"
+        },
+        "usage": "시맨틱 색상을 구성하는 red 원시 팔레트의 90 단계에 사용."
+      },
+      "red.95": {
+        "$type": "color",
+        "$value": {
+          "light": "#FEECEC",
+          "dark": "#FEECEC"
+        },
+        "usage": "시맨틱 색상을 구성하는 red 원시 팔레트의 95 단계에 사용."
+      },
+      "red.99": {
+        "$type": "color",
+        "$value": {
+          "light": "#FFFAFA",
+          "dark": "#FFFAFA"
+        },
+        "usage": "시맨틱 색상을 구성하는 red 원시 팔레트의 99 단계에 사용."
+      },
+      "redOrange.10": {
+        "$type": "color",
+        "$value": {
+          "light": "#290F00",
+          "dark": "#290F00"
+        },
+        "usage": "시맨틱 색상을 구성하는 redOrange 원시 팔레트의 10 단계에 사용."
+      },
+      "redOrange.20": {
+        "$type": "color",
+        "$value": {
+          "light": "#592100",
+          "dark": "#592100"
+        },
+        "usage": "시맨틱 색상을 구성하는 redOrange 원시 팔레트의 20 단계에 사용."
+      },
+      "redOrange.30": {
+        "$type": "color",
+        "$value": {
+          "light": "#913500",
+          "dark": "#913500"
+        },
+        "usage": "시맨틱 색상을 구성하는 redOrange 원시 팔레트의 30 단계에 사용."
+      },
+      "redOrange.40": {
+        "$type": "color",
+        "$value": {
+          "light": "#C94A00",
+          "dark": "#C94A00"
+        },
+        "usage": "시맨틱 색상을 구성하는 redOrange 원시 팔레트의 40 단계에 사용."
+      },
+      "redOrange.48": {
+        "$type": "color",
+        "$value": {
+          "light": "#F55A00",
+          "dark": "#F55A00"
+        },
+        "usage": "시맨틱 색상을 구성하는 redOrange 원시 팔레트의 48 단계에 사용."
+      },
+      "redOrange.50": {
+        "$type": "color",
+        "$value": {
+          "light": "#FF5E00",
+          "dark": "#FF5E00"
+        },
+        "usage": "시맨틱 색상을 구성하는 redOrange 원시 팔레트의 50 단계에 사용."
+      },
+      "redOrange.60": {
+        "$type": "color",
+        "$value": {
+          "light": "#FF7B2E",
+          "dark": "#FF7B2E"
+        },
+        "usage": "시맨틱 색상을 구성하는 redOrange 원시 팔레트의 60 단계에 사용."
+      },
+      "redOrange.70": {
+        "$type": "color",
+        "$value": {
+          "light": "#FF9B61",
+          "dark": "#FF9B61"
+        },
+        "usage": "시맨틱 색상을 구성하는 redOrange 원시 팔레트의 70 단계에 사용."
+      },
+      "redOrange.80": {
+        "$type": "color",
+        "$value": {
+          "light": "#FFBD96",
+          "dark": "#FFBD96"
+        },
+        "usage": "시맨틱 색상을 구성하는 redOrange 원시 팔레트의 80 단계에 사용."
+      },
+      "redOrange.90": {
+        "$type": "color",
+        "$value": {
+          "light": "#FED9C4",
+          "dark": "#FED9C4"
+        },
+        "usage": "시맨틱 색상을 구성하는 redOrange 원시 팔레트의 90 단계에 사용."
+      },
+      "redOrange.95": {
+        "$type": "color",
+        "$value": {
+          "light": "#FEEEE5",
+          "dark": "#FEEEE5"
+        },
+        "usage": "시맨틱 색상을 구성하는 redOrange 원시 팔레트의 95 단계에 사용."
+      },
+      "redOrange.99": {
+        "$type": "color",
+        "$value": {
+          "light": "#FFFAF7",
+          "dark": "#FFFAF7"
+        },
+        "usage": "시맨틱 색상을 구성하는 redOrange 원시 팔레트의 99 단계에 사용."
+      },
+      "violet.10": {
+        "$type": "color",
+        "$value": {
+          "light": "#11024D",
+          "dark": "#11024D"
+        },
+        "usage": "시맨틱 색상을 구성하는 violet 원시 팔레트의 10 단계에 사용."
+      },
+      "violet.20": {
+        "$type": "color",
+        "$value": {
+          "light": "#23098F",
+          "dark": "#23098F"
+        },
+        "usage": "시맨틱 색상을 구성하는 violet 원시 팔레트의 20 단계에 사용."
+      },
+      "violet.30": {
+        "$type": "color",
+        "$value": {
+          "light": "#3A16C9",
+          "dark": "#3A16C9"
+        },
+        "usage": "시맨틱 색상을 구성하는 violet 원시 팔레트의 30 단계에 사용."
+      },
+      "violet.40": {
+        "$type": "color",
+        "$value": {
+          "light": "#4F29E5",
+          "dark": "#4F29E5"
+        },
+        "usage": "시맨틱 색상을 구성하는 violet 원시 팔레트의 40 단계에 사용."
+      },
+      "violet.45": {
+        "$type": "color",
+        "$value": {
+          "light": "#5B37ED",
+          "dark": "#5B37ED"
+        },
+        "usage": "시맨틱 색상을 구성하는 violet 원시 팔레트의 45 단계에 사용."
+      },
+      "violet.50": {
+        "$type": "color",
+        "$value": {
+          "light": "#6541F2",
+          "dark": "#6541F2"
+        },
+        "usage": "시맨틱 색상을 구성하는 violet 원시 팔레트의 50 단계에 사용."
+      },
+      "violet.60": {
+        "$type": "color",
+        "$value": {
+          "light": "#7D5EF7",
+          "dark": "#7D5EF7"
+        },
+        "usage": "시맨틱 색상을 구성하는 violet 원시 팔레트의 60 단계에 사용."
+      },
+      "violet.70": {
+        "$type": "color",
+        "$value": {
+          "light": "#9E86FC",
+          "dark": "#9E86FC"
+        },
+        "usage": "시맨틱 색상을 구성하는 violet 원시 팔레트의 70 단계에 사용."
+      },
+      "violet.80": {
+        "$type": "color",
+        "$value": {
+          "light": "#C0B0FF",
+          "dark": "#C0B0FF"
+        },
+        "usage": "시맨틱 색상을 구성하는 violet 원시 팔레트의 80 단계에 사용."
+      },
+      "violet.90": {
+        "$type": "color",
+        "$value": {
+          "light": "#DBD3FE",
+          "dark": "#DBD3FE"
+        },
+        "usage": "시맨틱 색상을 구성하는 violet 원시 팔레트의 90 단계에 사용."
+      },
+      "violet.95": {
+        "$type": "color",
+        "$value": {
+          "light": "#F0ECFE",
+          "dark": "#F0ECFE"
+        },
+        "usage": "시맨틱 색상을 구성하는 violet 원시 팔레트의 95 단계에 사용."
+      },
+      "violet.99": {
+        "$type": "color",
+        "$value": {
+          "light": "#FBFAFF",
+          "dark": "#FBFAFF"
+        },
+        "usage": "시맨틱 색상을 구성하는 violet 원시 팔레트의 99 단계에 사용."
+      }
+    },
+    "semantic": {
+      "static.white": {
+        "$type": "color",
+        "$value": {
+          "light": "#ffffff",
+          "dark": "#ffffff"
+        },
+        "usage": "테마 전환과 무관하게 고정 흰색이 필요한 요소에 사용."
+      },
+      "static.black": {
+        "$type": "color",
+        "$value": {
+          "light": "#000000",
+          "dark": "#000000"
+        },
+        "usage": "테마 전환과 무관하게 고정 검은색이 필요한 요소에 사용."
+      },
+      "label.normal": {
+        "$type": "color",
+        "$value": {
+          "light": "#171719",
+          "dark": "#F7F7F8"
+        },
+        "usage": "normal 위계의 텍스트와 아이콘 전경에 사용.",
+        "sourceToken": "foreground.neutral.primary"
+      },
+      "label.strong": {
+        "$type": "color",
+        "$value": {
+          "light": "#000000",
+          "dark": "#ffffff"
+        },
+        "usage": "strong 위계의 텍스트와 아이콘 전경에 사용.",
+        "sourceToken": "foreground.neutral.strong"
+      },
+      "label.neutral": {
+        "$type": "color",
+        "$value": {
+          "light": "#2E2F33E0",
+          "dark": "#C2C4C8E0"
+        },
+        "usage": "neutral 위계의 텍스트와 아이콘 전경에 사용.",
+        "sourceToken": "foreground.neutral.secondary"
+      },
+      "label.alternative": {
+        "$type": "color",
+        "$value": {
+          "light": "#37383C9C",
+          "dark": "#AEB0B69C"
+        },
+        "usage": "alternative 위계의 텍스트와 아이콘 전경에 사용.",
+        "sourceToken": "foreground.neutral.tertiary"
+      },
+      "label.assistive": {
+        "$type": "color",
+        "$value": {
+          "light": "#37383C47",
+          "dark": "#AEB0B647"
+        },
+        "usage": "assistive 위계의 텍스트와 아이콘 전경에 사용.",
+        "sourceToken": "foreground.neutral.quaternary"
+      },
+      "label.disable": {
+        "$type": "color",
+        "$value": {
+          "light": "#37383C29",
+          "dark": "#989BA229"
+        },
+        "usage": "disable 위계의 텍스트와 아이콘 전경에 사용.",
+        "sourceToken": "foreground.disable.primary"
+      },
+      "status.positive": {
+        "$type": "color",
+        "$value": {
+          "light": "#00BF40",
+          "dark": "#1ED45A"
+        },
+        "usage": "positive 상태를 나타내는 전경에 사용.",
+        "sourceToken": "foreground.positive.primary"
+      },
+      "status.cautionary": {
+        "$type": "color",
+        "$value": {
+          "light": "#FF9200",
+          "dark": "#FFA938"
+        },
+        "usage": "cautionary 상태를 나타내는 전경에 사용.",
+        "sourceToken": "foreground.cautionary.primary"
+      },
+      "status.negative": {
+        "$type": "color",
+        "$value": {
+          "light": "#FF4242",
+          "dark": "#FF6363"
+        },
+        "usage": "negative 상태를 나타내는 전경에 사용.",
+        "sourceToken": "foreground.negative.primary"
+      },
+      "inverse.label": {
+        "$type": "color",
+        "$value": {
+          "light": "#F7F7F8",
+          "dark": "#171719"
+        },
+        "usage": "반전 환경의 label 색상에 사용.",
+        "sourceToken": "foreground.neutral.inverse"
+      },
+      "inverse.primary": {
+        "$type": "color",
+        "$value": {
+          "light": "#3385FF",
+          "dark": "#0066FF"
+        },
+        "usage": "반전 환경의 primary 색상에 사용.",
+        "sourceToken": "foreground.brand.inverse"
+      },
+      "inverse.background": {
+        "$type": "color",
+        "$value": {
+          "light": "#1B1C1E",
+          "dark": "#ffffff"
+        },
+        "usage": "반전 환경의 background 색상에 사용.",
+        "sourceToken": "surface.neutral.inverse"
+      },
+      "interaction.inactive": {
+        "$type": "color",
+        "$value": {
+          "light": "#989BA2",
+          "dark": "#5A5C63"
+        },
+        "usage": "inactive 인터랙션 상태에 사용.",
+        "sourceToken": "foreground.inactive.primary"
+      },
+      "interaction.disable": {
+        "$type": "color",
+        "$value": {
+          "light": "#F4F4F5",
+          "dark": "#2E2F33"
+        },
+        "usage": "disable 인터랙션 상태에 사용.",
+        "sourceToken": "surface.disable.primary"
+      },
+      "primary.normal": {
+        "$type": "color",
+        "$value": {
+          "light": "#FEECFB",
+          "dark": "#3385FF"
+        },
+        "usage": "브랜드 주요 표면의 normal 단계에 사용.",
+        "sourceToken": "surface.brand.primary"
+      },
+      "primary.strong": {
+        "$type": "color",
+        "$value": {
+          "light": "#00BDDE",
+          "dark": "#1A75FF"
+        },
+        "usage": "브랜드 주요 표면의 strong 단계에 사용.",
+        "sourceToken": "surface.brand.strong"
+      },
+      "primary.heavy": {
+        "$type": "color",
+        "$value": {
+          "light": "#00BDDE",
+          "dark": "#0066FF"
+        },
+        "usage": "브랜드 주요 표면의 heavy 단계에 사용.",
+        "sourceToken": "surface.brand.heavy"
+      },
+      "fill.normal": {
+        "$type": "color",
+        "$value": {
+          "light": "#70737C14",
+          "dark": "#70737C38"
+        },
+        "usage": "normal 단계의 중립 채움 표면에 사용.",
+        "sourceToken": "surface.neutral.secondary"
+      },
+      "fill.strong": {
+        "$type": "color",
+        "$value": {
+          "light": "#70737C29",
+          "dark": "#70737C47"
+        },
+        "usage": "strong 단계의 중립 채움 표면에 사용.",
+        "sourceToken": "surface.neutral.strong"
+      },
+      "fill.alternative": {
+        "$type": "color",
+        "$value": {
+          "light": "#70737C0D",
+          "dark": "#70737C1F"
+        },
+        "usage": "alternative 단계의 중립 채움 표면에 사용.",
+        "sourceToken": "surface.neutral.tertiary"
+      },
+      "material.dimmer": {
+        "$type": "color",
+        "$value": {
+          "light": "#17171985",
+          "dark": "#171719BD"
+        },
+        "usage": "dimmer 특수 시각 효과에 사용.",
+        "sourceToken": "effect.dimmer.primary"
+      },
+      "background.normal.normal": {
+        "$type": "color",
+        "$value": {
+          "light": "#ffffff",
+          "dark": "#1B1C1E"
+        },
+        "usage": "normal normal 역할의 배경 또는 표면에 사용.",
+        "sourceToken": "background.neutral.primary"
+      },
+      "background.normal.alternative": {
+        "$type": "color",
+        "$value": {
+          "light": "#F7F7F8",
+          "dark": "#0F0F10"
+        },
+        "usage": "normal alternative 역할의 배경 또는 표면에 사용.",
+        "sourceToken": "background.neutral.secondary"
+      },
+      "background.elevated.normal": {
+        "$type": "color",
+        "$value": {
+          "light": "#ffffff",
+          "dark": "#212225"
+        },
+        "usage": "elevated normal 역할의 배경 또는 표면에 사용.",
+        "sourceToken": "surface.elevated.primary"
+      },
+      "background.elevated.alternative": {
+        "$type": "color",
+        "$value": {
+          "light": "#F7F7F8",
+          "dark": "#141415"
+        },
+        "usage": "elevated alternative 역할의 배경 또는 표면에 사용.",
+        "sourceToken": "surface.elevated.secondary"
+      },
+      "background.transparent.normal": {
+        "$type": "color",
+        "$value": {
+          "light": "#ffffff14",
+          "dark": "#2122259C"
+        },
+        "usage": "transparent normal 역할의 배경 또는 표면에 사용.",
+        "sourceToken": "effect.transparent.primary"
+      },
+      "background.transparent.alternative": {
+        "$type": "color",
+        "$value": {
+          "light": "#ffffff47",
+          "dark": "#2122259C"
+        },
+        "usage": "transparent alternative 역할의 배경 또는 표면에 사용.",
+        "sourceToken": "effect.transparent.secondary"
+      },
+      "background.status.negative": {
+        "$type": "color",
+        "$value": {
+          "light": "#FF424214",
+          "dark": "#FF636314"
+        },
+        "usage": "status negative 역할의 배경 또는 표면에 사용.",
+        "sourceToken": "surface.negative.primary"
+      },
+      "background.status.cautionary": {
+        "$type": "color",
+        "$value": {
+          "light": "#FF920014",
+          "dark": "#FFA93814"
+        },
+        "usage": "status cautionary 역할의 배경 또는 표면에 사용.",
+        "sourceToken": "surface.cautionary.primary"
+      },
+      "background.status.positive": {
+        "$type": "color",
+        "$value": {
+          "light": "#00BF4014",
+          "dark": "#1ED45A14"
+        },
+        "usage": "status positive 역할의 배경 또는 표면에 사용.",
+        "sourceToken": "surface.positive.primary"
+      },
+      "accent.foreground.lime": {
+        "$type": "color",
+        "$value": {
+          "light": "#429E00",
+          "dark": "#58CF04"
+        },
+        "usage": "lime 계열 전경 강조색에 사용.",
+        "sourceToken": "foreground.accent.lime"
+      },
+      "accent.foreground.cyan": {
+        "$type": "color",
+        "$value": {
+          "light": "#0098B2",
+          "dark": "#00BDDE"
+        },
+        "usage": "cyan 계열 전경 강조색에 사용.",
+        "sourceToken": "foreground.accent.cyan"
+      },
+      "accent.foreground.lightBlue": {
+        "$type": "color",
+        "$value": {
+          "light": "#008DCF",
+          "dark": "#00AEFF"
+        },
+        "usage": "lightBlue 계열 전경 강조색에 사용.",
+        "sourceToken": "foreground.accent.lightBlue"
+      },
+      "accent.foreground.violet": {
+        "$type": "color",
+        "$value": {
+          "light": "#5B37ED",
+          "dark": "#9E86FC"
+        },
+        "usage": "violet 계열 전경 강조색에 사용.",
+        "sourceToken": "foreground.accent.violet"
+      },
+      "accent.foreground.purple": {
+        "$type": "color",
+        "$value": {
+          "light": "#AD36E3",
+          "dark": "#D478FF"
+        },
+        "usage": "purple 계열 전경 강조색에 사용.",
+        "sourceToken": "foreground.accent.purple"
+      },
+      "accent.foreground.pink": {
+        "$type": "color",
+        "$value": {
+          "light": "#E846CD",
+          "dark": "#FA73E3"
+        },
+        "usage": "pink 계열 전경 강조색에 사용.",
+        "sourceToken": "foreground.accent.pink"
+      },
+      "accent.foreground.red": {
+        "$type": "color",
+        "$value": {
+          "light": "#E52222",
+          "dark": "#FF6363"
+        },
+        "usage": "red 계열 전경 강조색에 사용.",
+        "sourceToken": "foreground.negative.strong"
+      },
+      "accent.foreground.redOrange": {
+        "$type": "color",
+        "$value": {
+          "light": "#FF9200",
+          "dark": "#FFA938"
+        },
+        "usage": "redOrange 계열 전경 강조색에 사용.",
+        "sourceToken": "foreground.cautionary.primary"
+      },
+      "accent.foreground.orange": {
+        "$type": "color",
+        "$value": {
+          "light": "#FF9200",
+          "dark": "#FFA938"
+        },
+        "usage": "orange 계열 전경 강조색에 사용.",
+        "sourceToken": "foreground.cautionary.primary"
+      },
+      "accent.foreground.green": {
+        "$type": "color",
+        "$value": {
+          "light": "#00BF40",
+          "dark": "#1ED45A"
+        },
+        "usage": "green 계열 전경 강조색에 사용.",
+        "sourceToken": "foreground.positive.primary"
+      },
+      "accent.foreground.blue": {
+        "$type": "color",
+        "$value": {
+          "light": "#0066FF",
+          "dark": "#3385FF"
+        },
+        "usage": "blue 계열 전경 강조색에 사용.",
+        "sourceToken": "foreground.brand.primary"
+      },
+      "accent.background.lime": {
+        "$type": "color",
+        "$value": {
+          "light": "#58CF04",
+          "dark": "#6BE016"
+        },
+        "usage": "lime 계열 배경 강조색에 사용.",
+        "sourceToken": "surface.accent.limeOpaque"
+      },
+      "accent.background.cyan": {
+        "$type": "color",
+        "$value": {
+          "light": "#00BDDE",
+          "dark": "#28D0ED"
+        },
+        "usage": "cyan 계열 배경 강조색에 사용.",
+        "sourceToken": "surface.accent.cyanOpaque"
+      },
+      "accent.background.lightBlue": {
+        "$type": "color",
+        "$value": {
+          "light": "#00AEFF",
+          "dark": "#3DC2FF"
+        },
+        "usage": "lightBlue 계열 배경 강조색에 사용.",
+        "sourceToken": "surface.accent.lightBlueOpaque"
+      },
+      "accent.background.violet": {
+        "$type": "color",
+        "$value": {
+          "light": "#6541F2",
+          "dark": "#7D5EF7"
+        },
+        "usage": "violet 계열 배경 강조색에 사용.",
+        "sourceToken": "surface.accent.violetOpaque"
+      },
+      "accent.background.purple": {
+        "$type": "color",
+        "$value": {
+          "light": "#CB59FF",
+          "dark": "#D478FF"
+        },
+        "usage": "purple 계열 배경 강조색에 사용.",
+        "sourceToken": "surface.accent.purpleOpaque"
+      },
+      "accent.background.pink": {
+        "$type": "color",
+        "$value": {
+          "light": "#F553DA",
+          "dark": "#FA73E3"
+        },
+        "usage": "pink 계열 배경 강조색에 사용.",
+        "sourceToken": "surface.accent.pinkOpaque"
+      },
+      "accent.background.redOrange": {
+        "$type": "color",
+        "$value": {
+          "light": "#FF9200",
+          "dark": "#FFA938"
+        },
+        "usage": "redOrange 계열 배경 강조색에 사용.",
+        "sourceToken": "foreground.cautionary.primary"
+      },
+      "line.normal.normal": {
+        "$type": "color",
+        "$value": {
+          "light": "#70737C38",
+          "dark": "#70737C52"
+        },
+        "usage": "normal normal 역할의 선과 테두리에 사용.",
+        "sourceToken": "line.neutral.primary"
+      },
+      "line.normal.neutral": {
+        "$type": "color",
+        "$value": {
+          "light": "#70737C29",
+          "dark": "#70737C47"
+        },
+        "usage": "normal neutral 역할의 선과 테두리에 사용.",
+        "sourceToken": "line.neutral.secondary"
+      },
+      "line.normal.alternative": {
+        "$type": "color",
+        "$value": {
+          "light": "#70737C14",
+          "dark": "#70737C38"
+        },
+        "usage": "normal alternative 역할의 선과 테두리에 사용.",
+        "sourceToken": "line.neutral.tertiary"
+      },
+      "line.solid.normal": {
+        "$type": "color",
+        "$value": {
+          "light": "#E1E2E4",
+          "dark": "#37383C"
+        },
+        "usage": "solid normal 역할의 선과 테두리에 사용.",
+        "sourceToken": "line.neutral.primaryOpaque"
+      },
+      "line.solid.neutral": {
+        "$type": "color",
+        "$value": {
+          "light": "#EAEBEC",
+          "dark": "#333438"
+        },
+        "usage": "solid neutral 역할의 선과 테두리에 사용.",
+        "sourceToken": "line.neutral.secondaryOpaque"
+      },
+      "line.solid.alternative": {
+        "$type": "color",
+        "$value": {
+          "light": "#F4F4F5",
+          "dark": "#2E2F33"
+        },
+        "usage": "solid alternative 역할의 선과 테두리에 사용.",
+        "sourceToken": "line.neutral.tertiaryOpaque"
+      },
+      "line.primary.normal": {
+        "$type": "color",
+        "$value": {
+          "light": "#00BDDE47",
+          "dark": "#3385FF47"
+        },
+        "usage": "primary normal 역할의 선과 테두리에 사용.",
+        "sourceToken": "line.brand.primary"
+      },
+      "line.primary.strong": {
+        "$type": "color",
+        "$value": {
+          "light": "#00BDDE6E",
+          "dark": "#3385FF6E"
+        },
+        "usage": "primary strong 역할의 선과 테두리에 사용.",
+        "sourceToken": "line.brand.strong"
+      },
+      "line.status.negative.normal": {
+        "$type": "color",
+        "$value": {
+          "light": "#FF42426E",
+          "dark": "#FF63636E"
+        },
+        "usage": "status negative normal 역할의 선과 테두리에 사용.",
+        "sourceToken": "line.negative.primary"
+      },
+      "line.status.negative.strong": {
+        "$type": "color",
+        "$value": {
+          "light": "#FF424285",
+          "dark": "#FF636385"
+        },
+        "usage": "status negative strong 역할의 선과 테두리에 사용.",
+        "sourceToken": "line.negative.strong"
+      },
+      "line.status.cautionary.normal": {
+        "$type": "color",
+        "$value": {
+          "light": "#FF92006E",
+          "dark": "#FFA9386E"
+        },
+        "usage": "status cautionary normal 역할의 선과 테두리에 사용.",
+        "sourceToken": "line.cautionary.primary"
+      },
+      "line.status.positive.normal": {
+        "$type": "color",
+        "$value": {
+          "light": "#00BF406E",
+          "dark": "#1ED45A6E"
+        },
+        "usage": "status positive normal 역할의 선과 테두리에 사용.",
+        "sourceToken": "line.positive.primary"
+      }
+    }
+  },
+  "typography": {
+    "display1": {
+      "$type": "typography",
+      "$value": {
+        "fontSize": "3.5rem",
+        "lineHeight": "4.5rem",
+        "letterSpacing": "-0.0319em",
+        "fontWeight": {
+          "regular": 400,
+          "medium": 500,
+          "bold": 700
+        }
+      }
+    },
+    "display2": {
+      "$type": "typography",
+      "$value": {
+        "fontSize": "2.5rem",
+        "lineHeight": "3.25rem",
+        "letterSpacing": "-0.0282em",
+        "fontWeight": {
+          "regular": 400,
+          "medium": 500,
+          "bold": 700
+        }
+      }
+    },
+    "display3": {
+      "$type": "typography",
+      "$value": {
+        "fontSize": "2.25rem",
+        "lineHeight": "3rem",
+        "letterSpacing": "-0.027em",
+        "fontWeight": {
+          "regular": 400,
+          "medium": 500,
+          "bold": 700
+        }
+      }
+    },
+    "title1": {
+      "$type": "typography",
+      "$value": {
+        "fontSize": "2rem",
+        "lineHeight": "2.75rem",
+        "letterSpacing": "-0.0253em",
+        "fontWeight": {
+          "regular": 400,
+          "medium": 500,
+          "bold": 700
+        }
+      }
+    },
+    "title2": {
+      "$type": "typography",
+      "$value": {
+        "fontSize": "1.75rem",
+        "lineHeight": "2.375rem",
+        "letterSpacing": "-0.0236em",
+        "fontWeight": {
+          "regular": 400,
+          "medium": 500,
+          "bold": 700
+        }
+      }
+    },
+    "title3": {
+      "$type": "typography",
+      "$value": {
+        "fontSize": "1.5rem",
+        "lineHeight": "2rem",
+        "letterSpacing": "-0.023em",
+        "fontWeight": {
+          "regular": 400,
+          "medium": 500,
+          "bold": 700
+        }
+      }
+    },
+    "heading1": {
+      "$type": "typography",
+      "$value": {
+        "fontSize": "1.375rem",
+        "lineHeight": "1.875rem",
+        "letterSpacing": "-0.0194em",
+        "fontWeight": {
+          "regular": 400,
+          "medium": 500,
+          "bold": 600
+        }
+      }
+    },
+    "heading2": {
+      "$type": "typography",
+      "$value": {
+        "fontSize": "1.25rem",
+        "lineHeight": "1.75rem",
+        "letterSpacing": "-0.012em",
+        "fontWeight": {
+          "regular": 400,
+          "medium": 500,
+          "bold": 600
+        }
+      }
+    },
+    "headline1": {
+      "$type": "typography",
+      "$value": {
+        "fontSize": "1.125rem",
+        "lineHeight": "1.625rem",
+        "letterSpacing": "-0.002em",
+        "fontWeight": {
+          "regular": 400,
+          "medium": 500,
+          "bold": 600
+        }
+      }
+    },
+    "headline2": {
+      "$type": "typography",
+      "$value": {
+        "fontSize": "1.0625rem",
+        "lineHeight": "1.5rem",
+        "letterSpacing": "0em",
+        "fontWeight": {
+          "regular": 400,
+          "medium": 500,
+          "bold": 600
+        }
+      }
+    },
+    "body1": {
+      "$type": "typography",
+      "$value": {
+        "fontSize": "1rem",
+        "lineHeight": "1.5rem",
+        "letterSpacing": "0.0057em",
+        "fontWeight": {
+          "regular": 400,
+          "medium": 500,
+          "bold": 600
+        }
+      }
+    },
+    "body1-reading": {
+      "$type": "typography",
+      "$value": {
+        "fontSize": "1rem",
+        "lineHeight": "1.625rem",
+        "letterSpacing": "0.0057em",
+        "fontWeight": {
+          "regular": 400,
+          "medium": 500,
+          "bold": 600
+        }
+      }
+    },
+    "body2": {
+      "$type": "typography",
+      "$value": {
+        "fontSize": "0.9375rem",
+        "lineHeight": "1.375rem",
+        "letterSpacing": "0.0096em",
+        "fontWeight": {
+          "regular": 400,
+          "medium": 500,
+          "bold": 600
+        }
+      }
+    },
+    "body2-reading": {
+      "$type": "typography",
+      "$value": {
+        "fontSize": "0.9375rem",
+        "lineHeight": "1.5rem",
+        "letterSpacing": "0.0096em",
+        "fontWeight": {
+          "regular": 400,
+          "medium": 500,
+          "bold": 600
+        }
+      }
+    },
+    "label1": {
+      "$type": "typography",
+      "$value": {
+        "fontSize": "0.875rem",
+        "lineHeight": "1.25rem",
+        "letterSpacing": "0.0145em",
+        "fontWeight": {
+          "regular": 400,
+          "medium": 500,
+          "bold": 600
+        }
+      }
+    },
+    "label1-reading": {
+      "$type": "typography",
+      "$value": {
+        "fontSize": "0.875rem",
+        "lineHeight": "1.375rem",
+        "letterSpacing": "0.0145em",
+        "fontWeight": {
+          "regular": 400,
+          "medium": 500,
+          "bold": 600
+        }
+      }
+    },
+    "label2": {
+      "$type": "typography",
+      "$value": {
+        "fontSize": "0.8125rem",
+        "lineHeight": "1.125rem",
+        "letterSpacing": "0.0194em",
+        "fontWeight": {
+          "regular": 400,
+          "medium": 500,
+          "bold": 600
+        }
+      }
+    },
+    "caption1": {
+      "$type": "typography",
+      "$value": {
+        "fontSize": "0.75rem",
+        "lineHeight": "1rem",
+        "letterSpacing": "0.0252em",
+        "fontWeight": {
+          "regular": 400,
+          "medium": 500,
+          "bold": 600
+        }
+      }
+    },
+    "caption2": {
+      "$type": "typography",
+      "$value": {
+        "fontSize": "0.6875rem",
+        "lineHeight": "0.875rem",
+        "letterSpacing": "0.0311em",
+        "fontWeight": {
+          "regular": 400,
+          "medium": 500,
+          "bold": 600
+        }
+      }
+    }
+  },
+  "spacing": {
+    "2xs": {
+      "$type": "dimension",
+      "$value": "2px"
+    },
+    "xs": {
+      "$type": "dimension",
+      "$value": "4px"
+    },
+    "sm": {
+      "$type": "dimension",
+      "$value": "8px"
+    },
+    "md": {
+      "$type": "dimension",
+      "$value": "16px"
+    },
+    "gutter": {
+      "$type": "dimension",
+      "$value": "20px"
+    },
+    "lg": {
+      "$type": "dimension",
+      "$value": "24px"
+    },
+    "xl": {
+      "$type": "dimension",
+      "$value": "32px"
+    },
+    "2xl": {
+      "$type": "dimension",
+      "$value": "48px"
+    }
+  },
+  "radius": {
+    "3": {
+      "$type": "borderRadius",
+      "$value": "3px",
+      "sources": [
+        "montage-web-main/packages/core/src/components/skeleton/style.ts"
+      ]
+    },
+    "5": {
+      "$type": "borderRadius",
+      "$value": "5px",
+      "sources": [
+        "montage-web-main/packages/core/src/components/checkbox/style.ts"
+      ]
+    },
+    "6": {
+      "$type": "borderRadius",
+      "$value": "6px",
+      "sources": [
+        "montage-web-main/packages/core/src/components/tooltip/style.ts"
+      ]
+    },
+    "8": {
+      "$type": "borderRadius",
+      "$value": "8px",
+      "sources": [
+        "montage-web-main/packages/core/src/components/button/style.ts",
+        "montage-web-main/packages/core/src/components/chip/style.ts",
+        "montage-web-main/packages/core/src/components/content-badge/style.ts",
+        "montage-web-main/packages/core/src/components/date-range-calendar/style.ts",
+        "montage-web-main/packages/core/src/components/filter-button/style.ts",
+        "montage-web-main/packages/core/src/components/segmented-control/style.ts",
+        "montage-web-main/packages/core/src/components/text-button/style.ts",
+        "montage-web-main/packages/core/src/components/time-view/style.ts",
+        "montage-web-main/packages/core/src/components/tooltip/style.ts"
+      ]
+    },
+    "10": {
+      "$type": "borderRadius",
+      "$value": "10px",
+      "sources": [
+        "montage-web-main/packages/core/src/components/button/style.ts",
+        "montage-web-main/packages/core/src/components/chip/style.ts",
+        "montage-web-main/packages/core/src/components/content-badge/style.ts",
+        "montage-web-main/packages/core/src/components/filter-button/style.ts",
+        "montage-web-main/packages/core/src/components/pagination/style.ts",
+        "montage-web-main/packages/core/src/components/scroll-area/style.ts",
+        "montage-web-main/packages/core/src/components/section-header/style.ts",
+        "montage-web-main/packages/core/src/components/segmented-control/style.ts",
+        "montage-web-main/packages/core/src/components/text-button/style.ts"
+      ]
+    },
+    "12": {
+      "$type": "borderRadius",
+      "$value": "12px",
+      "sources": [
+        "montage-web-main/packages/core/src/components/alert/style.ts",
+        "montage-web-main/packages/core/src/components/button/style.ts",
+        "montage-web-main/packages/core/src/components/card/style.ts",
+        "montage-web-main/packages/core/src/components/chip/style.ts",
+        "montage-web-main/packages/core/src/components/date-picker/style.ts",
+        "montage-web-main/packages/core/src/components/date-range-picker/style.ts",
+        "montage-web-main/packages/core/src/components/filter-button/style.ts",
+        "montage-web-main/packages/core/src/components/list/style.ts",
+        "montage-web-main/packages/core/src/components/popover/style.ts",
+        "montage-web-main/packages/core/src/components/search-field/style.ts",
+        "montage-web-main/packages/core/src/components/section-message/style.ts",
+        "montage-web-main/packages/core/src/components/segmented-control/style.ts",
+        "montage-web-main/packages/core/src/components/select/style.ts",
+        "montage-web-main/packages/core/src/components/snackbar/style.ts",
+        "montage-web-main/packages/core/src/components/table/style.ts",
+        "montage-web-main/packages/core/src/components/text-area/style.ts",
+        "montage-web-main/packages/core/src/components/text-field/style.ts",
+        "montage-web-main/packages/core/src/components/thumbnail/style.ts",
+        "montage-web-main/packages/core/src/components/time-picker/style.ts",
+        "montage-web-main/packages/core/src/components/toast/style.ts"
+      ]
+    },
+    "14": {
+      "$type": "borderRadius",
+      "$value": "14px",
+      "sources": [
+        "montage-web-main/packages/core/src/components/button/style.ts",
+        "montage-web-main/packages/core/src/components/search-field/style.ts",
+        "montage-web-main/packages/core/src/components/segmented-control/style.ts",
+        "montage-web-main/packages/core/src/components/select/style.ts",
+        "montage-web-main/packages/core/src/components/text-area/style.ts",
+        "montage-web-main/packages/core/src/components/text-field/style.ts"
+      ]
+    },
+    "16": {
+      "$type": "borderRadius",
+      "$value": "16px",
+      "sources": [
+        "montage-web-main/packages/core/src/components/autocomplete/style.ts",
+        "montage-web-main/packages/core/src/components/list/style.ts",
+        "montage-web-main/packages/core/src/components/menu/style.ts",
+        "montage-web-main/packages/core/src/components/popover/style.ts"
+      ]
+    },
+    "24": {
+      "$type": "borderRadius",
+      "$value": "24px",
+      "sources": [
+        "montage-web-main/packages/core/src/components/modal/style.ts"
+      ]
+    },
+    "75": {
+      "$type": "borderRadius",
+      "$value": "75px",
+      "sources": [
+        "montage-web-main/packages/core/src/components/switch/style.ts"
+      ]
+    },
+    "100": {
+      "$type": "borderRadius",
+      "$value": "100px",
+      "sources": [
+        "montage-web-main/packages/core/src/components/switch/style.ts"
+      ]
+    },
+    "999": {
+      "$type": "borderRadius",
+      "$value": "999px",
+      "sources": [
+        "montage-web-main/packages/core/src/components/progress-step-indicator/style.ts",
+        "montage-web-main/packages/core/src/components/section-message/style.ts",
+        "montage-web-main/packages/core/src/components/toast/style.ts"
+      ]
+    },
+    "1000": {
+      "$type": "borderRadius",
+      "$value": "1000px",
+      "sources": [
+        "montage-web-main/packages/core/src/components/modal/style.ts",
+        "montage-web-main/packages/core/src/components/page-counter/style.ts",
+        "montage-web-main/packages/core/src/components/pagination-dots/style.ts",
+        "montage-web-main/packages/core/src/components/play-badge/style.ts",
+        "montage-web-main/packages/core/src/components/slider/style.ts",
+        "montage-web-main/packages/core/src/components/switch/style.ts"
+      ]
+    },
+    "9999": {
+      "$type": "borderRadius",
+      "$value": "9999px",
+      "sources": [
+        "montage-web-main/packages/core/src/components/avatar/style.ts",
+        "montage-web-main/packages/core/src/components/check-mark/style.ts",
+        "montage-web-main/packages/core/src/components/checkbox/style.ts",
+        "montage-web-main/packages/core/src/components/icon-button/style.ts",
+        "montage-web-main/packages/core/src/components/progress-tracker/style.ts",
+        "montage-web-main/packages/core/src/components/push-badge/style.ts",
+        "montage-web-main/packages/core/src/components/radio/style.ts",
+        "montage-web-main/packages/core/src/components/round-checkbox/style.ts",
+        "montage-web-main/packages/core/src/components/slider/style.ts",
+        "montage-web-main/packages/core/src/components/stepper/style.ts",
+        "montage-web-main/packages/core/src/components/toggle-icon/style.ts"
+      ]
+    },
+    "10000": {
+      "$type": "borderRadius",
+      "$value": "10000px",
+      "sources": [
+        "montage-web-main/packages/core/src/components/date-calendar/style.ts"
+      ]
+    },
+    "none": {
+      "$type": "borderRadius",
+      "$value": "0px",
+      "sources": [
+        "montage-web-main/packages/core/src/components/icon-button/style.ts",
+        "montage-web-main/packages/core/src/components/modal/style.ts",
+        "montage-web-main/packages/core/src/components/page-counter/style.ts",
+        "montage-web-main/packages/core/src/components/thumbnail/style.ts"
+      ]
+    },
+    "top-32": {
+      "$type": "borderRadius",
+      "$value": "32px 32px 0px 0px",
+      "sources": [
+        "montage-web-main/packages/core/src/components/modal/style.ts"
+      ]
+    },
+    "circle": {
+      "$type": "borderRadius",
+      "$value": "50%",
+      "sources": [
+        "montage-web-main/packages/core/src/components/skeleton/style.ts"
+      ]
+    }
+  }
+}

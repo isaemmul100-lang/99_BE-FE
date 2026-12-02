@@ -1,0 +1,97 @@
+.page {
+  width: min(100%, 848px);
+  margin: 0 auto;
+}
+
+.pageHeader,
+.titleRow {
+  display: flex;
+  align-items: center;
+}
+
+.pageHeader {
+  margin-bottom: var(--space-lg);
+  justify-content: space-between;
+  gap: var(--space-md);
+}
+
+.backLink {
+  display: inline-flex;
+  width: 40px;
+  height: 40px;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 auto;
+  border: 1px solid var(--color-semantic-line-solid-normal);
+  border-radius: var(--radius-8);
+  color: var(--color-semantic-label-normal);
+  background: var(--color-semantic-background-elevated-normal);
+  text-decoration: none;
+}
+
+.loginLink {
+  display: inline-flex;
+  min-width: 132px;
+  min-height: 40px;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-sm) var(--space-lg);
+  border-radius: var(--radius-8);
+  color: var(--color-semantic-label-normal);
+  background: var(--color-semantic-primary-normal);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.loginLink:hover {
+  background: var(--color-semantic-primary-strong);
+}
+
+.headingGroup {
+  min-width: 0;
+  flex: 1;
+}
+
+.headingGroup p,
+.headingGroup h1 {
+  margin: 0;
+}
+
+.headingGroup p {
+  color: var(--color-semantic-label-neutral);
+}
+
+.titleRow {
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+}
+
+.endpoint,
+.modeBadge {
+  padding: var(--space-xs) var(--space-sm);
+  border-radius: var(--radius-6);
+  color: var(--color-semantic-label-normal);
+  background: var(--color-semantic-primary-normal);
+  white-space: nowrap;
+}
+
+.modeBadge {
+  flex: 0 0 auto;
+}
+
+@media (max-width: 640px) {
+  .pageHeader {
+    align-items: flex-start;
+    flex-wrap: wrap;
+  }
+
+  .modeBadge {
+    margin-left: calc(40px + var(--space-md));
+  }
+}
+
+@media (max-width: 420px) {
+  .modeBadge {
+    display: none;
+  }
+}

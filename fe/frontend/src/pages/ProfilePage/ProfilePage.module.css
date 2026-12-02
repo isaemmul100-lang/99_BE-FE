@@ -1,0 +1,28 @@
+.page { display: flex; flex-direction: column; gap: var(--space-xl); }
+.profileCard, .contentCard { padding: var(--space-xl); border: 1px solid var(--color-semantic-line-normal-neutral); border-radius: var(--radius-12); background: var(--color-semantic-background-elevated-normal); }
+.profileHeader, .identity, .nameLine, .tabs, .activityMeta { display: flex; align-items: center; }
+.profileHeader { justify-content: space-between; gap: var(--space-lg); }
+.identity { min-width: 0; gap: var(--space-md); }
+.avatar { display: grid; width: 64px; height: 64px; place-items: center; flex: 0 0 auto; border-radius: var(--radius-12); color: var(--color-semantic-label-normal); background: var(--color-semantic-primary-normal); font-size: 2.25rem; font-weight: 700; }
+.nameLine { gap: var(--space-sm); }
+.nameLine h1 { margin: 0; }
+.statusBadge { border-radius: var(--radius-5); padding: var(--space-2xs) var(--space-sm); color: var(--color-semantic-status-positive); background: var(--color-semantic-background-status-positive); }
+.guestBadge { color: var(--color-semantic-label-neutral); background: var(--color-semantic-fill-normal); }
+.logoutButton, .actionLink { border: 0; border-radius: var(--radius-8); padding: var(--space-sm) var(--space-md); color: var(--color-semantic-label-normal); background: var(--color-semantic-fill-normal); font-weight: 600; cursor: pointer; text-decoration: none; }
+.infoGrid { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--space-md); margin-top: var(--space-lg); padding: var(--space-md); border-radius: var(--radius-10); background: var(--color-semantic-background-normal-alternative); }
+.infoGrid div { display: flex; flex-direction: column; gap: var(--space-xs); }
+.infoGrid span { color: var(--color-semantic-label-neutral); }
+.tabs { width: fit-content; margin-bottom: var(--space-lg); padding: var(--space-xs); border-radius: var(--radius-8); background: var(--color-semantic-background-normal-alternative); }
+.tabs button { border: 0; border-radius: var(--radius-8); padding: var(--space-sm) var(--space-md); color: var(--color-semantic-label-neutral); background: transparent; cursor: pointer; font-weight: 600; }
+.tabs button:disabled { cursor: default; opacity: 0.55; }
+.tabs button span { margin-left: var(--space-xs); border-radius: var(--radius-9999); padding: 2px var(--space-sm); background: var(--color-semantic-fill-normal); }
+.tabs .activeTab { color: var(--color-semantic-label-normal); background: var(--color-semantic-background-elevated-normal); }
+.activityList { display: flex; flex-direction: column; gap: var(--space-sm); }
+.activityItem { display: flex; align-items: center; justify-content: space-between; gap: var(--space-md); padding: var(--space-md); border-radius: var(--radius-8); color: inherit; background: var(--color-semantic-background-normal-alternative); text-decoration: none; }
+.activityItem:hover { background: var(--color-semantic-primary-normal); }
+.activityItem h2, .activityItem p { margin: var(--space-xs) 0 0; }
+.commentPostTitle { display: block; margin-top: var(--space-xs); }
+.activityItem > span { color: var(--color-semantic-label-neutral); font-size: 1.5rem; }
+.activityMeta { gap: var(--space-sm); color: var(--color-semantic-label-neutral); }
+.activityMeta span:first-child { border-radius: var(--radius-5); padding: var(--space-2xs) var(--space-sm); background: var(--color-semantic-background-status-positive); }
+@media (max-width: 640px) { .profileCard, .contentCard { padding: var(--space-lg); } .profileHeader { align-items: flex-start; flex-direction: column; } .infoGrid { grid-template-columns: 1fr; } .tabs { width: 100%; } .tabs button { flex: 1; padding-inline: var(--space-sm); } }

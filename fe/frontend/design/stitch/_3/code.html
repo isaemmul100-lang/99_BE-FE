@@ -1,0 +1,205 @@
+<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0" name="viewport"><meta content="web_standard" name="shell-type"><title>Montage Platform</title><link href="https://fonts.googleapis.com" rel="preconnect"><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script><script id="tailwind-config">
+  tailwind.config = {darkMode: "class", theme: {extend: {colors: {primary: "#675a67", "on-primary": "#ffffff", "primary-container": "#feecfb", "on-primary-container": "#776976", "primary-heavy": "#FCD7F5", "primary-strong": "#FDE0F8", surface: "#fef8f9", "on-surface": "#1d1b1c", "on-surface-variant": "#4b454a", "surface-container": "#f2eced", "surface-container-low": "#f8f2f3", "surface-container-high": "#ece7e8", "surface-container-lowest": "#ffffff", background: "#fef8f9", "background-normal-normal": "#ffffff", "background-normal-alternative": "#F7F7F8", "background-elevated-normal": "#ffffff", "label-normal": "#171719", "label-strong": "#000000", "label-alternative": "#37383C9C", "label-assistive": "#37383C47", "line-solid-normal": "#E1E2E4", "line-solid-neutral": "#EAEBEC", "line-normal-neutral": "#70737C29", "line-normal-normal": "#70737C38", outline: "#7c757a", "outline-variant": "#cdc4ca", "status-negative": "#FF4242", "status-positive": "#00BF40", "status-cautionary": "#FF9200", error: "#ba1a1a", secondary: "#5b614f", "primary-fixed-dim": "#d2c2d0", "secondary-fixed-dim": "#c4c9b3", "on-secondary": "#ffffff", "inverse-primary": "#d2c2d0", "primary-fixed": "#efddec", "tertiary-fixed-dim": "#eab2ff", "surface-bright": "#fef8f9", "on-error-container": "#93000a", "on-tertiary-container": "#a72edd", "surface-dim": "#ded9d9", "inverse-surface": "#323031", "surface-variant": "#e6e1e2", "tertiary-container": "#feecff", "surface-container-highest": "#e6e1e2", "on-primary-fixed-variant": "#4f434f", "on-tertiary-fixed-variant": "#7400a0", "on-tertiary": "#ffffff", "on-error": "#ffffff", "secondary-fixed": "#e0e5ce", "on-tertiary-fixed": "#320047", "on-background": "#1d1b1c", "on-secondary-fixed": "#181d0f", "on-primary-fixed": "#221823", "on-secondary-fixed-variant": "#444938", "error-container": "#ffdad6", "secondary-container": "#e0e5ce", "surface-tint": "#675a67", "on-secondary-container": "#616755", "tertiary-fixed": "#f7d8ff", tertiary: "#9612cc", "inverse-on-surface": "#f5eff0"}, borderRadius: {DEFAULT: "0.25rem", lg: "0.5rem", xl: "0.75rem", full: "9999px"}, spacing: {"space-2xs": "2px", "space-xs": "4px", "space-sm": "8px", "space-md": "16px", "space-lg": "24px", "space-xl": "32px", "space-2xl": "48px", margin: "1.5rem", gutter: "1.25rem"}, fontFamily: {body1: ["Inter", "sans-serif"], body2: ["Inter", "sans-serif"], heading1: ["Inter", "sans-serif"], heading2: ["Inter", "sans-serif"], title1: ["Inter", "sans-serif"], title2: ["Inter", "sans-serif"], title3: ["Inter", "sans-serif"], headline1: ["Inter", "sans-serif"], headline2: ["Inter", "sans-serif"], label1: ["Inter", "sans-serif"], label2: ["Inter", "sans-serif"], caption1: ["Inter", "sans-serif"], caption2: ["Inter", "sans-serif"], headline: ["Inter"], display: ["Inter"], body: ["Inter"], label: ["Inter"]}, fontSize: {heading2: ["1.25rem", {lineHeight: "1.75rem", letterSpacing: "-0.012em", fontWeight: "600"}], body1: ["1rem", {lineHeight: "1.5rem", letterSpacing: "0.0057em", fontWeight: "400"}], label1: ["0.875rem", {lineHeight: "1.25rem", letterSpacing: "0.0145em", fontWeight: "500"}], label2: ["0.8125rem", {lineHeight: "1.125rem", letterSpacing: "0.0194em", fontWeight: "500"}], body2: ["0.9375rem", {lineHeight: "1.375rem", letterSpacing: "0.0096em", fontWeight: "400"}], caption2: ["0.6875rem", {lineHeight: "0.875rem", letterSpacing: "0.0311em", fontWeight: "400"}], caption1: ["0.75rem", {lineHeight: "1rem", letterSpacing: "0.0252em", fontWeight: "400"}], title2: ["1.75rem", {lineHeight: "2.375rem", letterSpacing: "-0.0236em", fontWeight: "600"}], title1: ["2rem", {lineHeight: "2.75rem", letterSpacing: "-0.0253em", fontWeight: "600"}], headline1: ["1.125rem", {lineHeight: "1.625rem", letterSpacing: "-0.002em", fontWeight: "600"}], heading1: ["1.375rem", {lineHeight: "1.875rem", letterSpacing: "-0.0194em", fontWeight: "600"}], headline2: ["1.0625rem", {lineHeight: "1.5rem", letterSpacing: "0em", fontWeight: "600"}]}}}}
+</script></head><body class="bg-background-normal-alternative text-on-surface font-body1 antialiased min-h-screen flex flex-col"><header class="fixed top-0 left-0 right-0 z-50 bg-background-elevated-normal/95 backdrop-blur-md shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-16 max-w-7xl mx-auto px-margin flex items-center justify-between gap-gutter"><div class="flex items-center gap-space-xl"><a class="flex items-center gap-space-sm" data-path="posts" href="#"><div class="w-8 h-8 rounded-lg bg-primary border border-line-solid-normal flex items-center justify-center text-on-primary font-heading2 font-bold">M</div><span class="font-heading1 text-heading1 text-label-strong tracking-tight font-bold">Montage</span></a><nav class="hidden lg:flex items-center gap-space-xs"><a class="px-space-md py-space-sm rounded-lg text-on-surface-variant font-headline2 text-headline2 hover:bg-surface-container hover:text-on-surface transition-colors" data-path="posts" href="#">게시글 목록</a><a aria-current="page" class="px-space-md py-space-sm transition-colors bg-primary text-on-primary border border-line-solid-normal font-headline2 rounded-lg" data-path="post-editor" href="#">글작성</a><a class="px-space-md py-space-sm rounded-lg text-on-surface-variant font-headline2 text-headline2 hover:bg-surface-container hover:text-on-surface transition-colors" data-path="categories" href="#">카테고리</a><a class="px-space-md py-space-sm rounded-lg text-on-surface-variant font-headline2 text-headline2 hover:bg-surface-container hover:text-on-surface transition-colors" data-path="quizzes" href="#">퀴즈 모음</a></nav></div><div class="flex items-center gap-space-md"><div class="hidden sm:flex items-center gap-space-sm"><a class="px-space-md py-space-sm rounded-lg font-label1 text-label1 text-label-normal hover:bg-surface-container hover:text-on-surface transition-colors" data-path="login" href="#">로그인</a><a class="px-space-md py-space-sm rounded-lg bg-primary text-on-primary border border-line-solid-normal font-label1 text-label1 hover:bg-[#FCD7F5] transition-colors" data-path="register" href="#">회원가입</a></div><a class="flex items-center gap-space-sm" data-path="user-profile" href="#" title="내 프로필"><div class="w-8 h-8 rounded-full bg-primary border border-line-solid-normal flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></a></div></div></header><main class="w-full pt-16 bg-background-normal-alternative min-h-screen flex-1"><div class="flex flex-col w-full">
+<div class="max-w-4xl mx-auto w-full px-margin py-space-xl flex flex-col gap-space-lg pb-space-xl">
+<!-- Top Navigation & Context Header -->
+<div class="flex items-center justify-between"><div class="flex items-center gap-space-md"><a class="w-10 h-10 rounded-lg bg-background-elevated-normal border border-line-solid-normal shadow-sm flex items-center justify-center text-on-surface hover:bg-surface-container transition-colors group" data-path="posts" href="#"><span class="material-symbols-outlined text-[20px] group-hover:-translate-x-0.5 transition-transform">arrow_back</span></a><div class="flex flex-col"><div class="flex items-center gap-space-xs text-on-surface-variant font-label2 text-label2"><span>콘텐츠 관리</span><span class="material-symbols-outlined text-[14px]">chevron_right</span><span class="text-label-normal font-medium">게시글 작성 및 편집</span></div><div class="flex items-center gap-space-sm"><h1 class="font-title2 text-title2 text-label-strong tracking-tight" id="pageTitleText">새 게시글 작성</h1><span class="px-2 py-0.5 text-xs font-mono rounded bg-primary text-on-primary font-medium" id="apiModeBadge">POST /api/posts</span></div></div></div><div class="flex items-center gap-space-xs bg-background-elevated-normal p-1 rounded-lg border border-line-solid-normal"><button type="button" id="modeCreateBtn" class="px-3 py-1.5 rounded-lg bg-primary text-on-primary font-label2 text-label2 font-medium shadow-sm transition-all">신규 작성 (POST)</button><button type="button" id="modeEditBtn" class="px-3 py-1.5 rounded-lg text-on-surface-variant font-label2 text-label2 hover:text-on-surface transition-all">수정 모드 (PATCH #1042)</button></div></div>
+<!-- Post Editor Form (API 1-2 Create, 1-4 Update) -->
+<form class="flex flex-col gap-space-lg" id="postEditorForm">
+<!-- Post Parameters Panel -->
+<div class="bg-background-elevated-normal rounded-lg p-space-lg shadow-sm border border-line-solid-normal flex flex-col gap-space-lg">
+<div class="flex items-center justify-between border-b border-line-solid-neutral pb-space-sm">
+<span class="font-headline2 text-headline2 text-label-strong">기본 메타데이터</span>
+<span class="font-caption1 text-caption1 text-label-assistive">* 필수 입력 항목</span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-md">
+<!-- Category ID Field (API 7-1, 1-2) -->
+<div class="flex flex-col gap-space-xs">
+<label class="font-label1 text-label1 text-label-normal flex items-center justify-between" for="categoryId">
+<span>카테고리 선택 <span class="text-status-negative">*</span></span>
+</label>
+<div class="relative flex items-center">
+<select class="w-full h-10 px-3 bg-background-normal-alternative rounded-lg font-body2 text-body2 text-on-surface outline-none focus:bg-background-normal-normal transition-all appearance-none cursor-pointer pr-10 border border-transparent focus:border-line-solid-normal" id="categoryId" name="categoryId" required="">
+<option disabled="" selected="" value="">학습 및 기술 카테고리 선택...</option>
+<option value="1">프론트엔드 엔지니어링 (Frontend)</option>
+<option value="2">백엔드 및 분산 시스템 (Backend &amp; System)</option>
+<option value="3">인터랙티브 퀴즈 &amp; 알고리즘 (Algorithm)</option>
+<option value="4">데이터베이스 &amp; DevOps (Cloud/DB)</option>
+<option value="5">보안 및 네트워킹 (Security/Network)</option>
+</select>
+<span class="material-symbols-outlined absolute right-3 pointer-events-none text-on-surface-variant text-[20px]">expand_more</span>
+</div>
+</div>
+<!-- Author ID Field (API 1-2) -->
+<div class="flex flex-col gap-space-xs"><label class="font-label1 text-label1 text-label-normal flex items-center justify-between" for="authorId"><span>작성자 식별자 (authorId) <span class="text-status-negative" id="authorRequiredMark">*</span></span><span class="text-[11px] font-caption2 text-on-surface-variant" id="authorEditNotice">신규 생성 시 필수 (수정 시 제외)</span></label><div class="relative flex items-center"><span class="material-symbols-outlined absolute left-3 text-on-surface-variant text-[18px]">badge</span><input class="w-full h-10 pl-10 pr-3 bg-background-normal-alternative rounded-lg font-body2 text-body2 text-on-surface outline-none focus:bg-background-normal-normal transition-all font-mono border border-transparent focus:border-line-solid-normal" id="authorId" name="authorId" required="" type="text" value="usr_01HX9KB04QZ8"></div></div>
+</div>
+<!-- Title Input Field -->
+<div class="flex flex-col gap-space-xs">
+<label class="font-label1 text-label1 text-label-normal" for="postTitle">
+              게시글 제목 <span class="text-status-negative">*</span>
+</label>
+<input class="w-full h-11 px-space-md bg-background-normal-alternative rounded-lg font-headline1 text-headline1 text-on-surface placeholder:text-label-assistive outline-none focus:bg-background-normal-normal transition-all border border-transparent focus:border-line-solid-normal" id="postTitle" name="title" placeholder="게시글 제목을 입력하세요" required="" type="text">
+</div>
+<!-- Reference URL Field -->
+<div class="flex flex-col gap-space-xs">
+<label class="font-label1 text-label1 text-label-normal flex items-center justify-between" for="referenceUrl">
+<span>참고 자료 URL (referenceUrl)</span>
+<span class="text-[11px] font-caption2 text-label-assistive">선택 사항</span>
+</label>
+<div class="relative flex items-center">
+<span class="material-symbols-outlined absolute left-3 text-on-surface-variant text-[18px]">link</span>
+<input class="w-full h-10 pl-10 pr-3 bg-background-normal-alternative rounded-lg font-body2 text-body2 text-on-surface placeholder:text-label-assistive outline-none focus:bg-background-normal-normal transition-all border border-transparent focus:border-line-solid-normal" id="referenceUrl" name="referenceUrl" placeholder="https://developer.mozilla.org/..." type="url">
+</div>
+</div>
+</div>
+<!-- Rich Markdown / Body Editor Panel -->
+<div class="bg-background-elevated-normal rounded-lg p-space-lg shadow-sm border border-line-solid-normal flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<span class="font-headline2 text-headline2 text-label-strong">본문 내용 (content)</span>
+<span class="text-status-negative font-label1">*</span>
+</div>
+<div class="flex items-center gap-space-xs bg-background-normal-alternative p-1 rounded-lg">
+<button class="px-space-sm py-1 rounded-lg bg-background-elevated-normal font-label2 text-label2 text-label-strong shadow-sm border border-line-solid-normal" id="tabWrite" type="button">편집기</button>
+<button class="px-space-sm py-1 rounded-lg font-label2 text-label2 text-on-surface-variant hover:text-on-surface" id="tabPreview" type="button">미리보기</button>
+</div>
+</div>
+<!-- Editor Formatting Toolbar -->
+<div class="flex flex-wrap items-center gap-1 p-2 bg-background-normal-alternative rounded-lg border border-line-solid-neutral">
+<button class="w-8 h-8 rounded-lg flex items-center justify-center text-on-surface-variant hover:bg-background-elevated-normal hover:text-on-surface transition-colors" onclick="formatDoc('bold')" title="굵게 (Bold)" type="button">
+<span class="material-symbols-outlined text-[18px]">format_bold</span>
+</button>
+<button class="w-8 h-8 rounded-lg flex items-center justify-center text-on-surface-variant hover:bg-background-elevated-normal hover:text-on-surface transition-colors" onclick="formatDoc('italic')" title="기울임 (Italic)" type="button">
+<span class="material-symbols-outlined text-[18px]">format_italic</span>
+</button>
+<button class="w-8 h-8 rounded-lg flex items-center justify-center text-on-surface-variant hover:bg-background-elevated-normal hover:text-on-surface transition-colors" onclick="formatDoc('heading')" title="제목 태그" type="button">
+<span class="material-symbols-outlined text-[18px]">title</span>
+</button>
+<div class="w-[1px] h-4 bg-line-solid-normal mx-1"></div>
+<button class="w-8 h-8 rounded-lg flex items-center justify-center text-on-surface-variant hover:bg-background-elevated-normal hover:text-on-surface transition-colors" onclick="formatDoc('code')" title="인라인 코드 / 블록" type="button">
+<span class="material-symbols-outlined text-[18px]">code</span>
+</button>
+<button class="w-8 h-8 rounded-lg flex items-center justify-center text-on-surface-variant hover:bg-background-elevated-normal hover:text-on-surface transition-colors" onclick="formatDoc('quote')" title="인용문" type="button">
+<span class="material-symbols-outlined text-[18px]">format_quote</span>
+</button>
+<button class="w-8 h-8 rounded-lg flex items-center justify-center text-on-surface-variant hover:bg-background-elevated-normal hover:text-on-surface transition-colors" onclick="formatDoc('ul')" title="불릿 목록" type="button">
+<span class="material-symbols-outlined text-[18px]">format_list_bulleted</span>
+</button>
+<button class="w-8 h-8 rounded-lg flex items-center justify-center text-on-surface-variant hover:bg-background-elevated-normal hover:text-on-surface transition-colors" onclick="formatDoc('ol')" title="번호 목록" type="button">
+<span class="material-symbols-outlined text-[18px]">format_list_numbered</span>
+</button>
+<div class="w-[1px] h-4 bg-line-solid-normal mx-1"></div>
+<button class="w-8 h-8 rounded-lg flex items-center justify-center text-on-surface-variant hover:bg-background-elevated-normal hover:text-on-surface transition-colors" onclick="formatDoc('link')" title="링크 삽입" type="button">
+<span class="material-symbols-outlined text-[18px]">add_link</span>
+</button>
+<div class="ml-auto flex items-center gap-space-xs text-on-surface-variant font-caption2 text-caption2 px-2">
+<span id="charCount">0</span> 자 작성됨
+</div>
+</div>
+<!-- Text Input Canvas -->
+<div class="relative w-full">
+<textarea class="w-full p-space-md bg-background-normal-alternative rounded-lg font-body1 text-body1 text-on-surface placeholder:text-label-assistive outline-none focus:bg-background-normal-normal transition-all resize-y min-h-[380px] leading-relaxed font-mono text-sm border border-transparent focus:border-line-solid-normal" id="postContent" name="content" placeholder="기술 아티클 본문 및 문제 해결 과정을 상세히 작성하세요. Markdown 서식을 온전히 지원합니다..." required="" rows="16"></textarea>
+<!-- Hidden Preview Tab Surface -->
+<div class="hidden w-full p-space-md bg-background-normal-alternative rounded-lg font-body1 text-body1 text-on-surface min-h-[380px] prose border border-line-solid-neutral" id="previewSurface">
+<p class="text-on-surface-variant italic font-body2 text-body2">본문 텍스트를 입력하면 마크다운 렌더링 결과가 이 영역에 나타납니다.</p>
+</div>
+</div>
+</div>
+<!-- Form Submission Button Bar -->
+<div class="bg-background-elevated-normal rounded-lg p-space-lg shadow-sm border border-line-solid-normal flex flex-col sm:flex-row items-center justify-between gap-space-md">
+<div class="flex items-center gap-space-xs w-full sm:w-auto">
+<button class="w-full sm:w-auto px-space-lg h-10 rounded-lg bg-background-normal-alternative text-label-normal font-label1 text-label1 hover:bg-surface-container transition-colors border border-line-solid-normal" id="btnCancel" type="button">
+            취소
+          </button>
+</div>
+<div class="flex items-center gap-space-sm w-full sm:w-auto"><div class="text-right hidden sm:block mr-2"><span class="text-xs text-on-surface-variant font-mono block" id="submitApiHint">API: POST /api/posts</span></div><button class="w-full sm:w-auto px-space-xl h-11 rounded-lg bg-primary text-on-primary border border-line-solid-normal font-headline2 text-headline2 hover:bg-[#59565d] transition-all shadow-sm flex items-center justify-center gap-space-xs active:scale-95" id="btnSubmit" type="submit"><span class="material-symbols-outlined text-[20px]" id="btnSubmitIcon">send</span><span id="btnSubmitText">게시글 등록하기</span></button></div>
+</div>
+</form>
+</div>
+</div>
+<script>
+  // Editor formatting helper
+  function formatDoc(cmd) {
+    const textarea = document.getElementById('postContent');
+    const start = textarea.selectionStart;
+    const end = textarea.selectionEnd;
+    const text = textarea.value;
+    const selected = text.substring(start, end);
+
+    let before = '', after = '';
+    switch(cmd) {
+      case 'bold': before = '**'; after = '**'; break;
+      case 'italic': before = '*'; after = '*'; break;
+      case 'heading': before = '### '; after = ''; break;
+      case 'code': before = '\n```\n'; after = '\n```\n'; break;
+      case 'quote': before = '> '; after = ''; break;
+      case 'ul': before = '- '; after = ''; break;
+      case 'ol': before = '1. '; after = ''; break;
+      case 'link': before = '['; after = '](url)'; break;
+      case 'image': before = '![대체텍스트]('; after = ')'; break;
+    }
+
+    textarea.value = text.substring(0, start) + before + (selected || '텍스트') + after + text.substring(end);
+    textarea.focus();
+    updateCharCount();
+  }
+
+  // Character counter
+  const contentInput = document.getElementById('postContent');
+  const charCounter = document.getElementById('charCount');
+
+  function updateCharCount() {
+    charCounter.innerText = contentInput.value.length.toLocaleString();
+  }
+  contentInput.addEventListener('input', updateCharCount);
+
+  // Tabs (Edit vs Preview)
+  const tabWrite = document.getElementById('tabWrite');
+  const tabPreview = document.getElementById('tabPreview');
+  const previewSurface = document.getElementById('previewSurface');
+
+  tabWrite.addEventListener('click', () => {
+    tabWrite.className = 'px-space-sm py-1 rounded-lg bg-background-elevated-normal font-label2 text-label2 text-label-strong shadow-sm border border-line-solid-normal';
+    tabPreview.className = 'px-space-sm py-1 rounded-lg font-label2 text-label2 text-on-surface-variant hover:text-on-surface';
+    contentInput.classList.remove('hidden');
+    previewSurface.classList.add('hidden');
+  });
+
+  tabPreview.addEventListener('click', () => {
+    tabPreview.className = 'px-space-sm py-1 rounded-lg bg-background-elevated-normal font-label2 text-label2 text-label-strong shadow-sm border border-line-solid-normal';
+    tabWrite.className = 'px-space-sm py-1 rounded-lg font-label2 text-label2 text-on-surface-variant hover:text-on-surface';
+    contentInput.classList.add('hidden');
+    previewSurface.classList.remove('hidden');
+
+    const text = contentInput.value.trim();
+    if (text) {
+      previewSurface.innerHTML = '<div class="space-y-4">' + text.split('\n\n').map(p => '<p>' + p.replace(/\n/g, '<br/>') + '</p>').join('') + '</div>';
+    } else {
+      previewSurface.innerHTML = '<p class="text-on-surface-variant italic font-body2 text-body2">본문 텍스트를 입력하면 마크다운 렌더링 결과가 이 영역에 나타납니다.</p>';
+    }
+  });
+
+  // Form submission (POST /api/posts)
+  const form = document.getElementById('postEditorForm');
+  const btnSubmit = document.getElementById('btnSubmit');
+
+  form.addEventListener('submit', (e) => {
+    e.preventDefault();
+    btnSubmit.disabled = true;
+    btnSubmit.classList.add('opacity-75');
+
+    setTimeout(() => {
+      alert('게시글이 성공적으로 등록되었습니다.');
+      window.location.href = '#';
+    }, 600);
+  });
+
+  document.getElementById('btnCancel').addEventListener('click', () => {
+    if (confirm('작성 중인 내용이 저장되지 않을 수 있습니다. 취소하시겠습니까?')) {
+      window.history.back();
+    }
+  });
+</script></main><footer class="w-full bg-background-elevated-normal shadow-[0_-1px_8px_rgba(0,0,0,0.03)] border-t border-line-solid-neutral"><div class="max-w-7xl mx-auto px-margin py-space-sm"><div class="flex flex-col sm:flex-row items-center justify-between gap-space-md py-space-md"><div class="flex items-center gap-space-md flex-wrap"><div class="flex items-center gap-space-sm"><div class="w-7 h-7 rounded-lg bg-primary border border-line-solid-normal flex items-center justify-center text-on-primary font-heading2 font-bold text-sm">M</div><span class="font-heading2 text-heading2 text-label-strong font-bold">Montage</span></div><span class="hidden sm:inline text-line-solid-normal">|</span><p class="font-caption1 text-caption1 text-on-surface-variant">© 2025 Montage Inc. All rights reserved.</p></div><div class="flex items-center gap-space-lg flex-wrap"><a class="font-caption1 text-caption1 text-on-surface-variant hover:text-on-surface transition-colors" data-path="terms" href="#">이용약관</a><a class="font-caption1 text-caption1 text-on-surface-variant hover:text-on-surface transition-colors" data-path="privacy" href="#">개인정보처리방침</a><a class="font-caption1 text-caption1 text-on-surface-variant hover:text-on-surface transition-colors" data-path="api-docs" href="#">API Docs</a></div></div></div></footer>
+
+
+</body></html>

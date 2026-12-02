@@ -1,0 +1,102 @@
+.card {
+  display: flex;
+  width: 100%;
+  box-sizing: border-box;
+  padding: var(--space-lg);
+  flex-direction: column;
+  gap: var(--space-md);
+  align-self: stretch;
+  border: 1px solid var(--color-semantic-line-solid-normal);
+  border-radius: var(--radius-12);
+  background: var(--color-semantic-background-elevated-normal);
+}
+
+.header,
+.resultMeta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-sm);
+}
+
+.header {
+  justify-content: flex-start;
+}
+
+.header h2 {
+  margin-right: 0;
+}
+
+.header h2,
+.result h3,
+.result p,
+.description,
+.error {
+  margin: 0;
+}
+
+.status {
+  margin-left: auto;
+  padding: var(--space-xs) var(--space-sm);
+  border-radius: var(--radius-9999);
+  color: var(--color-semantic-label-neutral);
+  background: var(--color-semantic-fill-normal);
+  white-space: nowrap;
+}
+
+.status[data-status='success'] {
+  color: var(--color-semantic-status-positive);
+  background: var(--color-semantic-background-status-positive);
+}
+
+.status[data-status='loading'] {
+  color: var(--color-semantic-status-cautionary);
+  background: var(--color-semantic-background-status-cautionary);
+}
+
+.description {
+  color: var(--color-semantic-label-neutral);
+}
+
+.generateButton {
+  min-height: 36px;
+  padding: var(--space-xs) var(--space-md);
+  border: 0;
+  border-radius: var(--radius-8);
+  color: var(--color-semantic-label-normal);
+  background: var(--color-semantic-primary-normal);
+  cursor: pointer;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.generateButton:hover:not(:disabled) {
+  background: var(--color-semantic-primary-strong);
+}
+
+.generateButton:disabled {
+  cursor: wait;
+  opacity: 0.6;
+}
+
+.error {
+  color: var(--color-semantic-status-negative);
+}
+
+.result {
+  display: flex;
+  padding: var(--space-md);
+  flex-direction: column;
+  gap: var(--space-sm);
+  border: 1px solid var(--color-semantic-line-status-positive-normal);
+  border-radius: var(--radius-10);
+  background: var(--color-semantic-background-status-positive);
+}
+
+.resultMeta {
+  color: var(--color-semantic-label-neutral);
+}
+
+.result p {
+  white-space: pre-wrap;
+}

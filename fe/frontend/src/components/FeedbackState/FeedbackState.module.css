@@ -1,0 +1,41 @@
+.state {
+  display: flex;
+  min-height: 280px;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-xl);
+  border: 1px solid var(--color-semantic-line-solid-normal);
+  border-radius: var(--radius-12);
+  color: var(--color-semantic-label-normal);
+  background: var(--color-semantic-background-elevated-normal);
+  text-align: center;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.state h2,
+.state p {
+  margin: 0;
+}
+
+.state p {
+  color: var(--color-semantic-label-alternative);
+}
+
+.symbol {
+  display: inline-flex;
+  width: 40px;
+  height: 40px;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: var(--space-sm);
+  border-radius: var(--radius-9999);
+  color: var(--color-semantic-primary-normal);
+  background: var(--color-semantic-background-normal-alternative);
+  font-weight: 700;
+}
+
+.state[role='alert'] .symbol {
+  color: var(--color-semantic-status-negative);
+  background: var(--color-semantic-background-status-negative);
+}

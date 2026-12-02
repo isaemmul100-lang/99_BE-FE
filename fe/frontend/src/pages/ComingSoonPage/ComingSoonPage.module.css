@@ -1,0 +1,13 @@
+.backLink {
+  margin-top: var(--space-md);
+  padding: var(--space-sm) var(--space-md);
+  border-radius: var(--radius-8);
+  color: var(--color-semantic-label-normal);
+  background: var(--color-semantic-primary-normal);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.backLink:hover {
+  background: var(--color-semantic-primary-strong);
+}

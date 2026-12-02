@@ -1,0 +1,73 @@
+.content {
+  color: var(--color-semantic-label-normal);
+  overflow-wrap: anywhere;
+}
+
+.content > :first-child {
+  margin-top: 0;
+}
+
+.content > :last-child {
+  margin-bottom: 0;
+}
+
+.content h2,
+.content h3,
+.content h4 {
+  margin: var(--space-lg) 0 var(--space-sm);
+  color: var(--color-semantic-label-strong);
+}
+
+.content p,
+.content ul,
+.content ol,
+.content blockquote,
+.content pre {
+  margin: 0 0 var(--space-md);
+}
+
+.content ul,
+.content ol {
+  padding-left: var(--space-lg);
+}
+
+.content li + li {
+  margin-top: var(--space-xs);
+}
+
+.content blockquote {
+  padding: var(--space-sm) var(--space-md);
+  border-left: var(--space-xs) solid var(--color-semantic-primary-normal);
+  color: var(--color-semantic-label-neutral);
+  background: var(--color-semantic-background-normal-alternative);
+}
+
+.content code {
+  padding: var(--space-2xs) var(--space-xs);
+  border-radius: var(--radius-5);
+  background: var(--color-semantic-fill-normal);
+  font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+}
+
+.content pre {
+  padding: var(--space-md);
+  overflow-x: auto;
+  border: 1px solid var(--color-semantic-line-solid-normal);
+  border-radius: var(--radius-8);
+  background: var(--color-semantic-background-normal-alternative);
+}
+
+.content pre code {
+  padding: 0;
+  background: transparent;
+}
+
+.content a {
+  color: var(--color-semantic-primary-normal);
+  text-underline-offset: var(--space-xs);
+}
+
+.empty {
+  margin: 0;
+  color: var(--color-semantic-label-alternative);
+}

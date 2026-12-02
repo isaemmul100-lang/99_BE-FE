@@ -1,0 +1,231 @@
+.section {
+  display: flex;
+  padding: var(--space-xl);
+  flex-direction: column;
+  gap: var(--space-lg);
+  border: 1px solid var(--color-semantic-line-solid-normal);
+  border-radius: var(--radius-12);
+  background: var(--color-semantic-background-elevated-normal);
+}
+
+.header,
+.titleGroup,
+.commentHeader,
+.authorGroup,
+.authorMeta,
+.commentActions,
+.footer,
+.editForm > div {
+  display: flex;
+  align-items: center;
+}
+
+.header,
+.commentHeader,
+.footer {
+  justify-content: space-between;
+  gap: var(--space-md);
+}
+
+.header > span,
+.dates,
+.authorMeta span,
+.footer > span {
+  color: var(--color-semantic-label-alternative);
+}
+
+.titleGroup {
+  gap: var(--space-sm);
+}
+
+.titleGroup h2,
+.dates,
+.commentBody,
+.error {
+  margin: 0;
+}
+
+.count {
+  display: inline-flex;
+  min-width: 24px;
+  height: 24px;
+  align-items: center;
+  justify-content: center;
+  padding: 0 var(--space-sm);
+  border-radius: var(--radius-9999);
+  color: var(--color-semantic-label-normal);
+  background: var(--color-semantic-primary-normal);
+}
+
+.createForm {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: end;
+  gap: var(--space-md);
+  padding: var(--space-md);
+  border: 1px solid var(--color-semantic-line-solid-neutral);
+  border-radius: var(--radius-10);
+  background: var(--color-semantic-background-normal-alternative);
+}
+
+.authorField,
+.bodyField {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+}
+
+.createForm input,
+.createForm textarea,
+.editForm textarea {
+  width: 100%;
+  padding: var(--space-sm) var(--space-md);
+  border: 1px solid var(--color-semantic-line-solid-normal);
+  border-radius: var(--radius-8);
+  color: var(--color-semantic-label-normal);
+  background: var(--color-semantic-background-elevated-normal);
+}
+
+.createForm input {
+  min-height: 44px;
+}
+
+.createForm textarea,
+.editForm textarea {
+  resize: vertical;
+}
+
+.createButton,
+.retryButton,
+.commentActions button,
+.editForm button {
+  border: 0;
+  border-radius: var(--radius-8);
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.createButton,
+.retryButton {
+  min-height: 40px;
+  padding: var(--space-sm) var(--space-md);
+  color: var(--color-semantic-label-normal);
+  background: var(--color-semantic-primary-normal);
+}
+
+.createButton:disabled,
+.commentActions button:disabled,
+.editForm button:disabled {
+  cursor: not-allowed;
+  opacity: 0.55;
+}
+
+.error {
+  padding: var(--space-sm) var(--space-md);
+  border: 1px solid var(--color-semantic-line-status-negative-normal);
+  border-radius: var(--radius-8);
+  color: var(--color-semantic-status-negative);
+  background: var(--color-semantic-background-status-negative);
+}
+
+.commentList {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.comment {
+  padding: var(--space-md);
+  border: 1px solid var(--color-semantic-line-solid-neutral);
+  border-radius: var(--radius-10);
+}
+
+.authorGroup {
+  min-width: 0;
+  gap: var(--space-sm);
+}
+
+.avatar {
+  display: inline-flex;
+  width: 32px;
+  height: 32px;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 auto;
+  border-radius: var(--radius-circle);
+  color: var(--color-semantic-label-normal);
+  background: var(--color-semantic-fill-strong);
+  font-weight: 700;
+}
+
+.authorMeta {
+  flex-wrap: wrap;
+  gap: var(--space-xs);
+}
+
+.authorMeta span {
+  padding: var(--space-2xs) var(--space-xs);
+  border-radius: var(--radius-5);
+  background: var(--color-semantic-fill-normal);
+}
+
+.dates {
+  margin-top: var(--space-2xs);
+}
+
+.commentActions,
+.editForm > div {
+  gap: var(--space-xs);
+}
+
+.commentActions button,
+.editForm button {
+  padding: var(--space-xs) var(--space-sm);
+  color: var(--color-semantic-label-neutral);
+  background: var(--color-semantic-fill-normal);
+}
+
+.commentActions .deleteButton {
+  color: var(--color-semantic-status-negative);
+  background: var(--color-semantic-background-status-negative);
+}
+
+.commentBody,
+.editForm {
+  margin-top: var(--space-sm);
+  padding-left: calc(32px + var(--space-sm));
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.editForm > div {
+  justify-content: flex-end;
+  margin-top: var(--space-sm);
+}
+
+@media (max-width: 760px) {
+  .section {
+    padding: var(--space-lg);
+  }
+
+  .createForm {
+    grid-template-columns: 1fr;
+  }
+
+  .commentHeader,
+  .footer {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .commentBody,
+  .editForm {
+    padding-left: 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .section {
+    padding: var(--space-md);
+  }
+}
