@@ -1,0 +1,40 @@
+import { Box } from '@montage-ui/engine';
+import { forwardRef } from 'react';
+
+import { progressIndicatorStyle } from './style';
+
+import type { ProgressIndicatorProps } from './types';
+import type { DefaultComponentPropsInternal } from '@montage-ui/engine';
+import type { CSSProperties } from 'react';
+
+const ProgressIndicator = forwardRef<
+  HTMLDivElement,
+  DefaultComponentPropsInternal<ProgressIndicatorProps, 'div'>
+>(({ percent = 0, ...props }, ref) => {
+  return (
+    <Box
+      data-component="progress-indicator"
+      role="progressbar"
+      aria-valuemax={100}
+      aria-valuemin={0}
+      aria-valuenow={percent}
+      aria-valuetext={percent + '%'}
+      aria-label="Progress indicator"
+      ref={ref}
+      {...props}
+      sx={[progressIndicatorStyle, props.sx]}
+      style={
+        {
+          ...props.style,
+          '--progress-indicator-transform': `translateX(${-100 + percent}%)`,
+        } as CSSProperties
+      }
+    />
+  );
+});
+
+ProgressIndicator.displayName = 'ProgressIndicator';
+
+export { ProgressIndicator };
+
+export type { ProgressIndicatorProps };

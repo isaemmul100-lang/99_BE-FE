@@ -1,0 +1,331 @@
+---
+title: List cell
+description: 콘텐츠를 하나의 리스트 단위로 표현하는 요소로, 이미지, 텍스트, 인터랙션 요소 등을 유연하게 조합하여 구성할 수 있습니다. 일관되고 정돈된 형태로 정보를 탐색할 수 있도록 돕습니다.
+image: /components/contents/list-cell/design/Image.png
+ogImage: /components/contents/list-cell/design/Thumbnails.png
+createdAt: 2025-09-30
+updatedAt: 2026-10-16
+---
+
+<SectionAnatomy
+  src="/components/contents/list-cell/design/Image-1.png"
+  ratio="40 / 17"
+  data={[
+    'Leading content','Label','Trailing content','Description','Divider'
+  ]}
+/>
+  
+
+<SectionVariants
+  components={['List', 'ListCell', 'ListCellContent', 'Thumbnail', 'RadioGroup', 'RadioGroupItem', 'Checkbox', 'Avatar', 'ContentBadge', 'IconButton', 'CheckMark', 'TextButton', 'Switch', 'ToggleIcon', 'Button', 'ListCellLabelTrailing', 'ListCellExtraContent']}
+  icons={['IconBlank']}
+  render={(value) => {
+      const variant = value['Variants'].toLowerCase();
+      const divider = value['Divider'] === 'True';
+      const verticalPadding = value['Vertical padding'].toLowerCase();
+      const verticalAlign =
+        value['Vertical align'] === 'Top' ? 'flex-start' : 'center';
+      const textProps =
+        value['Description'] === 'True'
+          ? "{ description: 'Description' }"
+          : '{}';
+
+      const chevron =
+        value['Chevron'] === 'True' && value['Trailing content'] !== 'None'
+          ? ' chevron'
+          : '';
+
+      let labelTrailing = null;
+      switch (value['Label trailing']) {
+        case 'Content badge':
+          labelTrailing =
+            '<ListCellLabelTrailing variant="content-badge"><ContentBadge color="neutral">Badge</ContentBadge></ListCellLabelTrailing>';
+          break;
+        case 'Verified check':
+          labelTrailing = '<ListCellLabelTrailing variant="verified-check" />';
+          break;
+      }
+
+      let extraContent = null;
+      switch (value['Extra content']) {
+        case 'Text':
+          extraContent =
+            '<ListCellExtraContent variant="text">Extra text</ListCellExtraContent>';
+          break;
+        case 'Content badge':
+          extraContent =
+            '<ListCellExtraContent variant="content-badge"><ContentBadge color="neutral">Badge</ContentBadge></ListCellExtraContent>';
+          break;
+      }
+
+      let leadingContent = null;
+
+      switch (value['Leading content']) {
+        case 'Icon':
+          leadingContent =
+            '<ListCellContent variant="icon"><IconBlank /></ListCellContent>';
+          break;
+        case 'Avatar':
+          leadingContent =
+            '<ListCellContent variant="avatar"><Avatar variant="person" size="medium" /></ListCellContent>';
+          break;
+        case 'Checkbox':
+          leadingContent =
+            '<ListCellContent variant="checkbox"><Checkbox /></ListCellContent>';
+          break;
+        case 'Large icon':
+          leadingContent =
+            '<ListCellContent variant="large-icon"><IconBlank /></ListCellContent>';
+          break;
+        case 'Radio':
+          leadingContent =
+            '<ListCellContent variant="radio"><RadioGroup><RadioGroupItem value="" /></RadioGroup></ListCellContent>';
+          break;
+        case 'Thumbnail':
+          leadingContent =
+            '<ListCellContent variant="thumbnail"><Thumbnail border radius ratio="1:1" width="56px" /></ListCellContent>';
+          break;
+      }
+
+      let trailingContent = null;
+      switch (value['Trailing content']) {
+        case 'Icon':
+          trailingContent = `<ListCellContent variant="icon"${chevron}><IconBlank /></ListCellContent>`;
+          break;
+        case 'Content badge':
+          trailingContent = `<ListCellContent variant="content-badge"${chevron}><ContentBadge color="neutral" size="small">Badge</ContentBadge></ListCellContent>`;
+          break;
+        case 'Checkbox':
+          trailingContent = `<ListCellContent variant="checkbox"${chevron}><CheckMark /></ListCellContent>`;
+          break;
+        case 'Icon button':
+          trailingContent = `<ListCellContent variant="icon-button"${chevron}><IconButton><IconBlank /></IconButton></ListCellContent>`;
+          break;
+        case 'Switch':
+          trailingContent = `<ListCellContent variant="switch"${chevron}><Switch /></ListCellContent>`;
+          break;
+        case 'Text button':
+          trailingContent = `<ListCellContent variant="text-button"${chevron}><TextButton size="small" color="assistive">Text button</TextButton></ListCellContent>`;
+          break;
+        case 'Toggle icon':
+          trailingContent = `<ListCellContent variant="toggle-icon"${chevron}><ToggleIcon size={20}><IconBlank /></ToggleIcon></ListCellContent>`;
+          break;
+        case 'Button':
+          trailingContent = `<ListCellContent variant="button"${chevron}><Button variant="solid" color="assistive">Button</Button></ListCellContent>`;
+          break;
+        case 'Value':
+          trailingContent = `<ListCellContent variant="value"${chevron}>Value</ListCellContent>`;
+          break;
+      }
+
+      return `
+        <List gap="0px" sx={theme => ({ width: '85%', backgroundColor: theme.semantic.background.neutral.primary, borderRadius: '12px', ${variant === 'full' ? "padding: '8px 0px'" : "padding: '8px 20px'"} })}>
+          <ListCell verticalPadding="${verticalPadding}" alignItems="${verticalAlign}" variant="${variant}" leadingContent={${leadingContent}} trailingContent={${trailingContent}} labelTrailing={${labelTrailing}} extraContent={${extraContent}} divider={${divider}} textProps={${textProps}}>
+            Label
+          </ListCell>
+          <ListCell verticalPadding="${verticalPadding}" alignItems="${verticalAlign}" variant="${variant}" leadingContent={${leadingContent}} trailingContent={${trailingContent}} labelTrailing={${labelTrailing}} extraContent={${extraContent}} divider={${divider}} textProps={${textProps}}>
+            Label
+          </ListCell>
+          <ListCell verticalPadding="${verticalPadding}" alignItems="${verticalAlign}" variant="${variant}" leadingContent={${leadingContent}} trailingContent={${trailingContent}} labelTrailing={${labelTrailing}} extraContent={${extraContent}} divider={${divider}} textProps={${textProps}}>
+            Label
+          </ListCell>
+        </List>
+      `;
+    }}
+  variants={[
+    {
+      key: 'Variants',
+      options: [
+        { label: 'Inset', value: {} },
+        { label: 'Full', value: {} }
+      ]
+    },
+    {
+      key: 'Vertical padding',
+      defaultValue: 'Medium',
+      options: [
+        { label: 'None', value: {} },
+        { label: 'Small', value: {} },
+        { label: 'Medium', value: {} },
+        { label: 'Large', value: {} }
+      ]
+    },
+    {
+      key: 'Vertical align',
+      options: [
+        { label: 'Top', value: {} },
+        { label: 'Center', value: {} }
+      ]
+    },
+    {
+      key: 'Description',
+      defaultValue: 'True',
+      options: [
+        { label: 'False', value: {} },
+        { label: 'True', value: {} }
+      ]
+    },
+    {
+      key: 'Label trailing',
+      options: [
+        { label: 'None', value: {} },
+        { label: 'Content badge', value: {} },
+        { label: 'Verified check', value: {} }
+      ]
+    },
+    {
+      key: 'Extra content',
+      options: [
+        { label: 'None', value: {} },
+        { label: 'Text', value: {} },
+        { label: 'Content badge', value: {} }
+      ]
+    },
+    {
+      key: 'Leading content',
+      defaultValue: 'Icon',
+      options: [
+        { label: 'None', value: {} },
+        { label: 'Icon', value: {} },
+        { label: 'Avatar', value: {} },
+        { label: 'Checkbox', value: {} },
+        { label: 'Large icon', value: {} },
+        { label: 'Radio', value: {} },
+        { label: 'Thumbnail', value: {} }
+      ]
+    },
+    {
+      key: 'Trailing content',
+      defaultValue: 'Value',
+      options: [
+        { label: 'None', value: {} },
+        { label: 'Icon', value: {} },
+        { label: 'Content badge', value: {} },
+        { label: 'Checkbox', value: {} },
+        { label: 'Icon button', value: {} },
+        { label: 'Switch', value: {} },
+        { label: 'Text button', value: {} },
+        { label: 'Toggle icon', value: {} },
+        { label: 'Button', value: {} },
+        { label: 'Value', value: {} }
+      ]
+    },
+    {
+      key: 'Chevron',
+      disabled: (value) => value['Trailing content'] === 'None',
+      options: [
+        { label: 'False', value: {} },
+        { label: 'True', value: {} }
+      ]
+    },
+    {
+      key: 'Divider',
+      options: [
+        { label: 'False', value: {} },
+        { label: 'True', value: {} }
+      ]
+    }
+  ]}
+/>
+
+
+<SectionStates
+  ratio="95 / 48"
+  src="/components/contents/list-cell/design/Image-2.png"
+/>
+
+<SectionLayout title="Variant">
+  <SectionFigure
+    ratio="380 / 189"
+    src="/components/contents/list-cell/design/Image-3.png"
+    description={`Inset, Full 2가지 형태를 제공합니다. Inset은 좌우 여백 없이 모서리를 둥글게 사용하고, Full은 좌우 여백을 포함해 컨테이너 너비를 모두 채워 사용합니다.`}
+  />
+</SectionLayout>
+
+<SectionLayout title="Vertical padding">
+  <SectionFigure
+    ratio="95 / 66"
+    src="/components/contents/list-cell/design/Image-4.png"
+    description={`화면 레이아웃에 따라 상하 여백을 변경해 사용할 수 있습니다. 기본 제공하는 여백 외에 다른 값 적용이 필요한 경우 커스터마이징해 사용할 수 있습니다.`}
+  />
+</SectionLayout>
+
+<SectionLayout title="Vertical align">
+  <SectionFigure
+    ratio="190 / 77"
+    src="/components/contents/list-cell/design/Image-5.png"
+    description={`Cell 내부 요소를 상단 정렬 혹은 중앙 정렬해서 사용할 수 있습니다.`}
+  />
+</SectionLayout>
+
+<SectionLayout title="Divider">
+  <SectionFigure
+    ratio="190 / 123"
+    src="/components/contents/list-cell/design/Image-6.png"
+    description={`인터랙션과 구분선을 함께 쓰는 것을 권장하지 않습니다. 단순한 항목을 나열할 때에는 구분선을 지양하며 콘텐츠의 복잡도가 올라갈 시 구분선을 사용하여 화면의 명확성을 올립니다.`}
+  />
+</SectionLayout>
+
+<SectionLayout title="Selected">
+  <SectionFigure
+    ratio="380 / 233"
+    src="/components/contents/list-cell/design/Image-7.png"
+    description={`Selected 상태를 통해 사용자가 선택했음을 시각적으로 명확하게 표시할 수 있습니다. 선택되면 Label이 강조되고, Trailing content가 없을 때는 우측에 체크 아이콘이 표시됩니다. Leading content에 Checkbox나 Radio를 사용하는 경우에는 체크 아이콘을 함께 표시하지 않습니다.`}
+  />
+</SectionLayout>
+
+<SectionLayout title="Usage">
+  <SectionFigureGroup title="Customize">
+    <SectionFigure
+      ratio="38 / 13"
+      src="/components/contents/list-cell/design/Image-8.png"
+      description={`Leading content, Trailing content, Label trailing, Extra content에 추가 요소를 넣어 부가적인 정보를 표기하거나 액션을 제공할 수 있습니다.`}
+    />
+  </SectionFigureGroup>
+  <SectionFigureGroup title="Text ellipsis">
+    <SectionFigure
+      ratio="190 / 77"
+      src="/components/contents/list-cell/design/Image-9.png"
+      description={`Label과 Description 텍스트는 최대 표시 줄 수를 초과한 경우 말줄임 처리합니다. 기본 최대 줄 수는 한 줄로 하되, 필요에 따라 최대 줄 수를 커스터마이징할 수 있습니다.`}
+    />
+  </SectionFigureGroup>
+  <SectionFigureGroup title="Item selection">
+    <SectionFigure
+      ratio="38 / 21"
+      src="/components/contents/list-cell/design/Image-10.png"
+      description={`다중 항목을 선택할 때 사용하며 터치 영역에 따라 Cell 혹은 Input/Checkbox를 선택 적용합니다.
+- Cell: 공백을 포함한 모든 영역이 터치 영역
+- Input: Control과 Label 영역만 터치 영역`}
+    />
+  </SectionFigureGroup>
+</SectionLayout>
+
+<SectionLayout title="How to use">
+  <SectionFigureGroup>
+    <SectionFigure
+      ratio="38 / 17"
+      src="/components/contents/list-cell/design/Image-11.png"
+      variant="positive"
+      description={`인터랙션 영역을 고려하여 간격, Divider 사용 여부를 정의합니다.`}
+    />
+  </SectionFigureGroup>
+  <SectionFigureGroup>
+    <SectionFigure
+      ratio="95 / 52"
+      src="/components/contents/list-cell/design/Image-12.png"
+      variant="negative"
+      description={`그룹 내에서 다른 형태의 Leading content를 함께 사용하지 않습니다.`}
+    />
+  </SectionFigureGroup>
+</SectionLayout>
+
+<SectionCustomize
+  data={[
+  {
+    "key": "Search field",
+    "options": [
+      "typographyColor"
+    ]
+  }
+]}
+/>

@@ -1,0 +1,238 @@
+---
+title: Text area
+description: 필드 내부에 2줄 이상의 텍스트를 입력할 때 사용하며 Heading, Placeholder, Description등의 요소를 활용하여 사용자가 입력할 내용의 형식을 보다 명확하게 안내합니다.
+image: /components/selection-and-input/text-area/design/Image.png
+ogImage: /components/selection-and-input/text-area/design/Thumbnails.png
+createdAt: 2025-04-03
+updatedAt: 2026-10-15
+---
+
+<SectionAnatomy
+  src="/components/selection-and-input/text-area/design/Image-1.png"
+  ratio="190 / 117"
+  data={[
+    'Container','Placeholder','Leading content','Trailing content','Value'
+  ]}
+/>
+  
+
+<SectionVariants
+  components={['FormControl', 'TextArea', 'TextAreaContent', 'FormControlField', 'FormControlMessage', 'FormControlLabel', 'FormControlMessageAccessory', 'ContentBadge', 'TextButton', 'IconButton', 'Button', 'SegmentedControl', 'SegmentedControlItem', 'Box']}
+  icons={['IconBlank']}
+  render={(value) => {
+      let leadingContent = 'null';
+      let trailingContent = 'null';
+      let rows = {};
+      const hasCharacterCounter = value['Character counter'] === 'True';
+      const size = value['Size'].toLowerCase();
+
+      const primaryIconButton =
+        '<TextAreaContent variant="primary-icon-button"><Button variant="solid" color="primary" iconOnly><IconBlank /></Button></TextAreaContent>';
+      const segmentedControl =
+        '<TextAreaContent variant="segmented-control"><SegmentedControl iconOnly defaultValue="1"><SegmentedControlItem value="1" aria-label="Item 1"><IconBlank /></SegmentedControlItem><SegmentedControlItem value="2" aria-label="Item 2"><IconBlank /></SegmentedControlItem></SegmentedControl></TextAreaContent>';
+
+      switch (value['Leading contents']) {
+        case 'Icon button':
+          leadingContent =
+            '<TextAreaContent variant="icon-button"><IconButton variant="normal"><IconBlank /></IconButton></TextAreaContent>';
+          break;
+        case 'Icon':
+          leadingContent =
+            '<TextAreaContent variant="icon"><IconBlank /></TextAreaContent>';
+          break;
+        case 'Content badge':
+          leadingContent =
+            '<TextAreaContent variant="content-badge"><ContentBadge color="neutral">Badge</ContentBadge></TextAreaContent>';
+          break;
+        case 'Segmented control':
+          leadingContent = segmentedControl;
+          break;
+        default:
+          leadingContent = 'null';
+      }
+
+      switch (value['Trailing contents']) {
+        case 'Button':
+          trailingContent =
+            '<TextAreaContent variant="button"><Button variant="outlined" color="assistive">Button</Button></TextAreaContent>';
+          break;
+        case 'Icon button':
+          trailingContent =
+            '<TextAreaContent variant="icon-button"><IconButton variant="normal"><IconBlank /></IconButton></TextAreaContent>';
+          break;
+        case 'Primary icon button':
+          trailingContent = primaryIconButton;
+          break;
+        case 'Icon':
+          trailingContent =
+            '<TextAreaContent variant="icon"><IconBlank /></TextAreaContent>';
+          break;
+        case 'Content badge':
+          trailingContent =
+            '<TextAreaContent variant="content-badge"><ContentBadge color="neutral">Badge</ContentBadge></TextAreaContent>';
+          break;
+        case 'Segmented control':
+          trailingContent = segmentedControl;
+          break;
+        default:
+          trailingContent = 'null';
+      }
+
+      switch (value['Resize']) {
+        case 'Normal':
+          rows = {};
+          break;
+        case 'Limited':
+          rows = { maxRows: 3 };
+          break;
+        case 'Fixed':
+          rows = { maxRows: 2 };
+          break;
+        default:
+          rows = {};
+      }
+
+      return `
+        <FormControl sx={{ width: '75%' }} size="${size}">
+          <FormControlLabel required>Heading</FormControlLabel>
+          <FormControlField>
+            <TextArea
+              placeholder="Placeholder"
+              leadingContent={${leadingContent}}
+              trailingContent={${trailingContent}}
+              width="100%"
+              {...${JSON.stringify(rows)}}
+            />
+          </FormControlField>
+          <FormControlMessage${hasCharacterCounter ? ' accessory={<FormControlMessageAccessory length={0} maxLength={2000} />}' : ''}>Description</FormControlMessage>
+        </FormControl>
+      `;
+    }}
+  variants={[
+    {
+      key: 'Size',
+      defaultValue: 'Large',
+      options: [
+        { label: 'Large', value: {} },
+        { label: 'Medium', value: {} }
+      ]
+    },
+    {
+      key: 'Resize',
+      options: [
+        { label: 'Normal', value: {} },
+        { label: 'Limited', value: {} },
+        { label: 'Fixed', value: {} }
+      ]
+    },
+    {
+      key: 'Character counter',
+      defaultValue: 'True',
+      options: [
+        { label: 'False', value: {} },
+        { label: 'True', value: {} }
+      ]
+    },
+    {
+      key: 'Leading contents',
+      options: [
+        { label: 'None', value: {} },
+        { label: 'Content badge', value: {} },
+        { label: 'Icon', value: {} },
+        { label: 'Icon button', value: {} },
+        { label: 'Segmented control', value: {} }
+      ]
+    },
+    {
+      key: 'Trailing contents',
+      defaultValue: 'Button',
+      options: [
+        { label: 'None', value: {} },
+        { label: 'Button', value: {} },
+        { label: 'Content badge', value: {} },
+        { label: 'Icon', value: {} },
+        { label: 'Icon button', value: {} },
+        { label: 'Primary icon button', value: {} },
+        { label: 'Segmented control', value: {} }
+      ]
+    }
+  ]}
+/>
+
+
+<SectionStates
+  ratio="19 / 21"
+  src="/components/selection-and-input/text-area/design/Image-2.png"
+/>
+
+<SectionLayout title="Size">
+  <SectionFigure
+    ratio="95 / 53"
+    src="/components/selection-and-input/text-area/design/Image-3.png"
+    description={`Large, Medium 2가지 사이즈를 제공합니다. 너비는 자유롭게 지정할 수 있으며, 높이는 기본적으로 텍스트 2줄에 맞춰 정해집니다. Bottom 영역에 넣는 버튼·배지·아이콘은 필드 사이즈에 맞춰 크기가 정해집니다.`}
+  />
+</SectionLayout>
+
+<SectionLayout title="Resize">
+  <SectionFigureGroup title="Normal">
+    <SectionFigure
+      ratio="190 / 83"
+      src="/components/selection-and-input/text-area/design/Image-4.png"
+      description={`필드 내부의 텍스트 양과 비례하여 필드의 높이가 제한 없이 아래로 늘어납니다.`}
+    />
+  </SectionFigureGroup>
+  <SectionFigureGroup title="Limited">
+    <SectionFigure
+      ratio="19 / 10"
+      src="/components/selection-and-input/text-area/design/Image-5.png"
+      description={`기본 높이에서 필드 내부의 텍스트 양에 비례하여 일정 높이까지 늘어나다가 고정되며, 이후에는 스크롤됩니다. 최대 높이는 플랫폼 모두 '줄 수' 기준으로 소통합니다. 단, 프로젝트 정책에 따라 최대 높이를 사용자가 직접 지정할 수 있습니다.
+Default max height
+- 6줄`}
+    />
+  </SectionFigureGroup>
+  <SectionFigureGroup title="Fixed">
+    <SectionFigure
+      ratio="76 / 31"
+      src="/components/selection-and-input/text-area/design/Image-6.png"
+      description={`텍스트 양에 관계없이 필드의 높이를 고정하여 사용할 수 있으며, 고정한 높이를 넘는 텍스트는 스크롤됩니다. 단, Textfield와 구분되도록 최소 권장 높이 이상으로 지정합니다.
+Min height
+- 2줄`}
+    />
+  </SectionFigureGroup>
+</SectionLayout>
+
+<SectionLayout title="Bottom">
+  <SectionFigureGroup title="Leading contents">
+    <SectionFigure
+      ratio="38 / 15"
+      src="/components/selection-and-input/text-area/design/Image-7.png"
+      description={`슬롯 영역으로 원하는 요소를 배치할 수 있습니다. Icon, Icon button, Content badge, Segmented control은 기본 제공 요소로, 필드 사이즈에 맞춰 크기가 자동으로 정해집니다. Leading contents는 Bottom 영역 왼쪽 끝에 정렬되며, 요소 간 기본 간격은 Large 8px, Medium 6px이고 필요에 따라 조절할 수 있습니다.`}
+    />
+  </SectionFigureGroup>
+  <SectionFigureGroup title="Trailing contents">
+    <SectionFigure
+      ratio="38 / 15"
+      src="/components/selection-and-input/text-area/design/Image-8.png"
+      description={`슬롯 영역으로 원하는 요소를 배치할 수 있습니다. Button, Icon, Icon button, Primary icon button, Content badge, Segmented control은 기본 제공 요소로, 필드 사이즈에 맞춰 크기가 자동으로 정해집니다. Trailing contents는 Bottom 영역 오른쪽 끝에 정렬되며, 요소 간 기본 간격은 Large 8px, Medium 6px이고 필요에 따라 조절할 수 있습니다.`}
+    />
+  </SectionFigureGroup>
+</SectionLayout>
+
+<SectionLayout title="How to use">
+  <SectionFigureGroup>
+    <SectionFigure
+      ratio="760 / 339"
+      src="/components/selection-and-input/text-area/design/Image-9.png"
+      variant="positive"
+      description={`Bottom의 Contents는 인터랙션 영역을 고려하여 간격을 조절합니다.`}
+    />
+  </SectionFigureGroup>
+  <SectionFigureGroup>
+    <SectionFigure
+      ratio="190 / 91"
+      src="/components/selection-and-input/text-area/design/Image-10.png"
+      variant="negative"
+      description={`모바일에서 높이가 지속적으로 늘어나는 Resize=Normal 타입을 사용하여 사용성 혼란을 주지 않습니다.`}
+    />
+  </SectionFigureGroup>
+</SectionLayout>

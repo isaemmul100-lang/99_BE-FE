@@ -1,0 +1,16 @@
+{
+  "name": "@montage-ui/design-docs-sync",
+  "private": true,
+  "scripts": {
+    "start": "tsx src/index.ts"
+  },
+  "devDependencies": {
+    "@figma/rest-api-spec": "^0.36.0",
+    "tsx": "^4.23.15",
+    "typescript": "^6.0.3"
+  },
+  "dependencies": {
+    "axios": "^1.21.0",
+    "ts-morph": "^27.0.2"
+  }
+}

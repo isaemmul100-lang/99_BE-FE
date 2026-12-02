@@ -1,0 +1,14 @@
+{
+  "name": "@montage-ui/api-generator",
+  "private": true,
+  "scripts": {
+    "build": "tsx src/index.ts"
+  },
+  "devDependencies": {
+    "tsx": "^4.23.15",
+    "typescript": "^6.0.3"
+  },
+  "dependencies": {
+    "ts-morph": "^27.0.2"
+  }
+}

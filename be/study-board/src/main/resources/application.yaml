@@ -1,0 +1,35 @@
+spring:
+  application:
+    name: study-board
+  datasource:
+    url: jdbc:mysql://localhost:3306/study_board
+    username: root
+    password: 1234
+  jpa:
+    hibernate:
+      ddl-auto: create
+    open-in-view: false
+
+
+
+    properties:
+      hibernate:
+        format_sql: true
+  ai:
+    openai:
+      api-key:
+      chat:
+
+        model: gpt-5-mini
+
+
+
+logging:
+  level:
+    org.hibernate.SQL: debug
+    org.hibernate.orm.jdbc.bind: trace
+
+study-board:
+  ai:
+
+    grading-model: gpt-5-nano

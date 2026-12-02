@@ -1,0 +1,116 @@
+# Change Log
+
+All notable changes to this project will be documented in this file.
+See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
+
+# [4.4.0](https://github.com/wanteddev/montage-web/compare/v4.3.2...v4.4.0) (2026-11-23)
+
+**Note:** Version bump only for package @montage-ui/brand
+
+## [4.3.2](https://github.com/wanteddev/montage-web/compare/v4.3.1...v4.3.2) (2026-11-16)
+
+**Note:** Version bump only for package @montage-ui/brand
+
+## [4.3.1](https://github.com/wanteddev/montage-web/compare/v4.3.0...v4.3.1) (2026-11-10)
+
+**Note:** Version bump only for package @montage-ui/brand
+
+# [4.3.0](https://github.com/wanteddev/montage-web/compare/v4.2.0...v4.3.0) (2026-11-09)
+
+**Note:** Version bump only for package @montage-ui/brand
+
+# [4.2.0](https://github.com/wanteddev/montage-web/compare/v4.1.5...v4.2.0) (2026-11-03)
+
+**Note:** Version bump only for package @montage-ui/brand
+
+## [4.1.5](https://github.com/wanteddev/montage-web/compare/v4.1.4...v4.1.5) (2026-10-27)
+
+**Note:** Version bump only for package @montage-ui/brand
+
+## [4.1.4](https://github.com/wanteddev/montage-web/compare/v4.1.3...v4.1.4) (2026-10-24)
+
+**Note:** Version bump only for package @montage-ui/brand
+
+## [4.1.3](https://github.com/wanteddev/montage-web/compare/v4.1.2...v4.1.3) (2026-10-13)
+
+**Note:** Version bump only for package @montage-ui/brand
+
+## [4.1.2](https://github.com/wanteddev/montage-web/compare/v4.1.1...v4.1.2) (2026-10-13)
+
+**Note:** Version bump only for package @montage-ui/brand
+
+## [4.1.1](https://github.com/wanteddev/montage-web/compare/v4.1.0...v4.1.1) (2026-10-13)
+
+**Note:** Version bump only for package @montage-ui/brand
+
+# [4.1.0](https://github.com/wanteddev/montage-web/compare/v4.0.3...v4.1.0) (2026-10-13)
+
+**Note:** Version bump only for package @montage-ui/brand
+
+## [4.0.3](https://github.com/wanteddev/montage-web/compare/v4.0.2...v4.0.3) (2026-10-12)
+
+**Note:** Version bump only for package @montage-ui/brand
+
+## [4.0.2](https://github.com/wanteddev/montage-web/compare/v4.0.1...v4.0.2) (2026-10-10)
+
+**Note:** Version bump only for package @montage-ui/brand
+
+## [4.0.1](https://github.com/wanteddev/montage-web/compare/v4.0.0...v4.0.1) (2026-10-08)
+
+**Note:** Version bump only for package @montage-ui/brand
+
+# [4.0.0](https://github.com/wanteddev/montage-web/compare/v3.12.2...v4.0.0) (2026-10-08)
+
+### Features
+
+- npm registry로 이전 및 패키지명 변경 ([#519](https://github.com/wanteddev/montage-web/issues/519)) ([cde648e](https://github.com/wanteddev/montage-web/commit/cde648e380282d9a9de8c5fb83e72d79f1e72ebd))
+
+## [3.12.2](https://github.com/wanteddev/montage-web/compare/v3.12.1...v3.12.2) (2026-09-15)
+
+**Note:** Version bump only for package @wanteddev/wds-brand
+
+## [3.12.1](https://github.com/wanteddev/montage-web/compare/v3.12.0...v3.12.1) (2026-09-10)
+
+**Note:** Version bump only for package @wanteddev/wds-brand
+
+# [3.12.0](https://github.com/wanteddev/montage-web/compare/v3.11.1...v3.12.0) (2026-08-11)
+
+**Note:** Version bump only for package @wanteddev/wds-brand
+
+## [3.11.1](https://github.com/wanteddev/montage-web/compare/v3.11.0...v3.11.1) (2026-07-28)
+
+**Note:** Version bump only for package @wanteddev/wds-brand
+
+# [3.11.0](https://github.com/wanteddev/montage-web/compare/v3.10.0...v3.11.0) (2026-07-06)
+
+**Note:** Version bump only for package @wanteddev/wds-brand
+
+# [3.10.0](https://github.com/wanteddev/montage-web/compare/v3.9.1...v3.10.0) (2026-06-22)
+
+**Note:** Version bump only for package @wanteddev/wds-brand
+
+## [3.9.1](https://github.com/wanteddev/montage-web/compare/v3.9.0...v3.9.1) (2026-06-17)
+
+**Note:** Version bump only for package @wanteddev/wds-brand
+
+# [3.9.0](https://github.com/wanteddev/montage-web/compare/v3.8.1...v3.9.0) (2026-06-10)
+
+**Note:** Version bump only for package @wanteddev/wds-brand
+
+## [3.8.1](https://github.com/wanteddev/montage-web/compare/v3.8.0...v3.8.1) (2026-06-02)
+
+**Note:** Version bump only for package @wanteddev/wds-brand
+
+# [3.8.0](https://github.com/wanteddev/montage-web/compare/v3.7.0...v3.8.0) (2026-05-28)
+
+**Note:** Version bump only for package @wanteddev/wds-brand
+
+# [3.7.0](https://github.com/wanteddev/montage-web/compare/v3.6.0...v3.7.0) (2026-05-21)
+
+**Note:** Version bump only for package @wanteddev/wds-brand
+
+# [3.6.0](https://github.com/wanteddev/montage-web/compare/v3.5.1...v3.6.0) (2026-04-30)
+
+### Features
+
+- add wds-dummy/wds-brand packages and wire them into MCP ([#544](https://github.com/wanteddev/montage-web/issues/544)) ([45dfa1a](https://github.com/wanteddev/montage-web/commit/45dfa1ad2424d362124750fb5d4a8f64986d0980))

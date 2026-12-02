@@ -1,0 +1,17 @@
+{
+  "$schema": "node_modules/lerna/schemas/lerna-schema.json",
+  "version": "4.4.0",
+  "packages": ["packages/*", "internal/*"],
+  "npmClient": "pnpm",
+  "command": {
+    "version": {
+      "conventionalCommits": true,
+      "exact": true,
+      "message": "chore(ci): publish packages"
+    },
+    "publish": {
+      "conventionalCommits": true,
+      "exact": true
+    }
+  }
+}

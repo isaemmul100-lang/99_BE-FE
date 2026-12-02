@@ -1,0 +1,73 @@
+import { elementType, getLiteralPropValue, getProp } from 'jsx-ast-utils';
+
+import { isHidden, isPresentationRole } from '../../helpers/accessibility';
+import { WdsImportParser } from '../../helpers/ast';
+
+import type { Rule } from 'eslint';
+import type { Node } from 'estree';
+import type { JSXOpeningElement } from 'estree-jsx';
+
+const TARGET_COMPONENTS = ['Avatar', 'Thumbnail', 'CardThumbnail', 'Box'];
+
+export default {
+  meta: {
+    docs: {
+      url: 'https://github.com/wanteddev/montage-web/tree/main/packages/eslint-plugin/README.md#image-uses-alt',
+      description: 'Required alt prop for montage image components',
+    },
+    messages: {
+      error: 'For accessibility, please provide an alt attribute.',
+    },
+  },
+
+  create: (context) => {
+    const importParser = new WdsImportParser();
+
+    return {
+      ImportDeclaration(node) {
+        importParser.saveImportDeclaration(node);
+      },
+      JSXOpeningElement: (node: Node) => {
+        const name = importParser.getComponentName(node);
+
+        if (
+          !importParser.isWdsComponent(name) ||
+          !TARGET_COMPONENTS.includes(
+            importParser.resolveImportedName(name) ?? '',
+          )
+        ) {
+          return;
+        }
+
+        const element = node as JSXOpeningElement;
+
+        if (name.componentName === 'Box') {
+          const asProp = getProp(element.attributes, 'as');
+          const asValue = asProp ? getLiteralPropValue(asProp) : null;
+
+          if (asValue !== 'img') {
+            return;
+          }
+        }
+
+        if (
+          isHidden(elementType(element), element.attributes) ||
+          isPresentationRole(element.attributes)
+        ) {
+          return;
+        }
+
+        const altProp = getProp(element.attributes, 'alt');
+
+        if (Boolean(altProp)) {
+          return;
+        }
+
+        context.report({
+          node,
+          messageId: 'error',
+        });
+      },
+    };
+  },
+} satisfies Rule.RuleModule;

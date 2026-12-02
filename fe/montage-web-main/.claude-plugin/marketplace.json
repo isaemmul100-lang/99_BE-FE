@@ -1,0 +1,20 @@
+{
+  "name": "montage-web",
+  "owner": {
+    "name": "wanteddev"
+  },
+  "version": "1.2.1",
+  "description": "Wanted Lab Design System for Web",
+  "plugins": [
+    {
+      "name": "montage-web-guide",
+      "source": "./.claude-plugin/montage-web-guide",
+      "description": "Guide to use Wanted Lab Design System for Web"
+    },
+    {
+      "name": "montage-web-migration",
+      "source": "./.claude-plugin/montage-migration",
+      "description": "Migrates consumer projects between major versions of Montage (Wanted Design System for Web)"
+    }
+  ]
+}

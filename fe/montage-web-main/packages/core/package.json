@@ -1,0 +1,99 @@
+{
+  "name": "@montage-ui/core",
+  "description": "Core UI component library for the Montage design system",
+  "version": "4.4.0",
+  "files": [
+    "dist",
+    "types.d.ts"
+  ],
+  "sideEffects": false,
+  "types": "./dist/index.d.ts",
+  "main": "./dist/index.js",
+  "module": "./dist/index.mjs",
+  "exports": {
+    "./package.json": "./package.json",
+    "./global.css": {
+      "types": "./dist/global.css.d.ts",
+      "default": "./dist/global.css"
+    },
+    "./theme.css": {
+      "types": "./dist/theme.css.d.ts",
+      "default": "./dist/theme.css"
+    },
+    "./reset.css": {
+      "types": "./dist/reset.css.d.ts",
+      "default": "./dist/reset.css"
+    },
+    ".": {
+      "import": {
+        "types": "./dist/index.d.mts",
+        "default": "./dist/index.mjs"
+      },
+      "types": "./dist/index.d.ts",
+      "module": "./dist/index.mjs",
+      "require": "./dist/index.js",
+      "default": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc --noEmit && tsdown && node scripts/build.mjs",
+    "watch": "tsdown --watch && node scripts/build.mjs"
+  },
+  "license": "MIT",
+  "homepage": "https://montage.wanted.co.kr",
+  "publishConfig": {
+    "access": "public",
+    "timeout": 60000
+  },
+  "repository": {
+    "url": "https://github.com/wanteddev/montage-web",
+    "type": "git",
+    "directory": "packages/core"
+  },
+  "devDependencies": {
+    "@types/object-path": "^0.11.4",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "csstype": "^3.2.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "typescript": "^6.0.3"
+  },
+  "dependencies": {
+    "@floating-ui/react": "^0.27.20",
+    "@montage-ui/engine": "workspace:*",
+    "@montage-ui/icon": "workspace:*",
+    "@radix-ui/primitive": "^1.2.0",
+    "@radix-ui/react-collection": "^1.2.0",
+    "@radix-ui/react-compose-refs": "^1.1.5",
+    "@radix-ui/react-context": "~1.1.3",
+    "@radix-ui/react-dismissable-layer": "1.1.12",
+    "@radix-ui/react-portal": "^1.2.0",
+    "@radix-ui/react-roving-focus": "^1.2.1",
+    "@radix-ui/react-scroll-area": "1.2.0",
+    "@radix-ui/react-slot": "^1.5.0",
+    "@radix-ui/react-use-callback-ref": "^1.1.5",
+    "@radix-ui/react-use-controllable-state": "^1.3.0",
+    "@radix-ui/react-use-previous": "^1.1.4",
+    "@radix-ui/react-use-size": "^1.1.5",
+    "aria-hidden": "^1.2.6",
+    "dayjs": "^1.11.23",
+    "object-path": "^0.11.8",
+    "react-remove-scroll": "^2.7.2",
+    "zustand": "^5.0.16"
+  },
+  "peerDependencies": {
+    "@types/react": "^18.0.0 || ^19.0.0",
+    "@types/react-dom": "^18.0.0 || ^19.0.0",
+    "react": "^18.0.0 || ^19.0.0",
+    "react-dom": "^18.0.0 || ^19.0.0"
+  },
+  "peerDependenciesMeta": {
+    "@types/react": {
+      "optional": true
+    },
+    "@types/react-dom": {
+      "optional": true
+    }
+  }
+}

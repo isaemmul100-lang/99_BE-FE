@@ -1,0 +1,89 @@
+import { Box } from '@montage-ui/engine';
+import { forwardRef, useId } from 'react';
+
+import { WithInteraction } from '../with-interaction';
+
+import { chipStyle } from './style';
+
+import type { ChipProps } from './types';
+import type {
+  PolymorphicComponentInternal,
+  PolymorphicPropsInternal,
+} from '@montage-ui/engine';
+import type { ElementType, ForwardedRef } from 'react';
+
+const Chip = forwardRef(
+  <T extends ElementType = 'button'>(
+    {
+      as,
+      variant = 'solid',
+      disabled = false,
+      disableInteraction = false,
+      leadingContent,
+      trailingContent,
+      size = 'medium',
+      active: givenActive,
+      children,
+      xs,
+      sm,
+      md,
+      lg,
+      xl,
+      ...props
+    }: PolymorphicPropsInternal<ChipProps, T>,
+    ref: ForwardedRef<T>,
+  ) => {
+    const id = useId();
+
+    const active = givenActive ?? props['aria-pressed'];
+
+    return (
+      <WithInteraction
+        color={
+          active
+            ? 'semantic.foreground.brand.primary'
+            : 'semantic.foreground.neutral.primary'
+        }
+        variant={active ? 'normal' : 'light'}
+        disabled={disableInteraction || disabled}
+      >
+        <Box
+          as={as || 'button'}
+          aria-labelledby={id}
+          role="button"
+          type="button"
+          ref={ref}
+          disabled={disabled}
+          data-component="chip"
+          aria-disabled={disabled}
+          data-active={active}
+          aria-pressed={active}
+          {...props}
+          sx={[
+            chipStyle({
+              active,
+              variant,
+              size,
+              xs,
+              sm,
+              md,
+              lg,
+              xl,
+            }),
+            props.sx,
+          ]}
+        >
+          {Boolean(leadingContent) && leadingContent}
+          <span id={id}>{children}</span>
+          {Boolean(trailingContent) && trailingContent}
+        </Box>
+      </WithInteraction>
+    );
+  },
+) as PolymorphicComponentInternal<ChipProps, 'button'>;
+
+Chip.displayName = 'Chip';
+
+export { Chip };
+
+export type { ChipProps };
